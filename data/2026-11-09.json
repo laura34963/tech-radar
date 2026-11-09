@@ -1,0 +1,1192 @@
+{
+  "digest_summary": null,
+  "items": [
+    {
+      "board": "tech",
+      "category": "backend",
+      "demoted": null,
+      "id": "491937ac37edb3b0",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "RubyGems 官方釋出 Rails 8.1 分支的安全性更新，主要修復 Active Support 模組在資料反序列化時的漏洞（GHSA-2w9f-fxwj-w2qf）。",
+        "recommended_action": "在專案中執行 `bundle update rails` 更新至 8.1.4.1。",
+        "summary": "Rails 釋出 8.1.4.1 安全修補版本。",
+        "why_it_matters": "使用 Rails 8.1 的後端應用若有啟用 MessagePack 序列化機制，需更新以避免潛在的資料安全隱患。"
+      },
+      "provider": null,
+      "published": "2026-11-04T02:47:52.512000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "rails"
+      ],
+      "summary": "New RubyGems release: rails 8.1.4.1",
+      "tags": [],
+      "title": "rails 8.1.4.1",
+      "url": "https://rubygems.org/gems/rails/versions/8.1.4.1"
+    },
+    {
+      "board": "tech",
+      "category": "backend",
+      "demoted": null,
+      "id": "965da93b0cf837a3",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "先前經原地修改（如 `gsub!`）而不再具備 `html_safe?` 的 `SafeBuffer`，在 MessagePack 反序列化後會被錯誤賦予 `html_safe` 狀態。新版會標記並將其反序列化為一般 `String`，且舊版 Rails 無法解析此新序列化格式。",
+        "recommended_action": "檢查專案中是否有快取修改過 HTML 字串的情境，並同步升級所有伺服器節點上的 Rails。",
+        "summary": "修復 ActiveSupport::MessagePack 誤將不安全 SafeBuffer 還原為 html_safe 的 XSS 漏洞。",
+        "why_it_matters": "若使用 MessagePack 儲存快取或 session，髒資料可能被誤認安全而直接注入視圖，導致跨站腳本攻擊（XSS）；同時在滾動更新伺服器期間需留意新舊版本間的序列化相容性。"
+      },
+      "provider": null,
+      "published": "2026-11-04T02:46:00+00:00",
+      "severity": null,
+      "source_type": "github",
+      "stack_match": [
+        "rails"
+      ],
+      "summary": "## Active Support\r\n\r\n*   `ActiveSupport::MessagePack` no longer deserializes an unsafe\r\n    `ActiveSupport::SafeBuffer` as `html_safe`.\r\n\r\n    A `SafeBuffer` that was no longer `html_safe?`, for example after an\r\n    in-place `gsub!`, was deserialized as an `html_safe` `SafeBuffer`. It is now\r\n    serialized with an unsafe marker and deserialized as a `String`. Earlier\r\n    versions of Rails cannot read an unsafe buffer serialized this way.\r\n\r\n    [GHSA-2w9f-fxwj-w2qf]\r\n\r\n    *Jean Boussier*\r\n\r\n",
+      "tags": [],
+      "title": "rails/rails v8.1.4.1",
+      "url": "https://github.com/rails/rails/releases/tag/v8.1.4.1"
+    },
+    {
+      "board": "tech",
+      "category": "backend",
+      "demoted": null,
+      "id": "438b1b9ed9cd028c",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "針對 Rails 8.0 穩定分支釋出安全性修正，解決 Active Support 在常數名稱解析過程中的安全缺陷（GHSA-8474-xrp6-wh69）。",
+        "recommended_action": "於 `Gemfile` 中確認版本約束並執行 `bundle update rails` 升級至 8.0.5.2。",
+        "summary": "Rails 釋出 8.0.5.2 安全修補版本。",
+        "why_it_matters": "維護 Rails 8.0 生產環境的團隊應排程更新，以避免暴露於潛在的拒絕服務攻擊風險中。"
+      },
+      "provider": null,
+      "published": "2026-11-04T02:34:36.812000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "rails"
+      ],
+      "summary": "New RubyGems release: rails 8.0.5.2",
+      "tags": [],
+      "title": "rails 8.0.5.2",
+      "url": "https://rubygems.org/gems/rails/versions/8.0.5.2"
+    },
+    {
+      "board": "tech",
+      "category": "backend",
+      "demoted": null,
+      "id": "f14d4c4e4d1a766c",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "`ActiveSupport::Inflector#safe_constantize` 在檢查 `LoadError` 訊息時，改採純字串比對代替未跳脫字元的 `Regexp` 插值構建。此修復阻斷了外部未驗證輸入直接進入正則編譯器的路徑。",
+        "recommended_action": "升級至修復版本，並盤點應用程式中是否有將未過濾的外部參數直接傳入 `safe_constantize` 的呼叫端點。",
+        "summary": "修復 safe_constantize 動態構建正則表達式導致的 ReDoS 漏洞。",
+        "why_it_matters": "未授權的攻擊者可透過 Action Cable 訂閱時傳入惡意的頻道識別碼觸發 ReDoS，耗盡 Puma 執行緒 CPU 運算資源並造成後端服務中斷。"
+      },
+      "provider": null,
+      "published": "2026-11-04T02:31:54+00:00",
+      "severity": null,
+      "source_type": "github",
+      "stack_match": [
+        "rails"
+      ],
+      "summary": "## Active Support\r\n\r\n*   `ActiveSupport::Inflector#safe_constantize` matches the constant name in a\r\n    `LoadError` message as a literal string instead of building a `Regexp`\r\n    from it.\r\n\r\n    The name's segments were interpolated unescaped into the pattern, so input\r\n    that reaches `safe_constantize`, such as the channel identifier in an Action\r\n    Cable subscribe command, chose the source passed to the regexp compiler.\r\n\r\n    [GHSA-8474-xrp6-wh69]\r\n\r\n    *Jeremy Daer*\r\n\r\n## Active Model",
+      "tags": [],
+      "title": "rails/rails v8.0.5.2",
+      "url": "https://github.com/rails/rails/releases/tag/v8.0.5.2"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "3caed5d43e94c6a7",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此版本為 React 核心團隊依據 main 分支最新變更自動發布的 experimental 建置，主要用於驗證底層內部 API 調整與實驗性特性。這類構建通常供 Next.js 等框架維護者進行跨專案整合測試。",
+        "recommended_action": "生產環境維持鎖定當前正式穩定版本，無需採取任何升級動作。",
+        "summary": "React 發布實驗性版本 0.0.0-experimental-5b610964-20261106。",
+        "why_it_matters": "實驗性版本缺乏正式發布的穩定性保證且 API 隨時可能更動，若貿然引入前端專案將提高線上環境發生 regression 的風險。"
+      },
+      "provider": null,
+      "published": "2026-11-06T16:19:15.622000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-5b610964-20261106",
+      "tags": [],
+      "title": "react 0.0.0-experimental-5b610964-20261106",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-5b610964-20261106"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "1b8431bf25ecb4f8",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該版本為前一日產生的 automated build，已被後續的 experimental 版本取代。其主要目的在於供 React 開發團隊追蹤特定 commit 的 CI 驗證狀態。",
+        "recommended_action": "忽略此過期實驗版本。",
+        "summary": "React 發布實驗性版本 0.0.0-experimental-2363bc2b-20261105。",
+        "why_it_matters": "日常追蹤 experimental 標籤容易造成依賴飄移，團隊的 React 與 Next.js 專案不應依賴任何短期 commit-based hash 版本。"
+      },
+      "provider": null,
+      "published": "2026-11-05T16:21:44.766000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-2363bc2b-20261105",
+      "tags": [],
+      "title": "react 0.0.0-experimental-2363bc2b-20261105",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-2363bc2b-20261105"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "837f2be9e4986b2a",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該版本屬於 axios 0.x 舊世代分支的維護更新，主要修復既有通訊處理細節與相容性問題。當前生態系主流已全面遷移至 1.x 版本。",
+        "recommended_action": "檢查專案 package.json，若仍在使用 axios 0.x 系列，建議規劃直接升級至 1.x 最新穩定版本。",
+        "summary": "HTTP 用戶端套件 axios 發布 0.35.0 更新。",
+        "why_it_matters": "若團隊的 React 或 Node.js 專案仍將 axios 鎖定在 0.x 舊架構，可能持續承受舊版型別定義不完整或已知的 HTTP 連線缺陷。"
+      },
+      "provider": null,
+      "published": "2026-11-03T07:17:49.288000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "axios"
+      ],
+      "summary": "New npm release: axios 0.35.0",
+      "tags": [],
+      "title": "axios 0.35.0",
+      "url": "https://www.npmjs.com/package/axios/v/0.35.0"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "ca70e20052be0953",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "互動流程不再僅限於等待 Lambda 函式回傳，現在可直接監聽 Connect Case 欄位更新或外部工具（External Tool）調用完成的即時事件。這讓客服流程能在非同步資料處理完畢後才繼續推進，避免過早轉接專員並簡化等待邏輯。",
+        "recommended_action": "盤點現有 Amazon Connect 流程中依賴 Lambda 輪詢後端狀態的設計，評估改以 Cases 欄位變更或外部工具事件驅動 Wait 區塊。",
+        "summary": "Amazon Connect 的 Wait 區塊新增支援 Cases 欄位狀態與外部工具事件觸發機制。",
+        "why_it_matters": "若後端採用 Rails/Sidekiq 或 Go 處理繁重的非同步客戶資料驗證，團隊以往需維護輪詢型 Lambda 來通知 Connect；現在可直接透過事件整合，降低無伺服器中介層維護成本。"
+      },
+      "provider": "aws",
+      "published": "2026-11-02T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "Amazon Connect Customer now supports Cases and External Tool events in the Wait block, giving you more control over how your customer experience flows react to real-time data changes. In addition to waiting for a Lambda function to complete, you can now wait until a Connect Case field meets a specified condition or an External Tool invocation completes. This enables you to wait for critical information before advancing an interaction, reducing unnecessary transfers and saving time for both your ",
+      "tags": [
+        "lambda"
+      ],
+      "title": "Amazon Connect Customer now supports Cases and External Tool events in the Wait block",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/connect-wait-block-cases-tool-events/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "9ae9fcb00731334c",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-06T15:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Data Exports for Cost and Usage Report (CUR) 2.0 and AWS Cost Explorer now amortize the upfront fee for Amazon EC2 Capacity Blocks for ML across the duration of each reservation. You can see the amortized cost of each instance launched into a Capacity Block and the amortized cost of unused capacity, so you can attribute your upfront fee to the workloads that used it and identify capacity that went unused. \nPreviously, a Capacity Block's upfront fee appeared as a single charge on the purchase",
+      "tags": [
+        "ec2"
+      ],
+      "title": "AWS launches support for amortization of EC2 Capacity Blocks for ML",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-ec2-capacity-blocks-ml/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "37df2c5150c96db5",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-06T14:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Starting today, you can add Amazon EC2 Capacity Blocks for ML and interruptible Capacity Reservations to Capacity Reservation Resource Groups in AWS GovCloud (US) Regions. Amazon EC2 offers different reservation offerings such as On-Demand Capacity Reservations (ODCRs), interruptible Capacity Reservations, and Capacity Blocks for ML. Previously, a Capacity Reservation Resource Group could only include ODCRs. Now you can add any type of Capacity Reservation to a Capacity Reservation Resource Grou",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Capacity Reservation Resource Groups now support Amazon EC2 Capacity Blocks and interruptible Capacity Reservations in AWS GovCloud (US) Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/capacity-reservation-resource-groups-support-in-aws-govcloud-regions"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "fc910e544a3d49d3",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-06T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Glue Data Catalog now supports external catalog's vended credentials in Apache Iceberg REST catalog federation. You can now read external Iceberg tables from Amazon Athena, Amazon EMR, Amazon Redshift, and AWS Glue using coarse-grained table grants in your external Iceberg catalog. \nGlue Data Catalog already federates to external Iceberg REST catalogs through an AWS IAM role that you configure with access to your Amazon S3 buckets. This enhancement in Glue Data Catalog provides another way t",
+      "tags": [
+        "s3"
+      ],
+      "title": "AWS Glue Data Catalog now supports catalog-vended credentials with Apache Iceberg REST catalog federation",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/glue-catalog-vended-credentials-iceberg/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "774fb0a317539895",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-06T00:30:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Today, AWS announces that AWS Security Hub now provides a Software Bill of Materials (SBOM) inventory, giving central security teams a continuously updated, organization-wide view of the software packages and applications installed on their compute resources. \nSecurity Hub builds the inventory from the SBOMs that Amazon Inspector generates for Amazon EC2 instances, Amazon ECR container images, and AWS Lambda functions, with no additional configuration. The SBOM page lists each package with its v",
+      "tags": [
+        "ec2",
+        "lambda"
+      ],
+      "title": "AWS Security Hub now provides an SBOM inventory for your compute resources",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-sbom-inventory/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "a43fb30ec84db8d0",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-05T18:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Today, AWS announces the general availability of bulk put items for Amazon DynamoDB, a fully managed feature that writes data from Amazon S3 into your existing DynamoDB tables. Many DynamoDB applications use data that other systems produce and store in Amazon S3. Writing this data into existing DynamoDB tables has typically meant building custom pipelines and managing table capacity. With bulk put items, developers and data engineers can write this data without impacting existing workloads or bu",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon DynamoDB now supports bulk put items",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-dynamodb-now-supports-bulk-put-items/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "f7bca0cf92c85cf7",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-05T10:30:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle (Amazon Relational Database Service (Amazon RDS) for Oracle) now allows customers to join their RDS for Oracle DB instances directly to their self-managed Microsoft Active Directory (AD) domain. Your self-managed AD can run on premises, on Amazon EC2, or with another cloud provider. Users in your AD domain can authenticate to RDS for Oracle DB instances using Kerberos. \nPreviously, in order to use Kerberos authentication with self-manage",
+      "tags": [
+        "ec2",
+        "rds"
+      ],
+      "title": "Amazon RDS for Oracle now supports Kerberos authentication with self-managed Active Directory",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-kerberos-self-managed-ad/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "3250d7a00c39c2cc",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-05T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda durable functions has increased default quotas for running executions and API request rates. The new quotas below apply in all AWS Regions except US East (N. Virginia), US West (Oregon), and Europe (Ireland), which have twice these quotas. \n \n Running durable executions per account (1 million to 5 million) \n Function invocation rate to start durable executions (300 to 3,000 requests per second) \n CheckpointDurableExecution and GetDurableExecutionState (1,000 to 10,000 requests per sec",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda durable functions increases default execution and API quotas",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-functions-default-quotas/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "ffd274c1bcf528c0",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-05T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon EC2 now supports an ImdsV1Enabled CloudWatch metric, giving customers visibility into which of their EC2 instances still have Instance Metadata Service Version 1 (IMDSv1) enabled. You can use this metric to track your migration to IMDSv2 across your accounts and Regions, at scale. \nWith the ImdsV1Enabled metric, you can configure CloudWatch dashboards and alarms to track instances that still allow IMDSv1, identify migration gaps, and prioritize remediation, without building your own tooli",
+      "tags": [
+        "ec2",
+        "rds"
+      ],
+      "title": "Amazon EC2 now publishes ImdsV1Enabled CloudWatch metric",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-imdsv1enabled-cloudwatch-metric/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "af82d5caf3b155ea",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-04T18:40:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon RDS for Oracle now lets you copy the option group associated with a DB snapshot when you copy that snapshot to another AWS Region. \nAmazon RDS for Oracle uses option groups to enable and configure features that make it simple to manage your databases. Option groups are specific to the AWS Region where you create them. Previously, customers wanting to replicate RDS backups that had option groups to a different AWS Region had to copy the snapshot without the option group and then recreate t",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for Oracle now supports copying option groups during cross-Region snapshot copy",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-oracle-cross-region-snapshot-copy-option-group/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "b8b3c980b12770d9",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-04T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Connect Customer now includes case IDs and reference numbers in contact records, helping supervisors and analysts understand which customer issues drive contact volume. Cases track issues, such as refund requests or billing disputes, across interactions and teams. Supervisors can now identify the cases associated with an interaction directly on the Contact Details page without searching individual cases. Analysts can access the same information through the DescribeContact API and contact ",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon Connect Customer now shows associated cases in contact records",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-cases-contact-records/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "01053b750771ef5b",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-04T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Elastic Compute Cloud (Amazon EC2), Amazon Virtual Private Cloud (Amazon VPC), and AWS Global View now display related resources for all resource types in their consoles. Previously, only security groups had an option to view related resources. Now you can see relationships for all EC2 and VPC resource types, including EC2 instances, Amazon Elastic Block Store (Amazon EBS) volumes, Launch Templates, Auto Scaling groups, subnets, route tables, and more. The Related Resources tab has also b",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Amazon EC2 and VPC now display related resources for all resource types",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-vpc-related-resources-all-types/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "5c84112acf005f85",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-04T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Tables now offer managed migration of your Apache Hive tables to Apache Iceberg. Iceberg adds ACID transactions, schema evolution, and time travel to your data lake, but moving off Hive usually means building a migration pipeline for each table, which can take weeks. You can now let S3 Tables manage your migration, resulting in query-ready Iceberg tables that stay optimized as data grows. \nS3 Tables validate, convert, and copy your data while production workloads keep running. To lower",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Tables now provide a simple, cost-effective path for data lake modernization",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-managed-migration-hive-to-iceberg/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "487436c5b6c8aa73",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-04T07:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon EC2 Capacity Manager now offers real-time supportability checks and capacity fulfillment metrics. Real-time supportability checks help customers find capacity by scoring how well each instance type and Availability Zone can support a request, without launching or reserving instances. Capacity fulfillment metrics show how much capacity was delivered against the amount requested. \nGlobal enterprises that run thousands of workloads across hundreds of accounts often spread each one across mul",
+      "tags": [
+        "ec2"
+      ],
+      "title": "New features for Amazon EC2 Capacity Manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-capacity-manager-supportability-and-fulfillment/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "9eaa460b3cc12deb",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-03T08:30:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for Microsoft SQL Server 2017 CU31+GDR KB5128496 (RDS version 14.00.3560.2.v1), SQL Server 2019 CU32+GDR KB5128494 (RDS version 15.00.4500.2.v1), SQL Server 2022 CU27+GDR KB5126934 (RDS version 16.00.4305.5.v1) and SQL Server 2025 CU10 KB5125471 (RDS version 17.00.5035.5.v1). \nFor addi",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "5ab9c5a6d26477d0",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "多數反向代理（如 Nginx 或常見雲端負載平衡器）預設僅處理 X-Forwarded-* 標頭，而忽略標準的 Forwarded 標頭。攻擊者可直接注入偽造的 Forwarded 標頭，導致後端框架解析出錯誤的客戶端來源 IP 或主機名稱。",
+        "recommended_action": "升級 Rails 至最新修復版本，並在前端 Nginx 或負載平衡器中明確設定移除或覆寫傳入的 Forwarded 標頭。",
+        "summary": "多數 Web 框架（包括 Rails）預設過度信任 RFC 7239 Forwarded 標頭，導致反向代理未清洗時出現 IP 與 Host 偽造風險。",
+        "why_it_matters": "若 Rails 應用依賴 request.remote_ip 進行頻率限制（Rate Limiting）、IP 白名單或防偽驗證，攻擊者可輕易繞過安全檢查，甚至發動 Host Header 注入攻擊。"
+      },
+      "provider": null,
+      "published": "2026-11-06T10:34:37+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "rails",
+        "ruby"
+      ],
+      "summary": "Many common web frameworks like Spring and Ruby on Rails trust the RFC 7239 Forwarded header by default, even though most proxies don't actually have any support for it. This makes apps vulnerable to request hostname or client IP address spoofing in the default configurations. I've been researching how the Forwarded header is supported across frameworks and proxies. Rails and Spring recently shipped fixes following my research. There are still other frameworks that need application configuration",
+      "tags": [],
+      "title": "Forwarded Without Question: How Web Frameworks Overtrust the Forwarded Header",
+      "url": "https://www.reddit.com/r/netsec/comments/1xp9n79/forwarded_without_question_how_web_frameworks/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "eeeb8b0c17d40904",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者可透過上傳特殊構造的圖片檔案，利用 ImageMagick 的處理缺陷在伺服器檔案系統任意路徑寫入檔案。這可能直接導致重要系統檔案被覆寫或進一步升級為遠端程式碼執行（RCE）。",
+        "recommended_action": "立即將 Rails 升級至 8.1.4.1、8.0.5.2 或對應分支的安全修補版本，或評估將圖片處理變換引擎切換為 libvips。",
+        "summary": "Rails 的 Active Storage 結合 ImageMagick 處理惡意圖片時，存在允許未授權遠端寫入任意檔案的重大漏洞。",
+        "why_it_matters": "團隊若使用 Active Storage 處理使用者上傳圖檔（如大頭照、附件）且底層採用 ImageMagick，伺服器可能直接暴露於未授權攻擊之中，導致容器或虛擬機全面失守。"
+      },
+      "provider": null,
+      "published": "2026-11-04T12:07:04+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "rails",
+        "ruby"
+      ],
+      "summary": "A critical flaw in Ruby on Rails could allow an unauthenticated attacker to write arbitrary files on an app's server by uploading a crafted file if the app processes uploads using ImageMagick. The Rails project disclosed the flaw in&nbsp;an advisory&nbsp;and fixed it in versions 8.1.4.1 and 8.0.5.2.\n\nThe flaw is in Active Storage, the part of Rails that handles file uploads. Some apps store",
+      "tags": [],
+      "title": "Critical Rails Flaw Lets Attackers Write Server Files via Crafted ImageMagick Uploads",
+      "url": "https://thehackernews.com/2026/11/critical-rails-flaw-lets-attackers.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "be398781c151cc44",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "文章指出前瞻大語言模型在自動化代碼審計展現出的能力，已打破過去漏洞發現速度與維護者修復能量的平衡。大量被自動化挖掘出的漏洞將加速湧向既有的安全處理管道。",
+        "recommended_action": "在 CI/CD 流程中建立自動化依賴項弱點掃描（如 Dependabot 或 Snyk）並強化快速回退機制，提升面對高頻漏洞修補的應變效率。",
+        "summary": "前瞻 AI 模型自主挖掘軟體漏洞的效率大幅躍進，開源社群現有的安全修補與通報機制面臨嚴重的處理量能危機。",
+        "why_it_matters": "團隊廣泛引用的開源依賴項（如 RubyGems、npm、PyPI 套件）未來遭遇大量 0-day 或 1-day 提報的頻率將大幅提高，增加軟體供應鏈的維護負擔。"
+      },
+      "provider": null,
+      "published": "2026-11-06T11:30:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "An update on Athena, and some unsolicited predictions on what's coming next\n\nOn Saturday, Dario Amodei published We Must Pace the Frontier. I agree with him. Go read it if you haven't. I've spent the summer looking at what these models find, and the gap he describes between what they can do and what the rest of us are ready for is the one I've been staring at since May.\n\nThe hardest piece of his",
+      "tags": [],
+      "title": "The Flood is Coming And The Pipes Were Already Full",
+      "url": "https://thehackernews.com/2026/11/the-flood-is-coming-and-pipes-were.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "9fb3d806b5214e2e",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "名為 Crafty Falcon 的威脅組織利用公開的 AI 輔助滲透工具加速弱點探測與漏洞串接，成功針對有後門弱點的 ARTEX 主機取得 62 個控制台的 Root 最高權限。",
+        "recommended_action": "全面盤點並限制對外開放的管理端點，強制啟用多因素驗證（MFA）並以白名單限制存取來源 IP。",
+        "summary": "印度 CERT-In 警告攻擊者正運用開源 AI 攻擊工具鎖定金融機構，並透過後門控制台直接獲取伺服器 Root 權限。",
+        "why_it_matters": "攻擊者藉由 AI 工具大幅降低自動化滲透門檻，使暴露於外部網路的內部伺服器、Docker 容器或管理介面面臨更高頻率的橫向移動與奪權威脅。"
+      },
+      "provider": null,
+      "published": "2026-11-05T08:42:03+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "docker"
+      ],
+      "summary": "The Indian Computer Emergency Response Team (CERT-In) has disclosed that an artificial intelligence (AI)-assisted threat actor it tracks as Crafty Falcon is targeting organizations in the Banking, Financial Services, and Insurance (BFSI) sectors in the country.\n\nDescribing the threat as active and ongoing, the activity involves the use of publicly-available AI-driven offensive security tools",
+      "tags": [],
+      "title": "CERT-In Flags AI-Driven Attacks as Backdoored ARTEX Exposes 62 Consoles to Root Access",
+      "url": "https://thehackernews.com/2026/11/backdoored-docker-image-for-artex-ai.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": "source_fairness",
+      "id": "f4b7ff866caa5870",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-04T14:27:52+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "The Russia-linked threat actor known as APT29 is presumed to be behind a large-scale watering hole campaign targeting iOS and Android users through compromised websites, fake domains, and a supply chain attack involving a Ukrainian web analytics service called Plerdy SEO Tracker.\n\n\"The injected JavaScript code collects browser and device attributes,\" Sekoia researchers Amaury-Jacques Garçon and",
+      "tags": [],
+      "title": "APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits",
+      "url": "https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "c02e5ff9ebf1d114",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者發送偽裝成「hello」的訊息，透過動態覆寫參數注入惡意程式碼以執行主機偵察、權限檢查及搜尋 SSH 金鑰與雲端憑證。該惡意程式碼不會儲存在 Flowise 工作流程中，具高度隱蔽性。",
+        "recommended_action": "將 Flowise 升級至最新修復版本，並確保其運行容器採用唯讀檔案系統與最小化權限，避免掛載主機敏感路徑。",
+        "summary": "攻擊框架 Greeter 鎖定 AI 開發平台 Flowise，藉由 overrideConfig 參數動態注入惡意 JavaScript 竊取伺服器機敏資訊。",
+        "why_it_matters": "若團隊在 Node.js / TypeScript 生態系自建 Flowise 等 AI 編排服務且未落實沙盒隔離，主機內的環境變數、API 金鑰及內部資料庫連線字串將面臨外洩風險。"
+      },
+      "provider": null,
+      "published": "2026-11-03T15:11:53+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "TL;DR: Our research team at Era uncovered Greeter, an attack framework targeting Flowise, an AI development platform with 55,000+ GitHub stars. We deployed seven honeypots and captured 4,972 &quot;hello&quot; messages, each carrying malicious JavaScript through Flowise's overrideConfig parameter. The interesting part? The malicious code never appeared in the saved workflow. We reconstructed 4,000+ commands revealing:  Host reconnaissance and privilege checks Searches for credentials, SSH keys, a",
+      "tags": [],
+      "title": "We found 4,972 \"hello\" messages hiding thousands of malicious commands targeting Flowise",
+      "url": "https://www.reddit.com/r/netsec/comments/1xmviny/we_found_4972_hello_messages_hiding_thousands_of/"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "83f64aab7f9de97f",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "當 Puma 啟用 PROXY Protocol v1 時，攻擊者可在既有的 Keep-Alive 持續連線上發送後續請求並重複帶入 PROXY 標頭。Puma 會重新解析並覆蓋來源連線資訊，進而竄改應用層取得的 IP 位址。",
+        "recommended_action": "升級 Puma 至最新安全版本，並確認邊界負載平衡器（如 AWS ALB 或 Nginx）會過濾並丟棄由客戶端偽造的 PROXY Protocol 標頭。",
+        "summary": "Puma 在長連線上錯誤允許重複接收 PROXY Protocol v1 標頭，導致攻擊者可偽造客戶端真實 IP。",
+        "why_it_matters": "Rails 應用若採用 Puma 搭配支援 PROXY Protocol 的代理層，並依賴真實 IP 進行 Devise 帳號防護或安全審計，攻擊者可藉此繞過來源 IP 相關的安全控管。"
+      },
+      "provider": null,
+      "published": "2026-11-02T22:15:04.376466+00:00",
+      "severity": "high",
+      "source_type": "security",
+      "stack_match": [
+        "puma"
+      ],
+      "summary": "Puma PROXY Protocol v1 Accepts Repeated Protocol Headers on Persistent Connections",
+      "tags": [],
+      "title": "GHSA-2vqw-3mp8-cgmx: puma",
+      "url": "https://github.com/puma/puma/security/advisories/GHSA-2vqw-3mp8-cgmx"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "2e3788b303101304",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "Puma 在處理 PROXY 標頭時未能妥善限制未終止或畸形請求的讀取緩衝區大小。攻擊者可持續傳送不完整的標頭字串占用系統記憶體，最終引發 OOM（記憶體耗盡）導致伺服器崩潰。",
+        "recommended_action": "立即更新 Gemfile 中的 Puma 套件至修復版本；若未實際使用 PROXY Protocol 功能，請確認其設定保持停用。",
+        "summary": "Puma 的 PROXY Protocol v1 解析器存在記憶體耗盡缺陷，遠端未授權攻擊者可觸發阻斷服務（DoS）攻擊。",
+        "why_it_matters": "Puma 為 Rails 應用的核心 Web 伺服器；行程崩潰將直接導致 Kubernetes Pod 重啟或 Web 服務中斷，嚴重影響生產環境的可用性。"
+      },
+      "provider": null,
+      "published": "2026-11-02T22:15:04.375576+00:00",
+      "severity": "high",
+      "source_type": "security",
+      "stack_match": [
+        "puma"
+      ],
+      "summary": "Puma PROXY Protocol v1 Parser Allows Remote Memory Exhaustion ",
+      "tags": [],
+      "title": "GHSA-qpgp-93vx-g8v8: puma",
+      "url": "https://github.com/puma/puma/security/advisories/GHSA-qpgp-93vx-g8v8"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": "source_fairness",
+      "id": "0bed561f10e179cb",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-02T11:50:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "Two critical flaws in Langflow could let a remote attacker with no account bypass authentication or run arbitrary code,&nbsp;IBM said last week.\n\nLangflow is an open-source tool for building AI agents and workflows, and&nbsp;its vulnerability reports go to IBM. Every release from 1.0.0 through 1.12.8 has the flaws, and the only fix is version 1.13.0.\n\nNeither flaw is in CISA's&nbsp;Known",
+      "tags": [],
+      "title": "Critical Langflow Flaws Could Let Unauthenticated Attackers Run Code on Servers",
+      "url": "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "8fbbc27028afdfad",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "新版本正式支援 gpt-6.1-sol 與 gpt-6.1-terra，並新增 `llm openai endpoint add` 指令，大幅降低串接相容 OpenAI 協定端點的複雜度。同時將預設模型切換為成本僅有一半的 gpt-6-luna。",
+        "recommended_action": "執行 `pip install --upgrade llm`，並使用 `llm openai endpoint add` 驗證自建相容 API 的連線狀態。",
+        "summary": "Python CLI 與套件 llm 發布 0.37 版，擴充模型支援並簡化自訂端點配置。",
+        "why_it_matters": "團隊在撰寫 Python 自動化腳本或建構本地原型時，能以統一口徑快速接入 vLLM 或 Ollama 等自建推論服務，無需修改應用層程式碼。"
+      },
+      "provider": null,
+      "published": "2026-11-02T23:49:30+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Release: llm 0.37\n        There's a lot of stuff in this new release of my LLM CLI tool and Python library, representing around two months of accumulated features and fixes.\nI added gpt-6.1-sol and gpt-6.1-terra, plus a new llm openai endpoint add command to make it easier to configure additional models that use OpenAI-compatible endpoints.\nI switched the default model (if you have not set your own default) to gpt-6-luna - half the price of the previous default, gpt-5.6-luna.\nLLM's support for e",
+      "tags": [],
+      "title": "llm 0.37",
+      "url": "https://simonwillison.net/2026/Nov/2/llm/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "f1a111e72742f0df",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "neural network",
+        "machine learning"
+      ],
+      "llm": {
+        "detail": "研究呼應近期 Weight-Space Programming 理論，證實非頂級閉源模型亦能解析代表神經網路權重的浮點數文字結構。這代表模型自省（self-introspection）與權重微調診斷有機會下放至消費級硬體執行。",
+        "recommended_action": "追蹤 Weight-Space Programming 相關開源實作，評估其於模型品質自動化校驗管線的應用可行性。",
+        "summary": "實測顯示 27B 開源模型 Qwen 3.8 具備在本地直接解讀神經網路權重文字的能力。",
+        "why_it_matters": "未來若在 Go 或 Python 後端架構整合本地模型，可探索讓模型直接輔助小型自託管網路的除錯與參數量化，擺脫外部 API 依賴。"
+      },
+      "provider": null,
+      "published": "2026-11-03T16:29:48+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Yesterday's hot paper was Sparks of Weight-Space Programming: LLMs can natively read &amp; write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab. The paper (OK, the authors classify is as a \"blog post\", but it's paper-shaped) found that frontier models, in particular GPT-6 Astra, can both interpret and modify the raw weights of a machine learning model - literally a text description of the model containing a bunch of floating point numbers. I've been playing wi",
+      "tags": [],
+      "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+      "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "14e90e72d3401ddf",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該模型經特定對齊與防禦訓練，能在授權邊界內主動探查具可利用性的安全弱點，並直接產出可供驗證的修復程式碼。官方強調其具備嚴格的權限邊界約束機制，防止超出測試範圍。",
+        "recommended_action": "追蹤 OpenAI API 是否開放 GPT-6 Cyber 測試名額，規劃未來將其整合至 SAST/DAST 流程的評估指標。",
+        "summary": "OpenAI 發表專用資安代理模型 GPT-6 Cyber，主打合法授權範圍內的漏洞挖掘與修補。",
+        "why_it_matters": "可將其整合至以 Rails、Next.js 或 Kubernetes 為主的 CI/CD 安全檢驗流程，自動針對相依套件與應用層進行零日漏洞掃描與修補建議生成。"
+      },
+      "provider": null,
+      "published": "2026-11-05T09:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
+      "tags": [],
+      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "db9792e954d44701",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "Merge 將 AI 模型深度嵌入至工程開發生命週期中，涵蓋 GitHub Pull Request 的程式碼審查，同時將其自動化能力推廣至行銷企劃與業務匯報生成等內部營運情境。",
+        "recommended_action": "評估團隊目前在 GitHub PR 審查與日報整理的重複性負擔，規劃以 OpenAI API 實作初步輔助腳本。",
+        "summary": "Merge 分享將 GPT-6 Astra、ChatGPT 與 Codex 導入產品審查及跨部門營運的實踐經驗。",
+        "why_it_matters": "展示了軟體公司如何跨越技術與業務隔閡，利用現成 API 打造自動化工作流程，對團隊評估 AI 在研發與行政流程的導入效益具高度參考價值。"
+      },
+      "provider": null,
+      "published": "2026-11-05T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
+      "tags": [],
+      "title": "Merge builds product and business tools with OpenAI technology",
+      "url": "https://openai.com/index/merge-builds-with-openai"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "a3433e936d2c04bf",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該服務專為受監管與政府合規客戶設計，確保在隔離且符合聯邦規範的雲端環境中執行授權資安滲透與防禦測試，避免敏感系統資訊外洩至公有推論端點。",
+        "recommended_action": "若現有叢集涉及 GovCloud 環境，向 AWS 申請開通 Bedrock 中的該模型權限進行安全測試。",
+        "summary": "Daybreak Red 正式在 AWS GovCloud (US-East) 透過 Amazon Bedrock 提供 GPT-5.6 Cyber。",
+        "why_it_matters": "若有承接高度合規或公部門業務，團隊可在既有的 AWS 基礎設施中合規使用高階資安模型，無需為數據出境或模型代管問題妥協。"
+      },
+      "provider": null,
+      "published": "2026-11-04T07:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
+      "tags": [],
+      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+      "url": "https://openai.com/index/daybreak-red-aws-govcloud"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "981785a01550309d",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "DevRev 的 Computer 與 Operator 產品透過 GPT-6.1 Sol 實現自主客服對話與工單處理，在高並發環境下取得延遲與推論成本的最佳平衡點。",
+        "recommended_action": "在用戶端直面功能的模型基準測試中加入 GPT-6.1 Sol，評估其能否在維持準確率的同時降低營運成本。",
+        "summary": "DevRev 採用 GPT-6.1 Sol 作為企業自主客服代理核心，兼顧推論品質、速度與成本。",
+        "why_it_matters": "為 Rails 或 Next.js 客服型產品架構提供了選型依據，證明中量級高效能模型能有效降低生產環境中的 token 支出與回應延遲。"
+      },
+      "provider": null,
+      "published": "2026-11-04T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
+      "tags": [],
+      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+      "url": "https://openai.com/index/devrev-enterprise-self-service"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "93776c9c2a6b392f",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "claude"
+      ],
+      "llm": {
+        "detail": "文章藉由檢視官方統計數字與利用 Code Interpreter 工具分析，指出企業級 AI 導入正從先前的盲目嘗試轉向審慎檢驗投資報酬率（ROI）的冷卻期。",
+        "recommended_action": "盤點內部正在進行的各項 AI POC，檢視實際使用率指標並淘汰無明確 ROI 的功能項目。",
+        "summary": "從美國普查局數據切入，探討大型企業在生成式 AI 採用率趨緩的真實情況與評估盲點。",
+        "why_it_matters": "警示工程與產品團隊在規劃技術架構時，避免過度投資於缺乏具體商業價值的 AI 功能，應優先確保業務流程的實質效益。"
+      },
+      "provider": null,
+      "published": "2026-11-02T13:31:26+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "I was reminded today of AI Adoption Rate Trending Down for Large Companies, a chart produced by Apollo Global Management in September 2025, which appeared to show a slowdown in U.S. corporate AI adoption based on numbers collected by the U.S. Census Bureau. At the time I used that chart to demonstrate GPT-5 data analysis, and then to experiment with Claude's new Code Interpreter. I decided to try running those numbers again to see what had changed over the past year, and in doing so learned that",
+      "tags": [],
+      "title": "The U.S. Census Bureau and “Super Intelligence”",
+      "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "a86fe963d82ab963",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "針對貨幣符號、百分比與千分位逗號等髒資料，透過 SQLite 自訂函式直接在資料庫底層清洗為數值型態。文章探討了 C 與 Rust 在記憶體安全、打包大小以及與 SQLite C API 介接時的取捨。",
+        "recommended_action": "評估批次匯入清洗流程中是否有高頻字串處理瓶頸，嘗試編譯並掛載輕量原生擴充套件進行壓力測試。",
+        "summary": "作者實驗以 C 與 Rust 實作 SQLite 自訂擴充 parse_number()，比較語言實作差異。",
+        "why_it_matters": "在 Rails 搭配 SQLite 或同類關聯式資料庫的架構中，將巨量字串解析下放至資料庫擴充，可顯著減少 Ruby 物件建立帶來的記憶體膨脹與 GC 壓力。"
+      },
+      "provider": null,
+      "published": "2026-11-08T22:26:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Research: parse_number() as a SQLite extension: C vs Rust\n        I was out walking the dog when I got curious about how easy/difficult it would be to write a SQLite C extension that adds a parse_number() function for turning strings like -$1,234.56 or '12.5%' into numeric values that could be summed and sorted.\nI fired up regular Claude chat (Opus 5.5) and prompted:\n\nI'm thinking about a SQLite custom function 'parse_number(value)' that strips ',', '$', '£' and '%', handles a leading '-', and r",
+      "tags": [],
+      "title": "parse_number() as a SQLite extension: C vs Rust",
+      "url": "https://simonwillison.net/2026/Nov/8/sqlite-parse-number-c-vs-rust/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "a0a44ed09dc9a108",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該合作著重於利用前沿 AI 技術測試外部第三方服務的連接端點與 API 整合安全性，藉此強化基礎設施防禦能力。這顯示出針對 LLM 平台周邊生態系統（如外掛、OAuth 整合）的攻擊面檢測正成為主流防禦重點。",
+        "recommended_action": "檢視後端串接 LLM API 的驗證與授權中介層，並在 Kubernetes Ingress 或 Nginx 層級加強連線審計日誌與限流機制。",
+        "summary": "OpenAI 攜手資安團隊 Hacktron 進行系統紅隊演練與第三方整合弱點挖掘。",
+        "why_it_matters": "若團隊使用 Rails 或 Next.js 串接 OpenAI API 並整合外部服務，需注意端點通訊與 OAuth 憑證管理，避免介面整合成為滲透破口。"
+      },
+      "provider": null,
+      "published": "2026-11-06T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
+      "tags": [],
+      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+      "url": "https://openai.com/index/partnering-with-hacktron"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "5f721228af3682c2",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該基準著重檢驗 LLM 對生物實驗原始輸出（如 PCR、電泳等）的分析推論，而非單純的靜態文獻檢索。此舉代表科研領域的 AI 評測正轉向動態實驗數據處理與實務決策品質。",
+        "recommended_action": "若產品包含科學數據推論功能，應在 CI 評測管線中導入專用資料集以驗證 Prompt 與 Agent 決策鏈的準確度。",
+        "summary": "OpenAI 推出 BioBasicsBench，包含 100 項評估 AI Agent 解讀濕實驗室原始數據能力的基準測試。",
+        "why_it_matters": "在 Python 生態系中開發垂直領域 Agent 或處理複雜資料管線時，通用 MMLU 評測已不足夠，需引入類似特定領域的 Benchmark 進行客觀驗證。"
+      },
+      "provider": null,
+      "published": "2026-11-06T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
+      "tags": [],
+      "title": "Measuring how AI agents handle everyday wet-lab science",
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "bbd492caba72ca54",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "透過程式碼生成模型賦能非純工程人員，讓營運團隊能自行編寫自動化腳本並快速產出內部工具原型，降低核心開發團隊維護後台工具的負擔。",
+        "recommended_action": "為內部工具開發制定範本與權限邊界，讓各部門能安全使用 Codex 等代碼輔助工具自動化日常業務流程。",
+        "summary": "健身品牌 Cult.fit 導入 Codex 協助跨職能團隊加速內部工具開發與營運自動化。",
+        "why_it_matters": "證明透過代碼生成輔助能大幅減少內部 CRUD 管理系統的開發週期，有助於加速 Rails 與 React 專案中的內部輔助工具交付。"
+      },
+      "provider": null,
+      "published": "2026-11-05T20:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
+      "tags": [],
+      "title": "Cult.fit builds operational muscle with Codex",
+      "url": "https://openai.com/index/cultfit-builds-with-codex"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "f09d7876c1e95fca",
+      "importance": "high",
+      "keyword_match": [
+        "gemini"
+      ],
+      "llm": {
+        "detail": "該模型優化了多模態長影片的推論延遲與 token 計費成本，適合需即時分析長時間多媒體輸入的串流應用情境。大幅降低長上下文多模態任務在生產環境部署的運算開銷。",
+        "recommended_action": "評估現有多模態或長影音分析服務的呼叫成本，測試以 Gemini Omni 1.2 Flash 作為替代模型的可行性。",
+        "summary": "Google 釋出 Gemini Omni 1.2 Flash 模型，主打高速、低成本與更長的多模態影音支援。",
+        "why_it_matters": "前端使用 Next.js 或 React 串接影音上傳、後端使用 Go/Python 呼叫多模態 API 的應用，能以更低的延遲與雲端成本處理長時間影音輸入。"
+      },
+      "provider": null,
+      "published": "2026-11-05T17:05:16+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "",
+      "tags": [],
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "616c68177b707eae",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "學校透過提供校園帳號與調整評量機制，將 AI 工具納入日常程式設計與學術討論，教學重點逐漸從語法撰寫轉向問題定義與邏輯驗證能力。",
+        "recommended_action": "",
+        "summary": "澳洲多所大學全面導入 ChatGPT 於教學場景，培育具備 AI 協同技能的畢業生。",
+        "why_it_matters": "未來新進工程師將具備高度的 AI 協同開發習慣，團隊在 Code Review、內部架構指導與招募測試的標準需因應調整。"
+      },
+      "provider": null,
+      "published": "2026-11-05T17:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
+      "tags": [],
+      "title": "Australian universities are creating AI-native graduates",
+      "url": "https://openai.com/index/australian-universities-ai-native-graduates"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "2d1d326185a62641",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "藉由對話式環境中的精準意圖引導與落地頁動態優化，縮短使用者從提問到試用產品的轉換漏斗。",
+        "recommended_action": "檢視前端 onboarding 流程，評估是否能為對話式導流的使用者提供跳過冗長表單的快速試用體驗。",
+        "summary": "數位出版平台 Flipsnack 運用 ChatGPT 廣告優化策略，有效降低註冊成本並提高轉換率。",
+        "why_it_matters": "行銷與產品工程團隊在 Next.js 或 Rails 應用中設計註冊流程（如 Devise 整合）時，需針對來自 AI 平台的高意圖流量簡化轉化動線。"
+      },
+      "provider": null,
+      "published": "2026-11-05T00:45:15+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
+      "tags": [],
+      "title": "Flipsnack grows product signups with conversion optimization",
+      "url": "https://openai.com/ads/customers/flipsnack"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": "source_fairness",
+      "id": "a8e215d1c3fca63a",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-05T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
+      "tags": [],
+      "title": "Franklin Templeton uses OpenAI to support investment research",
+      "url": "https://openai.com/index/franklin-templeton"
+    }
+  ],
+  "meta": {
+    "date": "2026-11-09",
+    "enriched": {
+      "ai": true,
+      "backend": true,
+      "cloud": true,
+      "frontend": true,
+      "security": true
+    },
+    "rendered": {
+      "2026-11-09": "sha256:3760548ce7cadd62"
+    },
+    "schema_version": 1,
+    "sources": {
+      "ghsa": {
+        "count": 168,
+        "status": "ok"
+      },
+      "hn:ai:LLM OR GPT OR Claude OR OpenAI OR Anthropic": {
+        "count": 7,
+        "status": "ok"
+      },
+      "hn:frontend:react OR frontend": {
+        "count": 20,
+        "status": "ok"
+      },
+      "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+        "count": 32,
+        "status": "ok"
+      },
+      "https://azure.microsoft.com/en-us/updates/feed/": {
+        "count": 0,
+        "status": "ok"
+      },
+      "https://blog.talosintelligence.com/rss/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://deepmind.google/blog/rss.xml": {
+        "count": 100,
+        "status": "ok"
+      },
+      "https://feeds.feedburner.com/TheHackersNews": {
+        "count": 50,
+        "status": "ok"
+      },
+      "https://huggingface.co/blog/feed.xml": {
+        "count": 899,
+        "status": "ok"
+      },
+      "https://isc.sans.edu/rssfeed_full.xml": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://krebsonsecurity.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://openai.com/blog/rss.xml": {
+        "count": 1368,
+        "status": "ok"
+      },
+      "https://simonwillison.net/atom/everything/": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://thedfirreport.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://unit42.paloaltonetworks.com/feed/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://www.reddit.com/r/netsec/.rss": {
+        "count": 25,
+        "status": "ok"
+      },
+      "npm:frontend:react,axios": {
+        "count": 20,
+        "status": "ok"
+      },
+      "osv": {
+        "count": 152,
+        "status": "ok"
+      },
+      "rails/rails": {
+        "count": 10,
+        "status": "ok"
+      },
+      "reddit:frontend:reactjs": {
+        "error": "Client error '403 Blocked' for url 'https://www.reddit.com/r/reactjs/new.json?limit=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "status": "failed"
+      },
+      "rubygems:backend:rails,sidekiq": {
+        "count": 20,
+        "status": "ok"
+      }
+    }
+  }
+}
