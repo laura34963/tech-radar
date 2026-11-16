@@ -1,0 +1,1010 @@
+{
+  "digest_summary": null,
+  "items": [
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "f30a1fdc4327126f",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此版本為 React 核心團隊透過 CI 自動發布的實驗性快照，包含近期主幹分支的未穩定功能與內部重構驗證。通常用於 Meta 內部或搭配 Next.js 最新 canary 版本進行前瞻性相容測試。",
+        "recommended_action": "生產環境請維持使用穩定版，無需採取任何升級動作。",
+        "summary": "React 發布 experimental 實驗性分支的最新建置版本。",
+        "why_it_matters": "該版本並非正式發行版本，對現有 React 與 Next.js 正式專案無直接相容需求，直接引入將面臨非預期破壞性變更的風險。"
+      },
+      "provider": null,
+      "published": "2026-11-12T16:22:00.893000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-df6aa4ec-20261112",
+      "tags": [],
+      "title": "react 0.0.0-experimental-df6aa4ec-20261112",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-df6aa4ec-20261112"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "6e0a2e61072659b7",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該版本打包了 upstream main 分支的變更，主要供 React 團隊與上游框架整合者提早驗證新 API 行為。內部架構與公開 API 仍處於頻繁變動階段，不提供任何回溯相容保證。",
+        "recommended_action": "除非正針對 React 實驗性功能進行概念驗證（PoC），否則請略過此版本。",
+        "summary": "React experimental 測試通道釋出 commit 1620f7b9 之自動建置快照。",
+        "why_it_matters": "在團隊現有的 React 與 TypeScript 專案中，安裝 experimental 版本可能導致套件依賴衝突或型別定義錯誤。"
+      },
+      "provider": null,
+      "published": "2026-11-11T16:21:39.918000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-1620f7b9-20261111",
+      "tags": [],
+      "title": "react 0.0.0-experimental-1620f7b9-20261111",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-1620f7b9-20261111"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "d0a197c1802c4723",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "這是針對 React main 分支自動觸發的發布流程產物，提供社群在邊緣情境下預先測試尚未定案的功能草案。此版本缺乏正式的 Release Notes 與穩定度背書。",
+        "recommended_action": "維持既有 package.json 內的正式穩定版本鎖定，無需更新。",
+        "summary": "React 釋出 experimental 實驗性快照發布版本。",
+        "why_it_matters": "以 React 搭配 Next.js 或 Rails 前端的團隊若誤用此版本，容易造成 CI/CD 建置失敗及不可預測的執行期例外。"
+      },
+      "provider": null,
+      "published": "2026-11-10T16:20:24.232000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-b05c0b75-20261109",
+      "tags": [],
+      "title": "react 0.0.0-experimental-b05c0b75-20261109",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-b05c0b75-20261109"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": "source_fairness",
+      "id": "cea914402b1789ed",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-09T16:21:22.670000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-4ae637b6-20261109",
+      "tags": [],
+      "title": "react 0.0.0-experimental-4ae637b6-20261109",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-4ae637b6-20261109"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": "source_fairness",
+      "id": "6449d823a088d97e",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-09T16:17:55.565000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "axios"
+      ],
+      "summary": "New npm release: axios 1.21.1",
+      "tags": [],
+      "title": "axios 1.21.1",
+      "url": "https://www.npmjs.com/package/axios/v/1.21.1"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "4a38e559948eee4d",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "透過 RegisterJobDefinition API，使用者能在容器與 Pod 層級明確宣告細粒度權限與系統呼叫限制。這讓 AWS Batch 任務得以符合 Kubernetes Pod Security Standards (PSS) 的 Restricted 基準，避免容器取得非必要的主機權限。",
+        "recommended_action": "盤點現有的 AWS Batch Job 定義，在 EKS 任務中補上 seccompProfile 與刪除多餘 capabilities，以符合叢集的 PSS Restricted 政策。",
+        "summary": "AWS Batch on Amazon EKS 開始支援 Linux capabilities、seccomp 設定檔與 Pod 層級 securityContext。",
+        "why_it_matters": "若團隊在 K8s 叢集上透過 Batch 執行 Python 資料管線或 Go 批次運算，以往常受限於安全設定而難以通過資安合規掃描，現在可落實最小權限原則並無縫整合至受嚴格保護的正式環境叢集。"
+      },
+      "provider": "aws",
+      "published": "2026-11-13T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [
+        "kubernetes"
+      ],
+      "summary": "AWS Batch now supports additional Kubernetes security context settings in Amazon EKS job definitions, including Linux capabilities, seccomp profiles, and pod-level settings.&nbsp;For EKS clusters that enforce the Kubernetes Pod Security Standards restricted profile, you can now run AWS Batch jobs with only the privileges and system calls they require. \nTo get started, use the RegisterJobDefinition API to set capabilities and seccompProfile in a container's securityContext, or set securityContext",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Batch on Amazon EKS adds Linux capabilities, seccomp, and pod-level settings",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "b3cd83e3e054e78e",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "透過 DRA 機制，Kubernetes 工作負載可宣告精確的裝置屬性並支援跨 Pod 共享 NVIDIA GPU，同時確保拓撲對齊（topology-aligned）的硬體配置。Karpenter 與 EKS Auto Mode 會根據這些細部需求即時自動擴展最適當的 EC2 執行個體。",
+        "recommended_action": "評估將 Karpenter 升級至支援 DRA 的版本，並針對需調用 GPU 的運算服務改以 ResourceClaim 方式宣告資源需求。",
+        "summary": "Amazon EKS Auto Mode 與 Karpenter 支援 Dynamic Resource Allocation (DRA)，最佳化 GPU 與 EFA 調度。",
+        "why_it_matters": "對於後端搭配 Python AI/ML 推論服務或高效能運算的架構，能有效改善過去單一 Pod 綁定整張 GPU 造成的資源閒置，大幅降低雲端硬體成本並提升節點擴展效率。"
+      },
+      "provider": "aws",
+      "published": "2026-11-09T06:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [
+        "kubernetes"
+      ],
+      "summary": "Amazon Elastic Kubernetes Service (Amazon EKS) now supports Dynamic Resource Allocation (DRA) for NVIDIA GPUs and Elastic Fabric Adapter (EFA) network devices when using Amazon EKS Auto Mode and Karpenter. You can now define the device attributes your Kubernetes workloads need with DRA, share GPU devices across Pods, and allocate topology-aligned GPU and EFA devices while Amazon EKS Auto Mode and Karpenter dynamically scale Amazon EC2 instances based on workload demand. \nWith DRA, you define Res",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Amazon EKS Auto Mode and Karpenter now support Dynamic Resource Allocation",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-karpenter-dra/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "2d4d0cc22faeb378",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-13T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Aurora PostgreSQL now supports express configuration in AWS CloudFormation for infrastructure as code deployment. This launch enables you to automate the infrastructure deployment of your Aurora clusters through CloudFormation templates while benefiting from the speed of express configuration. \nAurora PostgreSQL clusters created with express configuration allow you to create and query an Aurora serverless database in seconds. The new withExpressConfiguration createOnly property on the AWS::RDS::",
+      "tags": [
+        "rds"
+      ],
+      "title": "Aurora PostgreSQL with express configuration now supported in CloudFormation",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-postgresql-cloudformation/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "05cb42671aa976e7",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-13T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now reduces downtime for automatic minor version upgrades, as well as minor version upgrades and operating system updates scheduled for your maintenance window. Shorter maintenance makes it easier to stay current on the latest Oracle minor versions and operating system updates with less disruption to your applications. If you turned on automatic minor version upgrade, your DB instances benefit automatically. \nTo apply these upgrades and ",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for Oracle reduces downtime for automatic minor version upgrades and scheduled maintenance",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-reduces-maintenance-downtime-for-amvu-scheduled-upgrades/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "0af70cef6ebc608a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-13T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Security Hub CSPM now supports AWS Organizations declarative policies. You can use them to enable Security Hub CSPM across all accounts and Regions in your organization and to define which security standards and controls are enabled.\nPolicies can apply broadly to every account and Region, or target specific account and Region combinations. Declarative policies help keep each account's configuration aligned with its attached policy, which helps prevent configuration drift. You can also apply ",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "f0e4bfcc6373d1fd",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-12T19:02:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Graviton5-based R9g database instances are now generally available for Amazon Aurora with PostgreSQL compatibility and MySQL compatibility, and for Amazon RDS for PostgreSQL, MySQL, and MariaDB. &nbsp; Graviton5-based R9g instances provide up to a 30% performance improvement and up to a 22% price-performance improvement for on-demand pricing over Graviton4-based instances of equivalent sizes on Amazon Aurora, depending on database engine, version, and workload. Built on the AWS Nitro System,",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon Aurora and RDS now support Graviton5-based R9g database instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-rds-postgresql-mysql-mariadb-r9g-instances/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "fc0efa7a6a111bdb",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-12T18:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon MWAA Serverless provides the native Apache Airflow UI for your workflows. You can browse workflows, inspect workflow runs and task instances, read task logs, view a workflow's source and versions, and start a workflow run. The UI uses the permissions of the IAM identity that opens it and shows only what that identity can read, so read-only access is possible. AWS CloudTrail records the calls the UI makes under your identity.\nYou can open the Airflow UI from the Amazon MWAA console, the AW",
+      "tags": [
+        "rds"
+      ],
+      "title": "Apache Airflow UI available in Amazon MWAA Serverless",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/airflow-ui-for-mwaa-serverless/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "12b3507037f6a941",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-12T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Simple Notification Service (Amazon SNS) now supports sending push notifications in the Asia Pacific (Hyderabad), Asia Pacific (Melbourne), Europe (Zurich), and AWS GovCloud (US-East) Regions. \nAmazon SNS is a fully managed pub/sub service that provides message delivery to multiple endpoints, including AWS Lambda, Amazon SQS, Amazon Data Firehose, HTTP, SMS (via AWS End User Messaging), push notifications, and email. With this launch, customers in these four additional Regions can use Ama",
+      "tags": [
+        "lambda"
+      ],
+      "title": "Amazon SNS now supports push notifications in four additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sns-push-four-regions/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "d6444a126ba54b60",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-12T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "EC2 Image Builder now integrates with the AWS DevOps Agent directly in the Image Builder console, enabling you to troubleshoot failed image pipelines and create resources directly from the console chat panel. You can diagnose up to 50 failed pipelines at once and ask follow-up questions in the same conversation. You can also choose to create resources by describing what you want, and the agent populates the console with values the service has already validated. \nWith this integration, diagnosing",
+      "tags": [
+        "ec2"
+      ],
+      "title": "EC2 Image Builder console now integrates with the DevOps Agent for troubleshooting and resource creation",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-image-builder-devops-agent-integration"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "f13adccd96ddcbbf",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-12T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports M8id and R8id instances. These instances are powered by custom Intel Xeon 6 processors, available only on AWS, and include local NVMe SSD storage. They scale up to 384 vCPUs, 3 TiB of memory, and 22.8 TB of local NVMe SSD storage. That's 4x the vCPUs and memory and more than 6x the local storage of M5d and R5d instances. \nWhen you create or modify a DB instance to use M8id or R8id, RDS for SQL Server automatically places",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for SQL Server now supports M8id and R8id instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-m8id-r8id-instances"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "b2d060ae8b51b173",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-12T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Route 53 now supports record set protection, which helps DNS administrators prevent accidental changes to critical DNS records in their hosted zones. This feature allows you to protect records such as those at the zone apex, MX records, and production endpoints directly in the hosted zone. Any change to a protected record is blocked until the protection is removed by an authorized user.\nPreviously, to lock specific records, you had to write record-level conditions into the IAM policies of",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon Route 53 now supports record set protection",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-route-53-record-set-protection/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "89ff4f3e2ebbdf6b",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-11T20:54:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "The next generation of Amazon OpenSearch Serverless now supports intelligent ingestion for time series collections. You can bring logs and event data from Amazon S3 into a time series collection without operating an ingestion pipeline. With intelligent ingestion, you can now complete the setup and get data ingested with a few clicks in the AWS Management Console or with a single API call. \nIntelligent ingestion detects the data type, parses each record, and indexes it into your collection. It wo",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon OpenSearch Serverless supports intelligent ingestion for time series collection",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-serverless-nextgen-time-series-intelligent-ingestion"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "1498b660db377541",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-11T18:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda MicroVMs now supports the x86 CPU architecture, so you can run your existing x86 applications, tools, and software dependencies without recompiling or porting them. When you create a MicroVM image, you can now choose between x86 and Arm (AWS Graviton) to give each user or job an isolated MicroVM on the architecture your workload uses. \nLambda MicroVMs is a serverless compute primitive that provides VM-level isolation, near-instant launch and resume, and state preservation for running ",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda MicroVMs now supports the x86 CPU architecture",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-microvms-x86-architecture/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "a5b7517ea95d2aa2",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-11T17:26:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon EKS Auto Mode now supports security groups for Pods, letting you apply dedicated Amazon EC2 security group rules to individual Pods. Different workloads on the same node can carry different security groups, giving your Pods network-level segmentation without creating separate node pools for each application. \nSecurity groups for Pods extends your existing AWS network controls to the Pod level, so your Pods can reach resources such as Amazon RDS and Amazon ElastiCache databases that author",
+      "tags": [
+        "ec2",
+        "rds"
+      ],
+      "title": "Amazon EKS Auto Mode now supports security groups for Pods",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-security-groups-for-pods/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "02df57e8db06bafd",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-11T15:20:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "The AWS Quick desktop app for macOS and Windows and the Quick mobile app for iOS and Android are now available in the Asia Pacific (Singapore) Region. This launch builds on the recent availability of Quick in Singapore. \nThe desktop app works with your local files and connects to your calendar, email, and business apps. The mobile app lets you chat with Quick, review your activity feed, and open dashboards. Your conversations, context, and agents stay in sync across web, desktop, and mobile, so ",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Quick apps are now available in Asia Pacific (Singapore)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-apps-available-in-asia-pacific-singapore/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "d875e13ba5ae8418",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該機構在 10 月金鑰外洩事件後的後續調查中，發現自動化維運腳本存在單行邏輯缺失，導致金鑰隔離有效性不足而被迫吊銷。儘管私鑰本體未被直接破解，但因未能滿足嚴格的 CA 合規審查標準，相關鏈結憑證必須全數失效。",
+        "recommended_action": "清查所有對外伺服器與 Ingress 的 TLS 憑證簽發鏈，確認是否包含受影響的 eMudhra 中繼憑證並盡速更換為 Let's Encrypt 或其他受信任 CA。",
+        "summary": "eMudhra 因內部 Python 腳本缺陷，額外撤銷 8 個先前宣稱未受影響的中繼憑證授權單位（CA）。",
+        "why_it_matters": "若團隊在 Nginx 或 Kubernetes Ingress 上部署了由這些中繼 CA 簽發的 TLS 憑證，外部客戶端（如 Axios、瀏覽器或外部 API 呼叫）將因驗證鏈中斷而跳出安全性警告並中斷連線。"
+      },
+      "provider": null,
+      "published": "2026-11-11T12:00:53+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "The in-house Python script behind eMudhra's October key compromise has now cost the company 8 more of its intermediate certificate authorities (CAs), even though it did not weaken their keys.\n\nEach intermediate CA has its own private key, which the company uses to sign the certificates it issues. The 8 intermediate CAs compromised in October had a different problem: a single line in the script",
+      "tags": [],
+      "title": "eMudhra Revokes 8 More CAs It Previously Declared Unaffected by Key Compromise",
+      "url": "https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "db01d072adb842da",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該攻擊鏈整合了身分驗證繞過（CVE-2026-105133）與遠端任意指令執行（CVE-2026-105134）弱點，成功入侵後會寫入具備偵測分析環境能力的惡意 Python 負載。這類後門程式能隱蔽地建立反向連線並維持常駐存取權限。",
+        "recommended_action": "檢查內部與外部網路是否曝露 AhsayCBS 服務，立即套用原廠釋出的修補版本，並限制其管理介面僅能透過特定內網 IP 存取。",
+        "summary": "攻擊者串聯 AhsayCBS 備份軟體雙重漏洞，在目標主機植入可規避沙盒的 Python 後門程式。",
+        "why_it_matters": "備份伺服器若遭入侵，攻擊者將能直接竊取資料庫快照、Rails 原始碼或 Docker 映像檔等機敏資料，造成備份環境反成資安防禦盲點。"
+      },
+      "provider": null,
+      "published": "2026-11-10T16:00:55+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Cybersecurity researchers have disclosed details of an attack that exploited two now-patched vulnerabilities in AhsayCBS to deliver a Python-based implant.\n\nThe activity, observed by Huntress in early October 2026, involves the exploitation of a chain comprising CVE-2026-105133 and CVE-2026-105134 to bypass authentication and execute arbitrary commands on affected systems. Patches for the two",
+      "tags": [],
+      "title": "Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor",
+      "url": "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "d6651227bbf4f98a",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "這項外部安全評估針對 Kubernetes 核心程式庫之外的附加元件、驅動程式與生態系工具進行弱點盤點。報告涵蓋了配置管理缺陷、相依套件供應鏈隱患以及潛在的權限提升路徑。",
+        "recommended_action": "對照該稽核報告盤點團隊 K8s 叢集內安裝的非核心 Controller 與 Helm Chart，列出受影響項目並排入例行版本升級計畫。",
+        "summary": "Kubernetes 社群發布非核心（Non-Core）專案與外圍周邊生態的安全性稽核報告。",
+        "why_it_matters": "雲端原生環境常深度依賴 Cluster API、Ingress 控制器及 CSI 驅動等周邊元件，若周邊外掛存在缺陷，攻擊者可藉此突破 Pod 隔離邊界並危害整個叢集節點。"
+      },
+      "provider": null,
+      "published": "2026-11-10T15:27:08+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "kubernetes"
+      ],
+      "summary": "&#32; submitted by &#32;  /u/smaury   [link] &#32; [comments]",
+      "tags": [],
+      "title": "Kubernetes Non-Core Security Audit",
+      "url": "https://www.reddit.com/r/netsec/comments/1xspr6l/kubernetes_noncore_security_audit/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "e5607ea9b3456678",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "gpt",
+        "claude",
+        "gemini"
+      ],
+      "llm": {
+        "detail": "該模型現已開放全面存取，目前以每百萬輸入 tokens $2 美元、輸出 $10 美元的早鳥優惠計價（預計 12 月 1 日價格將翻倍）。外掛支援 low、medium、high 三種思考強度（thinking efforts）參數調整，預設為 medium。",
+        "recommended_action": "執行 `llm install -U llm-gemini` 更新外掛，並使用 `gemini-4-carbon` 驗證其高難度推論能力。",
+        "summary": "llm-gemini 0.36 正式支援 Google 最新推論模型 Gemini 4 Carbon。",
+        "why_it_matters": "適合後端服務在評估複雜推理或高難度程式碼分析任務時，把握半價優惠期在 Python 環境或背景佇列中進行基準測試。"
+      },
+      "provider": null,
+      "published": "2026-11-10T20:09:44+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: llm-gemini 0.36\n        Gemini 4 Carbon was announced two weeks ago for \"a subset of cyber defenders\", but today it's available to everyone else.\nThis is Google's best ever Gemini, priced at $2/million input and $10/million output at launch (that's GPT-6.1 Sol / Claude Sonnet 5.5 prices) but scheduled to double in price to $4/$20 on December 1st (same as Opus 5.5).\nHere are three pelicans for the low, medium and high thinking efforts (it defaults to medium). This is the pelican I got fo",
+      "tags": [],
+      "title": "llm-gemini 0.36",
+      "url": "https://simonwillison.net/2026/Nov/10/llm-gemini/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "e9477865501b0215",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "openai",
+        "llama"
+      ],
+      "llm": {
+        "detail": "此版本讓 Datasette 能直接連接任何相容 OpenAI HTTP 規範的伺服器。開發者可藉此無縫串接本機端運行的 LM Studio、Ollama 或剛發布 v1.0.0 的 llama.cpp，無需依賴外部商用雲端服務。",
+        "recommended_action": "在 Datasette 設定檔中加入本地端 Ollama 或 vLLM 的 baseURL，驗證本地模型的 SQL 生成與資料對話流程。",
+        "summary": "datasette-llm 0.1a11 新增支援 OpenAI 相容的 API 端點配置。",
+        "why_it_matters": "團隊若在 Kubernetes 或本機 Docker 架構自建開源 LLM 節點，可將內部資料庫探索工具直接導向私有推論伺服器，避免敏感資料外流並降低 API 成本。"
+      },
+      "provider": null,
+      "published": "2026-11-14T23:59:28+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: datasette-llm 0.1a11\n        datasette-llm is the intermediate plugin for Datasette that supports configuring LLMs for use with other Datasette plugins.\nThis release adds support for OpenAI-compatible endpoints, so you can configure Datasette to use an LLM hosted anywhere that talks the OpenAI pseudo-standard web protocol.\nThis means that if you're running local models with LM Studio or Ollama or llama.cpp (which just hit v1.0.0) you can run Datasette via uvx like this:\nwget https://dat",
+      "tags": [],
+      "title": "datasette-llm 0.1a11",
+      "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "485ec329c8b74027",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "gemini",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該 API 專注於是非題（Noul）、多選題以及規準評分（rubric-scoring）三種決策情境。定價採每百萬輸入 tokens 僅 $0.10 美元且輸出完全免費的策略，直接對標 GPT-6 Luna。",
+        "recommended_action": "盤點後端非同步佇列中的資料分類與過濾規則，評估以 Gemini Decision 替代通用 LLM 以降低推論開銷。",
+        "summary": "Google 推出專為分類與評分設計的 Gemini Decision 1 模型 API。",
+        "why_it_matters": "在 Rails Sidekiq 或 Go 批次管道中進行內容審核、自動標籤或規則分流時，改用此專用 API 可大幅縮減泛用型大型模型的延遲與 Token 支出。"
+      },
+      "provider": null,
+      "published": "2026-11-11T22:03:25+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Gemini Decisions API\nGoogle join Jev and OpenAI in the decision model category with \"Gemini Decision 1\". This new model API is almost identical to Jev: it supports the same three types of questions (yes/no, choice, and rubric-scoring) and even reuses Jev's term \"Noul\" for a yes/no question.\nIt's priced the same as the GPT-6 Luna decision model: 10 cents per million input tokens, and output is free. Jev remains the cheapest of the three, at 4.2 cents per million.\nJev is text (and JSON) only. Open",
+      "tags": [],
+      "title": "Gemini Decisions API",
+      "url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "86b4ba3155e4ca0c",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "claude",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "Anthropic 最新發表的旗艦模型 Fable 5.2 在 Artificial Analysis 排行榜躍居首位，並宣稱在基礎科學與理論推導上展現重大突破。此更新讓開發者能直接透過 `llm` CLI 調用 `claude-fable-5.2`。",
+        "recommended_action": "執行 `llm install -U llm-anthropic` 並在終端機配置 API key 測試新模型的程式碼生成品質。",
+        "summary": "llm-anthropic 0.31 新增對 Anthropic Fable 5.2 與 Mythos 5.2 模型的支援。",
+        "why_it_matters": "為日常開發、架構除錯與複雜重構任務帶來比 Claude Sonnet 5.5 更高階的邏輯推論選擇，有助於加速工程疑難問題的解決效率。"
+      },
+      "provider": null,
+      "published": "2026-11-09T23:58:46+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: llm-anthropic 0.31\n        Anthropic released Fable 5.2 and Mythos 5.2 today. Fable 5.2 is currently ranked first on Artificial Analysis. Anthropic say it \"solved two open problems in the physics of black holes\", so clearly their internal benchmarks have become more ambitious!\nI've added the new models to llm-anthropic, so you can now run prompts through Fable 5.2 like this:\nuv tool install llm\nllm install llm-anthropic\nllm keys set anthropic\n# paste key here\nllm -m claude-fable-5.2 \"Ge",
+      "tags": [],
+      "title": "llm-anthropic 0.31",
+      "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "0139ca5c534e35bb",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "內建的 TSV 與 CSV 匯出功能已改採串流傳輸，外掛亦可使用新增的 `Response.stream()` 方法逐列串流傳送整個資料表，顯著降低大數據集下的記憶體佔用。此版本亦包含一項需關注的安全性更新。",
+        "recommended_action": "升級至 1.0a43 修補安全問題，並檢視內部自訂匯出外掛改用 `Response.stream()` 實作。",
+        "summary": "datasette 1.0a43 引入輸出渲染器串流機制並修正安全漏洞。",
+        "why_it_matters": "若使用 Datasette 作為內部微服務或管理後台，此架構能預防巨量資料匯出引發記憶體耗盡（OOM）導致容器崩潰，強化 Docker 與 K8s 部署的穩定性。"
+      },
+      "provider": null,
+      "published": "2026-11-15T23:20:27+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "Release: datasette 1.0a43\n        I've been leaning hard into Claude Fable 5.2 to help knock things off the 1.0 milestone, which is now 53% complete.\nThe biggest 1.0 item in this release is streaming support for output renderers - the built-in TSV and CSV export mechanisms now use this as well, and plugins can register themselves as capable of streaming every row in a table in one go via the new Response.stream() method.\nThere are a couple of security fixes, one of which I deemed deserving of a ",
+      "tags": [],
+      "title": "datasette 1.0a43",
+      "url": "https://simonwillison.net/2026/Nov/15/datasette/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "2e8f421d2ee2a3df",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該論文提出了一種晶格標準模型的候選定義，並利用次世代推論模型將物理假說逐步推導轉化為完整的數學形式證明。這代表 AI 在頂尖理論物理與複雜邏輯驗證的應用進入了高精確度協同階段。",
+        "recommended_action": "",
+        "summary": "研究展示透過 GPT-6 Astra 輔助完成非微擾晶格標準模型定義之嚴密數學證明。",
+        "why_it_matters": "展示了前沿模型在處理深層邏輯自洽性與形式化驗證（formal verification）上的進步，未來技術成熟後可用於嚴苛的系統架構驗證與演算法正確性證明。"
+      },
+      "provider": null,
+      "published": "2026-11-15T22:00:01+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+      "tags": [],
+      "title": "A step toward defining the Standard Model on a lattice",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "81dba6fe40f7c0eb",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "Datasette Apps 提供可在沙盒中直接對資料庫執行 SQL 查詢的 HTML/JS 應用環境。新版本允許讀取並處理網址中的 `#fragments`，並向 Datasette Agent 回報支援的 URL scheme，以實現 AI 自動化生成互相引用的應用鏈接。",
+        "recommended_action": "評估是否採用 datasette-apps 作為內部快速搭建唯讀型資料分析與監控面板的低代碼方案。",
+        "summary": "datasette-apps 0.4a0 支援透過 URL hash 片段在沙盒應用間互相連結。",
+        "why_it_matters": "為前端以 React/Next.js 為主的工程團隊提供了一套輕量、免編譯且由 AI 自動串接的多頁面 SQL 資料儀表板建置範式。"
+      },
+      "provider": null,
+      "published": "2026-11-15T04:02:45+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "Release: datasette-apps 0.4a0\n        Datasette Apps are sandboxed HTML and JavaScript applications that live inside Datasette - think Claude Artifacts, but these ones can run SQL queries against your data.\n0.4a0 adds support for linking: you can link to an app with #fragments in the URL and the app can see and use those, plus supported URL schemes are reported back to Datasette Agent so it can help write apps that link to each other.\nThis means you can have e.g. an app that shows details about ",
+      "tags": [],
+      "title": "datasette-apps 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/15/datasette-apps/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "5b86eed0286e0e3b",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "gemini"
+      ],
+      "llm": {
+        "detail": "Gemini 4 Hydrogen 為 Gemini 4 家族中主打極致成本效益的輕量級成員。此外掛版本更新了模型註冊資訊與計價配置，支援包括 Carbon、Argon 與 Hydrogen 在內具備快取優惠的新一代模型結構。",
+        "recommended_action": "執行 `llm install -U llm-gemini` 更新外掛，並在低複雜度任務中以 `gemini-4-hydrogen` 取代高階模型以壓低開銷。",
+        "summary": "llm-gemini 0.37 新增支援 Google 最新發布的低成本模型 Gemini 4 Hydrogen。",
+        "why_it_matters": "對於後端 Rails 或 Go 服務中需要高吞吐、低延遲的簡易文字摘要、資料清理或關鍵字萃取作業，Hydrogen 提供了兼顧預算與速度的最佳平衡點。"
+      },
+      "provider": null,
+      "published": "2026-11-12T22:55:19+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: llm-gemini 0.37\n        Google launched Gemini 4 Hydrogen today - the lowest cost member of the Gemini 4 family.\nIt's actually not too far off the price of its much bigger siblings, Carbon and Argon. I'm finding Gemini 4's pricing really confusing. Here's the pricing scheme:\n\n  \n    \n      Model\n      Dates\n      Input ($/M)\n      Cached input\n      Output\n    \n  \n  \n    \n      Gemini 4 Carbon\n      Through Nov 30, 2026\n      $2.00\n      $0.10\n      $10.00\n    \n    \n      From Dec 1, 20",
+      "tags": [],
+      "title": "llm-gemini 0.37",
+      "url": "https://simonwillison.net/2026/Nov/12/llm-gemini/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "8ba32157965a133a",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "作者使用 Claude Fable 5.2 與 tree-sitter AST 解析器分析 240 多個小工具專案，自動提取出使用的 JavaScript API、第三方套件及外部 Web API 網域。首頁根據這些維度生成分類標籤雲，大幅改善程式碼資產的檢索體驗。",
+        "recommended_action": "評估在內部文件生成流程中整合 tree-sitter 與 LLM，自動提取前端專案中的 npm 套件與 API 依賴。",
+        "summary": "Simon Willison 運用 LLM 結合 tree-sitter 解析前端程式碼並自動建立標籤雲導覽",
+        "why_it_matters": "展示了 AST 靜態分析與 LLM 結合的實用架構，團隊可借鑑此模式盤點 monorepo 或內部 React/Node.js 專案依賴的 API 與服務。"
+      },
+      "provider": null,
+      "published": "2026-11-11T18:42:50+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "Browse tools.simonwillison.net by tag\nI've been wanting a better way to browse my collection of vibe-coded tools (244 and counting) for a while. I had a few Fable 5.2 credits left over before my weekly reset so I set it to work using tree-sitter to analyze the code for JavaScript APIs, libraries, and web API hosts used by each tool.\nThe homepage now features tag clouds for browsing by each of those categories of tag:\n\n\n\n    Tags: javascript, tools, ai, generative-ai, llms, claude, vibe-coding",
+      "tags": [],
+      "title": "Browse tools.simonwillison.net by tag",
+      "url": "https://simonwillison.net/2026/Nov/11/tools-tags/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "460872e68e9eeabb",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "openai"
+      ],
+      "llm": {
+        "detail": "Daniel de Araujo 回報了 GHSA-v9h7-jj4g-f862 與 GHSA-r639-rr7r-x72w 兩個安全性問題。當使用 extra-openai-models.yaml 或 llm openai endpoint add 設定第三方端點時，若特定 api_key_name 未正確設定，可能導致系統誤將 OpenAI 官方的金鑰送往第三方供應商。",
+        "recommended_action": "在開發機器與 CI 容器中執行 pip install -U llm 升級至 0.37.2 以上版本，並檢核本機金鑰設定。",
+        "summary": "CLI 工具 llm 發布 0.37.2 修補 OpenAI 相容端點的 API Key 外洩漏洞",
+        "why_it_matters": "若後端 Python 開發環境或 CI/CD pipeline 使用 llm 指令操作多模型端點，可能在不知情下將機密 API token 外洩至不受信任的伺服器。"
+      },
+      "provider": null,
+      "published": "2026-11-11T17:19:52+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: llm 0.37.2\n        Fixes a security issue reported by Daniel de Araujo in GHSA-v9h7-jj4g-f862 and GHSA-r639-rr7r-x72w.\nLLM has a mechanism called extra-openai-models.yaml - now managed by the new-in-0.37 llm openai endpoint add command - for using LLM with OpenAI-compatible API endpoints from other providers.\nDaniel reported two ways this could accidentally send your configured OpenAI API key to one of those providers: if the key named by api_key_name had never been stored, or if a resp",
+      "tags": [],
+      "title": "llm 0.37.2",
+      "url": "https://simonwillison.net/2026/Nov/11/llm/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "6e96a802abbc1d38",
+      "importance": "high",
+      "keyword_match": [
+        "claude",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "聯合創辦人 Tom Brown 在影片中說明，Anthropic 訓練與提供 Claude 模型服務時，混合使用了 AWS Trainium、Google TPU、NVIDIA GPU 以及 AMD GPU。這項異質硬體算力策略有助於降低單一晶片架構短缺帶來的營運風險。",
+        "recommended_action": "",
+        "summary": "Anthropic IPO 路演影片曝光其橫跨四種硬體架構的多晶片算力配置",
+        "why_it_matters": "顯示大型 AI 供應商正大幅轉向多雲與多硬體後端，雲端架構若採用 AWS/GCP 混合佈署，未來在呼叫基礎模型時的延遲與可用性將更具韌性。"
+      },
+      "provider": null,
+      "published": "2026-11-11T15:11:59+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Anthropic&#x27;s IPO roadshow video\nAnthropic kicked off their IPO roadshow yesterday, and their roadshow video has some previously unreleased information about how their business works.\nThe section on \"Approach to compute\" with co-founder Tom Brown is particularly interesting, describing how Anthropic train and serve Claude across AWS Trainium, Google TPUs, NVIDIA GPUs, and AMD GPUs.\nI'm not sure why there's no official video transcript, but here's one that I extracted using MacWhisper. Highlig",
+      "tags": [],
+      "title": "Anthropic's IPO roadshow video",
+      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "c80838f46e535c12",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "claude"
+      ],
+      "llm": {
+        "detail": "Muse Ember 定位類似 Claude Haiku 與 GPT-6 Luna，專門針對複雜推理執行、tool calling、程式碼子任務與長文件解析進行最佳化。定價為輸入每百萬 token 0.10 美元、輸出 0.50 美元，具備高性價比。",
+        "recommended_action": "在非關鍵文字解析或 routing 的微服務中評估 Muse Ember API 作為 fallback 或低成本替代方案。",
+        "summary": "Meta AI 推出輕量級代理模型 Muse Ember，主打高頻重複任務與低成本",
+        "why_it_matters": "適合整合至 Rails 或 Next.js 後端的背景 job（如 Sidekiq），用於資料擷取、 routing 或批次文字處理等高吞吐量應用以壓低推論帳單。"
+      },
+      "provider": null,
+      "published": "2026-11-10T07:28:21+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Introducing Our Smallest, Most Efficient Model: Muse Ember\nMeta AI just launched their entry in the Claude Haiku/GPT Luna category: Muse Ember, which they describe as:\n\n[...] our smallest and most efficient model designed for complex reasoning execution and the work agents repeat all day: tool calls, coding subtasks, routing, extraction, and long document parsing.\n\nFor shorter prompts it's priced the same as GPT-6 Luna and Claude Haiku 5.5 - both are $0.10/million input tokens and $0.50/million ",
+      "tags": [],
+      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
+      "url": "https://simonwillison.net/2026/Nov/10/muse-ember/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "f932ce86887297f1",
+      "importance": "high",
+      "keyword_match": [
+        "claude",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "Anthropic 測試發現，若 prompt 未提及或暗示專案為他人所寫，模型傾向在現有結構上疊加程式碼，易導致重複邏輯；反之若在 prompt 中宣告「這是你維護的專案」，模型便會主動重構重複邏輯並修補關聯問題。",
+        "recommended_action": "更新團隊內部 LLM prompt template，在要求程式碼修改時明確加入「此程式碼庫由你全權維護」等語意宣告。",
+        "summary": "Prompt 指明程式碼所有權會直接影響 Claude Fable 5.2 的重構意願",
+        "why_it_matters": "團隊工程師若仰賴 AI 產生 Rails 或 React/TypeScript 程式碼，prompt 措辭將直接決定產出是累積技術債還是獲得重構優化。"
+      },
+      "provider": null,
+      "published": "2026-11-10T05:34:14+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Claude Fable 5.2 pays close attention to who owns the code it works on. In Anthropic’s testing on small coding tasks, the model tended to add to the existing structure when the prompt said nothing about ownership or presented the code base as someone else’s, even when that duplicated existing code. When the prompt said the code base was the model’s own, it often consolidated duplicated code and sometimes made related fixes without being asked.\nIf you want the model to improve the structure as it",
+      "tags": [],
+      "title": "Quoting Prompting Claude Fable 5.2",
+      "url": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "02e9abf47eaf3fa0",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "agentic"
+      ],
+      "llm": {
+        "detail": "CodeRabbit 利用 OpenAI 模型治理並驗證 AI 產生的程式碼品質，同時搭配 Codex 進行智慧化自動審查與修復，讓現有工程團隊在維持程式碼可靠性的前提下大幅提高出貨頻率。",
+        "recommended_action": "評估在 CI 流程中試行 AI 輔助 code review 工具，加速 pull request 的初審與靜態檢查流程。",
+        "summary": "CodeRabbit 透過結合 OpenAI 模型與 Codex 將工程團隊交付產能提升 20 倍",
+        "why_it_matters": "自動化 PR review 與代碼治理可減少團隊在 GitHub/GitLab 上的人工審查負擔，加速 Next.js 與 Rails 功能發布週期。"
+      },
+      "provider": null,
+      "published": "2026-11-09T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
+      "tags": [],
+      "title": "CodeRabbit scales agentic software development and ships 20x more",
+      "url": "https://openai.com/index/coderabbit-codex-daybreak"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "3c506afcbc502083",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "該外掛結合了 MapLibre GL 向量地圖庫與 OpenFreeMap 免費圖資伺服器，作者透過單一 Claude Fable 5.2 prompt 參考現有 Leaflet 外掛範例即快速生成全新外掛架構。",
+        "recommended_action": "",
+        "summary": "Datasette 發布 datasette-maplibre 0.1a0 外掛，整合 MapLibre GL 與向量圖資",
+        "why_it_matters": "若系統需要在 Web 前端（如 React/Next.js）呈現大量空間地理資訊，MapLibre 搭配向量圖磚伺服器是取代高昂 Mapbox 商業授權的理想輕量架構。"
+      },
+      "provider": null,
+      "published": "2026-11-15T23:58:36+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: datasette-maplibre 0.1a0\n        The first new Datasette geospatial plugin in quite a while! This one combines the excellent MapLibre GL library with OpenFreeMap, the free vector map server operated by Zsolt Ero (you should sponsor Zsolt on GitHub.)\nI built most of this with a single prompt to Claude Fable 5.2:\n\nLook at datasette-cluster-map and datasette-leaflet-geojson plugins, then look at ~/dev/tools/openfreemap-demo.html - then build a brand new Datasette plugin that uses maplibreG",
+      "tags": [],
+      "title": "datasette-maplibre 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/"
+    }
+  ],
+  "meta": {
+    "date": "2026-11-16",
+    "enriched": {
+      "ai": true,
+      "cloud": true,
+      "frontend": true,
+      "security": true
+    },
+    "rendered": {
+      "2026-11-16": "sha256:c18150abd427b6a1"
+    },
+    "schema_version": 1,
+    "sources": {
+      "ghsa": {
+        "count": 168,
+        "status": "ok"
+      },
+      "hn:ai:LLM OR GPT OR Claude OR OpenAI OR Anthropic": {
+        "count": 7,
+        "status": "ok"
+      },
+      "hn:frontend:react OR frontend": {
+        "count": 20,
+        "status": "ok"
+      },
+      "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+        "count": 35,
+        "status": "ok"
+      },
+      "https://azure.microsoft.com/en-us/updates/feed/": {
+        "count": 0,
+        "status": "ok"
+      },
+      "https://blog.talosintelligence.com/rss/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://deepmind.google/blog/rss.xml": {
+        "count": 100,
+        "status": "ok"
+      },
+      "https://feeds.feedburner.com/TheHackersNews": {
+        "count": 50,
+        "status": "ok"
+      },
+      "https://huggingface.co/blog/feed.xml": {
+        "count": 907,
+        "status": "ok"
+      },
+      "https://isc.sans.edu/rssfeed_full.xml": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://krebsonsecurity.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://openai.com/blog/rss.xml": {
+        "count": 1389,
+        "status": "ok"
+      },
+      "https://simonwillison.net/atom/everything/": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://thedfirreport.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://unit42.paloaltonetworks.com/feed/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://www.reddit.com/r/netsec/.rss": {
+        "count": 25,
+        "status": "ok"
+      },
+      "npm:frontend:react,axios": {
+        "count": 20,
+        "status": "ok"
+      },
+      "osv": {
+        "count": 155,
+        "status": "ok"
+      },
+      "rails/rails": {
+        "count": 10,
+        "status": "ok"
+      },
+      "reddit:frontend:reactjs": {
+        "error": "Client error '403 Blocked' for url 'https://www.reddit.com/r/reactjs/new.json?limit=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "status": "failed"
+      },
+      "rubygems:backend:rails,sidekiq": {
+        "count": 20,
+        "status": "ok"
+      }
+    }
+  }
+}

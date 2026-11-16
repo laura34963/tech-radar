@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kdan Tech Radar — Week 47 (2026-11-09 ~ 2026-11-16)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a class="brand" href="../index.html">Kdan Tech Radar</a>
+  <span class="wordmark">Intelligence Brief</span>
+  <span class="spacer"></span>
+  <a class="navlink" href="../index.html">Home</a>
+  <a class="navlink" href="2026-11-09.html">← 2026-11-09</a>
+  
+</div></div>
+
+<div class="wrap">
+  <header class="brief-head">
+    <div class="kicker">Weekly Intelligence Brief · Week 47, 2026</div>
+    <h1>情資週報</h1>
+    <div class="byline">2026-11-09 ~ 2026-11-16</div>
+    
+  </header>
+
+  <div class="tabs">
+    
+    <input type="radio" name="board" id="tab-tech" class="tab-radio" checked>
+    
+    <input type="radio" name="board" id="tab-news" class="tab-radio">
+    
+    
+    <label class="tab-label" for="tab-tech">技術資訊</label>
+    
+    <label class="tab-label" for="tab-news">新聞</label>
+    
+
+    <div class="panels">
+    
+      <section class="tab-panel tab-panel--tech">
+      
+        <div class="kpi-row">
+          <div class="kpi kpi--total"><span class="kpi-num">7</span><span class="kpi-label">TOTAL</span></div>
+          <div class="kpi kpi--critical"><span class="kpi-num">0</span><span class="kpi-label">CRITICAL</span></div>
+          <div class="kpi kpi--high"><span class="kpi-num">0</span><span class="kpi-label">HIGH</span></div>
+          <div class="kpi kpi--medium"><span class="kpi-num">0</span><span class="kpi-label">MEDIUM</span></div>
+          <div class="kpi kpi--normal"><span class="kpi-num">7</span><span class="kpi-label">NORMAL</span></div>
+        </div>
+        <div class="counts">
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>5</strong> frontend</span>
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>15</strong> cloud</span>
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>2</strong> ai</span>
+          
+        </div>
+
+        
+
+        <h2 class="section-head">By Category</h2>
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">frontend<span class="cat-count">5</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-12</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-df6aa4ec-20261112">react 0.0.0-experimental-df6aa4ec-20261112</a></h3>
+              <div class="summary"><p>React 發布 experimental 實驗性分支的最新建置版本。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>該版本並非正式發行版本，對現有 React 與 Next.js 正式專案無直接相容需求，直接引入將面臨非預期破壞性變更的風險。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>生產環境請維持使用穩定版，無需採取任何升級動作。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>此版本為 React 核心團隊透過 CI 自動發布的實驗性快照，包含近期主幹分支的未穩定功能與內部重構驗證。通常用於 Meta 內部或搭配 Next.js 最新 canary 版本進行前瞻性相容測試。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-11</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-1620f7b9-20261111">react 0.0.0-experimental-1620f7b9-20261111</a></h3>
+              <div class="summary"><p>React experimental 測試通道釋出 commit 1620f7b9 之自動建置快照。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>在團隊現有的 React 與 TypeScript 專案中，安裝 experimental 版本可能導致套件依賴衝突或型別定義錯誤。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>除非正針對 React 實驗性功能進行概念驗證（PoC），否則請略過此版本。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該版本打包了 upstream main 分支的變更，主要供 React 團隊與上游框架整合者提早驗證新 API 行為。內部架構與公開 API 仍處於頻繁變動階段，不提供任何回溯相容保證。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-10</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-b05c0b75-20261109">react 0.0.0-experimental-b05c0b75-20261109</a></h3>
+              <div class="summary"><p>React 釋出 experimental 實驗性快照發布版本。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>以 React 搭配 Next.js 或 Rails 前端的團隊若誤用此版本，容易造成 CI/CD 建置失敗及不可預測的執行期例外。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>維持既有 package.json 內的正式穩定版本鎖定，無需更新。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>這是針對 React main 分支自動觸發的發布流程產物，提供社群在邊緣情境下預先測試尚未定案的功能草案。此版本缺乏正式的 Release Notes 與穩定度背書。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+            <details class="also-noted">
+              <summary>Also noted (2)</summary>
+              <ul>
+                <li><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-4ae637b6-20261109">react 0.0.0-experimental-4ae637b6-20261109</a> <span class="when">— 2026-11-09</span></li><li><a href="https://www.npmjs.com/package/axios/v/1.21.1">axios 1.21.1</a> <span class="when">— 2026-11-09</span></li>
+              </ul>
+            </details>
+            
+          </details>
+          
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">cloud<span class="cat-count">15</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                <span class="pill pill--provider">aws</span>
+                <span class="pill pill--stack">stack: kubernetes</span>
+                <span class="when">2026-11-13</span>
+              </div>
+              <h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/">AWS Batch on Amazon EKS adds Linux capabilities, seccomp, and pod-level settings</a></h3>
+              <div class="summary"><p>AWS Batch on Amazon EKS 開始支援 Linux capabilities、seccomp 設定檔與 Pod 層級 securityContext。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若團隊在 K8s 叢集上透過 Batch 執行 Python 資料管線或 Go 批次運算，以往常受限於安全設定而難以通過資安合規掃描，現在可落實最小權限原則並無縫整合至受嚴格保護的正式環境叢集。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>盤點現有的 AWS Batch Job 定義，在 EKS 任務中補上 seccompProfile 與刪除多餘 capabilities，以符合叢集的 PSS Restricted 政策。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>透過 RegisterJobDefinition API，使用者能在容器與 Pod 層級明確宣告細粒度權限與系統呼叫限制。這讓 AWS Batch 任務得以符合 Kubernetes Pod Security Standards (PSS) 的 Restricted 基準，避免容器取得非必要的主機權限。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                <span class="pill pill--provider">aws</span>
+                <span class="pill pill--stack">stack: kubernetes</span>
+                <span class="when">2026-11-09</span>
+              </div>
+              <h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-karpenter-dra/">Amazon EKS Auto Mode and Karpenter now support Dynamic Resource Allocation</a></h3>
+              <div class="summary"><p>Amazon EKS Auto Mode 與 Karpenter 支援 Dynamic Resource Allocation (DRA)，最佳化 GPU 與 EFA 調度。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對於後端搭配 Python AI/ML 推論服務或高效能運算的架構，能有效改善過去單一 Pod 綁定整張 GPU 造成的資源閒置，大幅降低雲端硬體成本並提升節點擴展效率。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>評估將 Karpenter 升級至支援 DRA 的版本，並針對需調用 GPU 的運算服務改以 ResourceClaim 方式宣告資源需求。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>透過 DRA 機制，Kubernetes 工作負載可宣告精確的裝置屬性並支援跨 Pod 共享 NVIDIA GPU，同時確保拓撲對齊（topology-aligned）的硬體配置。Karpenter 與 EKS Auto Mode 會根據這些細部需求即時自動擴展最適當的 EC2 執行個體。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+            <details class="also-noted">
+              <summary>Also noted (13)</summary>
+              <ul>
+                <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aurora-postgresql-cloudformation/">Aurora PostgreSQL with express configuration now supported in CloudFormation</a> <span class="when">— 2026-11-13</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-reduces-maintenance-downtime-for-amvu-scheduled-upgrades/">Amazon RDS for Oracle reduces downtime for automatic minor version upgrades and scheduled maintenance</a> <span class="when">— 2026-11-13</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/">AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies</a> <span class="when">— 2026-11-13</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-rds-postgresql-mysql-mariadb-r9g-instances/">Amazon Aurora and RDS now support Graviton5-based R9g database instances</a> <span class="when">— 2026-11-12</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/airflow-ui-for-mwaa-serverless/">Apache Airflow UI available in Amazon MWAA Serverless</a> <span class="when">— 2026-11-12</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sns-push-four-regions/">Amazon SNS now supports push notifications in four additional AWS Regions</a> <span class="when">— 2026-11-12</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-image-builder-devops-agent-integration">EC2 Image Builder console now integrates with the DevOps Agent for troubleshooting and resource creation</a> <span class="when">— 2026-11-12</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sqlserver-supports-m8id-r8id-instances">Amazon RDS for SQL Server now supports M8id and R8id instances</a> <span class="when">— 2026-11-12</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-route-53-record-set-protection/">Amazon Route 53 now supports record set protection</a> <span class="when">— 2026-11-12</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-opensearch-serverless-nextgen-time-series-intelligent-ingestion">Amazon OpenSearch Serverless supports intelligent ingestion for time series collection</a> <span class="when">— 2026-11-11</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-microvms-x86-architecture/">AWS Lambda MicroVMs now supports the x86 CPU architecture</a> <span class="when">— 2026-11-11</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-eks-auto-mode-security-groups-for-pods/">Amazon EKS Auto Mode now supports security groups for Pods</a> <span class="when">— 2026-11-11</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-apps-available-in-asia-pacific-singapore/">AWS Quick apps are now available in Asia Pacific (Singapore)</a> <span class="when">— 2026-11-11</span></li>
+              </ul>
+            </details>
+            
+          </details>
+          
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">ai<span class="cat-count">2</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-15</span>
+              </div>
+              <h3><a href="https://openai.com/index/step-toward-defining-the-standard-model">A step toward defining the Standard Model on a lattice</a></h3>
+              <div class="summary"><p>研究展示透過 GPT-6 Astra 輔助完成非微擾晶格標準模型定義之嚴密數學證明。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>展示了前沿模型在處理深層邏輯自洽性與形式化驗證（formal verification）上的進步，未來技術成熟後可用於嚴苛的系統架構驗證與演算法正確性證明。</p></div>
+              
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該論文提出了一種晶格標準模型的候選定義，並利用次世代推論模型將物理假說逐步推導轉化為完整的數學形式證明。這代表 AI 在頂尖理論物理與複雜邏輯驗證的應用進入了高精確度協同階段。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-09</span>
+              </div>
+              <h3><a href="https://openai.com/index/coderabbit-codex-daybreak">CodeRabbit scales agentic software development and ships 20x more</a></h3>
+              <div class="summary"><p>CodeRabbit 透過結合 OpenAI 模型與 Codex 將工程團隊交付產能提升 20 倍</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>自動化 PR review 與代碼治理可減少團隊在 GitHub/GitLab 上的人工審查負擔，加速 Next.js 與 Rails 功能發布週期。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>評估在 CI 流程中試行 AI 輔助 code review 工具，加速 pull request 的初審與靜態檢查流程。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>CodeRabbit 利用 OpenAI 模型治理並驗證 AI 產生的程式碼品質，同時搭配 Codex 進行智慧化自動審查與修復，讓現有工程團隊在維持程式碼可靠性的前提下大幅提高出貨頻率。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+      
+      </section>
+    
+      <section class="tab-panel tab-panel--news">
+      
+        <div class="kpi-row">
+          <div class="kpi kpi--total"><span class="kpi-num">16</span><span class="kpi-label">TOTAL</span></div>
+          <div class="kpi kpi--critical"><span class="kpi-num">0</span><span class="kpi-label">CRITICAL</span></div>
+          <div class="kpi kpi--high"><span class="kpi-num">0</span><span class="kpi-label">HIGH</span></div>
+          <div class="kpi kpi--medium"><span class="kpi-num">0</span><span class="kpi-label">MEDIUM</span></div>
+          <div class="kpi kpi--normal"><span class="kpi-num">16</span><span class="kpi-label">NORMAL</span></div>
+        </div>
+        <div class="counts">
+          
+            
+            
+          
+            
+            
+          
+            
+            
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>3</strong> security</span>
+          
+            
+            <span class="count-chip"><strong>13</strong> ai</span>
+          
+        </div>
+
+        
+
+        <h2 class="section-head">By Category</h2>
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">security<span class="cat-count">3</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: python</span>
+                <span class="when">2026-11-11</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html">eMudhra Revokes 8 More CAs It Previously Declared Unaffected by Key Compromise</a></h3>
+              <div class="summary"><p>eMudhra 因內部 Python 腳本缺陷，額外撤銷 8 個先前宣稱未受影響的中繼憑證授權單位（CA）。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若團隊在 Nginx 或 Kubernetes Ingress 上部署了由這些中繼 CA 簽發的 TLS 憑證，外部客戶端（如 Axios、瀏覽器或外部 API 呼叫）將因驗證鏈中斷而跳出安全性警告並中斷連線。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>清查所有對外伺服器與 Ingress 的 TLS 憑證簽發鏈，確認是否包含受影響的 eMudhra 中繼憑證並盡速更換為 Let&#39;s Encrypt 或其他受信任 CA。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該機構在 10 月金鑰外洩事件後的後續調查中，發現自動化維運腳本存在單行邏輯缺失，導致金鑰隔離有效性不足而被迫吊銷。儘管私鑰本體未被直接破解，但因未能滿足嚴格的 CA 合規審查標準，相關鏈結憑證必須全數失效。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: python</span>
+                <span class="when">2026-11-10</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html">Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor</a></h3>
+              <div class="summary"><p>攻擊者串聯 AhsayCBS 備份軟體雙重漏洞，在目標主機植入可規避沙盒的 Python 後門程式。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>備份伺服器若遭入侵，攻擊者將能直接竊取資料庫快照、Rails 原始碼或 Docker 映像檔等機敏資料，造成備份環境反成資安防禦盲點。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>檢查內部與外部網路是否曝露 AhsayCBS 服務，立即套用原廠釋出的修補版本，並限制其管理介面僅能透過特定內網 IP 存取。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該攻擊鏈整合了身分驗證繞過（CVE-2026-105133）與遠端任意指令執行（CVE-2026-105134）弱點，成功入侵後會寫入具備偵測分析環境能力的惡意 Python 負載。這類後門程式能隱蔽地建立反向連線並維持常駐存取權限。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: kubernetes</span>
+                <span class="when">2026-11-10</span>
+              </div>
+              <h3><a href="https://www.reddit.com/r/netsec/comments/1xspr6l/kubernetes_noncore_security_audit/">Kubernetes Non-Core Security Audit</a></h3>
+              <div class="summary"><p>Kubernetes 社群發布非核心（Non-Core）專案與外圍周邊生態的安全性稽核報告。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>雲端原生環境常深度依賴 Cluster API、Ingress 控制器及 CSI 驅動等周邊元件，若周邊外掛存在缺陷，攻擊者可藉此突破 Pod 隔離邊界並危害整個叢集節點。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>對照該稽核報告盤點團隊 K8s 叢集內安裝的非核心 Controller 與 Helm Chart，列出受影響項目並排入例行版本升級計畫。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>這項外部安全評估針對 Kubernetes 核心程式庫之外的附加元件、驅動程式與生態系工具進行弱點盤點。報告涵蓋了配置管理缺陷、相依套件供應鏈隱患以及潛在的權限提升路徑。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">ai<span class="cat-count">13</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-15</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/15/datasette-maplibre/">datasette-maplibre 0.1a0</a></h3>
+              <div class="summary"><p>Datasette 發布 datasette-maplibre 0.1a0 外掛，整合 MapLibre GL 與向量圖資</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若系統需要在 Web 前端（如 React/Next.js）呈現大量空間地理資訊，MapLibre 搭配向量圖磚伺服器是取代高昂 Mapbox 商業授權的理想輕量架構。</p></div>
+              
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該外掛結合了 MapLibre GL 向量地圖庫與 OpenFreeMap 免費圖資伺服器，作者透過單一 Claude Fable 5.2 prompt 參考現有 Leaflet 外掛範例即快速生成全新外掛架構。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: go</span>
+                <span class="when">2026-11-15</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/15/datasette/">datasette 1.0a43</a></h3>
+              <div class="summary"><p>datasette 1.0a43 引入輸出渲染器串流機制並修正安全漏洞。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若使用 Datasette 作為內部微服務或管理後台，此架構能預防巨量資料匯出引發記憶體耗盡（OOM）導致容器崩潰，強化 Docker 與 K8s 部署的穩定性。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>升級至 1.0a43 修補安全問題，並檢視內部自訂匯出外掛改用 <code>Response.stream()</code> 實作。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>內建的 TSV 與 CSV 匯出功能已改採串流傳輸，外掛亦可使用新增的 <code>Response.stream()</code> 方法逐列串流傳送整個資料表，顯著降低大數據集下的記憶體佔用。此版本亦包含一項需關注的安全性更新。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: javascript</span>
+                <span class="when">2026-11-15</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/15/datasette-apps/">datasette-apps 0.4a0</a></h3>
+              <div class="summary"><p>datasette-apps 0.4a0 支援透過 URL hash 片段在沙盒應用間互相連結。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>為前端以 React/Next.js 為主的工程團隊提供了一套輕量、免編譯且由 AI 自動串接的多頁面 SQL 資料儀表板建置範式。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>評估是否採用 datasette-apps 作為內部快速搭建唯讀型資料分析與監控面板的低代碼方案。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Datasette Apps 提供可在沙盒中直接對資料庫執行 SQL 查詢的 HTML/JS 應用環境。新版本允許讀取並處理網址中的 <code>#fragments</code>，並向 Datasette Agent 回報支援的 URL scheme，以實現 AI 自動化生成互相引用的應用鏈接。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-14</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/14/datasette-llm/">datasette-llm 0.1a11</a></h3>
+              <div class="summary"><p>datasette-llm 0.1a11 新增支援 OpenAI 相容的 API 端點配置。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊若在 Kubernetes 或本機 Docker 架構自建開源 LLM 節點，可將內部資料庫探索工具直接導向私有推論伺服器，避免敏感資料外流並降低 API 成本。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>在 Datasette 設定檔中加入本地端 Ollama 或 vLLM 的 baseURL，驗證本地模型的 SQL 生成與資料對話流程。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>此版本讓 Datasette 能直接連接任何相容 OpenAI HTTP 規範的伺服器。開發者可藉此無縫串接本機端運行的 LM Studio、Ollama 或剛發布 v1.0.0 的 llama.cpp，無需依賴外部商用雲端服務。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-12</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/12/llm-gemini/">llm-gemini 0.37</a></h3>
+              <div class="summary"><p>llm-gemini 0.37 新增支援 Google 最新發布的低成本模型 Gemini 4 Hydrogen。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對於後端 Rails 或 Go 服務中需要高吞吐、低延遲的簡易文字摘要、資料清理或關鍵字萃取作業，Hydrogen 提供了兼顧預算與速度的最佳平衡點。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>執行 <code>llm install -U llm-gemini</code> 更新外掛，並在低複雜度任務中以 <code>gemini-4-hydrogen</code> 取代高階模型以壓低開銷。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Gemini 4 Hydrogen 為 Gemini 4 家族中主打極致成本效益的輕量級成員。此外掛版本更新了模型註冊資訊與計價配置，支援包括 Carbon、Argon 與 Hydrogen 在內具備快取優惠的新一代模型結構。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-11</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/11/gemini-decisions-api/">Gemini Decisions API</a></h3>
+              <div class="summary"><p>Google 推出專為分類與評分設計的 Gemini Decision 1 模型 API。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>在 Rails Sidekiq 或 Go 批次管道中進行內容審核、自動標籤或規則分流時，改用此專用 API 可大幅縮減泛用型大型模型的延遲與 Token 支出。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>盤點後端非同步佇列中的資料分類與過濾規則，評估以 Gemini Decision 替代通用 LLM 以降低推論開銷。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該 API 專注於是非題（Noul）、多選題以及規準評分（rubric-scoring）三種決策情境。定價採每百萬輸入 tokens 僅 $0.10 美元且輸出完全免費的策略，直接對標 GPT-6 Luna。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: javascript</span>
+                <span class="when">2026-11-11</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/11/tools-tags/">Browse tools.simonwillison.net by tag</a></h3>
+              <div class="summary"><p>Simon Willison 運用 LLM 結合 tree-sitter 解析前端程式碼並自動建立標籤雲導覽</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>展示了 AST 靜態分析與 LLM 結合的實用架構，團隊可借鑑此模式盤點 monorepo 或內部 React/Node.js 專案依賴的 API 與服務。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>評估在內部文件生成流程中整合 tree-sitter 與 LLM，自動提取前端專案中的 npm 套件與 API 依賴。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>作者使用 Claude Fable 5.2 與 tree-sitter AST 解析器分析 240 多個小工具專案，自動提取出使用的 JavaScript API、第三方套件及外部 Web API 網域。首頁根據這些維度生成分類標籤雲，大幅改善程式碼資產的檢索體驗。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-11</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/11/llm/">llm 0.37.2</a></h3>
+              <div class="summary"><p>CLI 工具 llm 發布 0.37.2 修補 OpenAI 相容端點的 API Key 外洩漏洞</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若後端 Python 開發環境或 CI/CD pipeline 使用 llm 指令操作多模型端點，可能在不知情下將機密 API token 外洩至不受信任的伺服器。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>在開發機器與 CI 容器中執行 pip install -U llm 升級至 0.37.2 以上版本，並檢核本機金鑰設定。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Daniel de Araujo 回報了 GHSA-v9h7-jj4g-f862 與 GHSA-r639-rr7r-x72w 兩個安全性問題。當使用 extra-openai-models.yaml 或 llm openai endpoint add 設定第三方端點時，若特定 api_key_name 未正確設定，可能導致系統誤將 OpenAI 官方的金鑰送往第三方供應商。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-11</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/">Anthropic&#39;s IPO roadshow video</a></h3>
+              <div class="summary"><p>Anthropic IPO 路演影片曝光其橫跨四種硬體架構的多晶片算力配置</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>顯示大型 AI 供應商正大幅轉向多雲與多硬體後端，雲端架構若採用 AWS/GCP 混合佈署，未來在呼叫基礎模型時的延遲與可用性將更具韌性。</p></div>
+              
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>聯合創辦人 Tom Brown 在影片中說明，Anthropic 訓練與提供 Claude 模型服務時，混合使用了 AWS Trainium、Google TPU、NVIDIA GPU 以及 AMD GPU。這項異質硬體算力策略有助於降低單一晶片架構短缺帶來的營運風險。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-10</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/10/llm-gemini/">llm-gemini 0.36</a></h3>
+              <div class="summary"><p>llm-gemini 0.36 正式支援 Google 最新推論模型 Gemini 4 Carbon。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>適合後端服務在評估複雜推理或高難度程式碼分析任務時，把握半價優惠期在 Python 環境或背景佇列中進行基準測試。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>執行 <code>llm install -U llm-gemini</code> 更新外掛，並使用 <code>gemini-4-carbon</code> 驗證其高難度推論能力。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該模型現已開放全面存取，目前以每百萬輸入 tokens $2 美元、輸出 $10 美元的早鳥優惠計價（預計 12 月 1 日價格將翻倍）。外掛支援 low、medium、high 三種思考強度（thinking efforts）參數調整，預設為 medium。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-10</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/10/muse-ember/">Introducing Our Smallest, Most Efficient Model: Muse Ember</a></h3>
+              <div class="summary"><p>Meta AI 推出輕量級代理模型 Muse Ember，主打高頻重複任務與低成本</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>適合整合至 Rails 或 Next.js 後端的背景 job（如 Sidekiq），用於資料擷取、 routing 或批次文字處理等高吞吐量應用以壓低推論帳單。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>在非關鍵文字解析或 routing 的微服務中評估 Muse Ember API 作為 fallback 或低成本替代方案。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Muse Ember 定位類似 Claude Haiku 與 GPT-6 Luna，專門針對複雜推理執行、tool calling、程式碼子任務與長文件解析進行最佳化。定價為輸入每百萬 token 0.10 美元、輸出 0.50 美元，具備高性價比。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-10</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/">Quoting Prompting Claude Fable 5.2</a></h3>
+              <div class="summary"><p>Prompt 指明程式碼所有權會直接影響 Claude Fable 5.2 的重構意願</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊工程師若仰賴 AI 產生 Rails 或 React/TypeScript 程式碼，prompt 措辭將直接決定產出是累積技術債還是獲得重構優化。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>更新團隊內部 LLM prompt template，在要求程式碼修改時明確加入「此程式碼庫由你全權維護」等語意宣告。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Anthropic 測試發現，若 prompt 未提及或暗示專案為他人所寫，模型傾向在現有結構上疊加程式碼，易導致重複邏輯；反之若在 prompt 中宣告「這是你維護的專案」，模型便會主動重構重複邏輯並修補關聯問題。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-09</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/9/llm-anthropic/">llm-anthropic 0.31</a></h3>
+              <div class="summary"><p>llm-anthropic 0.31 新增對 Anthropic Fable 5.2 與 Mythos 5.2 模型的支援。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>為日常開發、架構除錯與複雜重構任務帶來比 Claude Sonnet 5.5 更高階的邏輯推論選擇，有助於加速工程疑難問題的解決效率。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>執行 <code>llm install -U llm-anthropic</code> 並在終端機配置 API key 測試新模型的程式碼生成品質。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Anthropic 最新發表的旗艦模型 Fable 5.2 在 Artificial Analysis 排行榜躍居首位，並宣稱在基礎科學與理論推導上展現重大突破。此更新讓開發者能直接透過 <code>llm</code> CLI 調用 <code>claude-fable-5.2</code>。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+      
+      </section>
+    
+    </div>
+  </div>
+
+  <footer>Generated by tech-radar · Week 47 · 2026-11-09 ~ 2026-11-16</footer>
+</div>
+</body></html>
