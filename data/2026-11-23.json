@@ -1,0 +1,1185 @@
+{
+  "digest_summary": null,
+  "items": [
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "325efee7c3e833dd",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此發布為 React 核心團隊驗證未定案架構與底層特性的 canary 建置，主要供 Next.js 等生態系框架進行早期前瞻整合。此類版本不提供正式 Release Notes，內部 API 隨時可能更動。",
+        "recommended_action": "檢查 package.json 確保 react 與 react-dom 均固定於穩定版號，切勿於生產環境引入 experimental 套件。",
+        "summary": "React 釋出最新實驗分支版本 0.0.0-experimental-e04279e7-20261119。",
+        "why_it_matters": "團隊現有的 React 與 Next.js 穩定版服務不受影響，但若 CI/CD 流程中誤依賴 experimental 標籤，將面臨非預期破壞性變更（breaking changes）與建置失敗風險。"
+      },
+      "provider": null,
+      "published": "2026-11-19T16:21:19.596000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-e04279e7-20261119",
+      "tags": [],
+      "title": "react 0.0.0-experimental-e04279e7-20261119",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-e04279e7-20261119"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "063935bd6790368b",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此建置為 2026 年 11 月 17 日的第二次實驗性快照，用於追蹤特定 commit 變更，目前已被更新的 experimental 版本取代。",
+        "recommended_action": "",
+        "summary": "React 發布過渡性實驗版本 0.0.0-experimental-6ff25743-20261117。",
+        "why_it_matters": "此類過渡建置不具備長期維護保證，對維持穩定架構的開發團隊無參考價值。"
+      },
+      "provider": null,
+      "published": "2026-11-18T16:21:48.391000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-6ff25743-20261117",
+      "tags": [],
+      "title": "react 0.0.0-experimental-6ff25743-20261117",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-6ff25743-20261117"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "2a315ae49fc0f233",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該版本為當日較早推播之內部測試快照，專供 Meta 內部系統與跨套件整合測試管道進行相容性驗證。",
+        "recommended_action": "",
+        "summary": "React 發布同日早先之實驗建置 0.0.0-experimental-a8342585-20261117。",
+        "why_it_matters": "已被後續 patch 覆蓋的過期快照，對一般前端開發與正式環境無任何實質影響。"
+      },
+      "provider": null,
+      "published": "2026-11-17T16:22:04.784000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-a8342585-20261117",
+      "tags": [],
+      "title": "react 0.0.0-experimental-a8342585-20261117",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-a8342585-20261117"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "95078bdb502c8a29",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "合作夥伴可透過 CSV、API 或 CRM 整合上傳目標客戶清單，系統會自動與 AWS 資料庫比對，取代傳統手動試算表流程。即使尚未建立 ACE 商機或跨國別客戶，亦可提早發掘合作機會。",
+        "recommended_action": "負責商業拓展或 APN 夥伴關係的負責人可檢視現有 CRM 工作流程，評估透過 API 串接進行自動化名單比對。",
+        "summary": "AWS Partner Central 推出目標客戶自動對照與規劃功能，加速夥伴聯合銷售。",
+        "why_it_matters": "針對在 AWS 上構建 SaaS 或提供解決方案的團隊，此功能有助於加速業務推廣與客戶拓展，但對底層軟體架構無直接技術衝擊。"
+      },
+      "provider": "aws",
+      "published": "2026-11-20T21:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "AWS Partners can now map their target accounts against AWS records and find where to collaborate with AWS on joint go-to-market before an opportunity exists. Account Mapping and Planning in AWS Partner Central replaces manual, spreadsheet-based account mapping. Upload a target account list through CSV, API, or CRM integration, and accounts are matched automatically against AWS records, including accounts without an ACE opportunity and in any country.\nPartners can use Account Mapping and Planning",
+      "tags": [
+        "rds"
+      ],
+      "title": "Account Mapping and Planning now available in AWS Partner Central",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/account-mapping-and-planning/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "d49f306f4e8aaeb4",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "透過啟用基於 OTel 的 Container Insights，叢集不需自行維運 Prometheus 與 Grafana 即可自動生成專用儀表板。支援包含 AI 推論工作負載的請求佇列、首字生成時間 (TTFT)、KV cache 使用量，以及自動擴展元件的關鍵指標。",
+        "recommended_action": "在執行 Karpenter 或模型推論負載的 EKS 叢集上開啟 OTel Container Insights，驗證預設儀表板是否能取代現有的自建指標搜集管線。",
+        "summary": "CloudWatch EKS Container Insights 新增對 Karpenter、KEDA 及 vLLM 等開源 Kubernetes 工具的內建監控。",
+        "why_it_matters": "以 Kubernetes (EKS) 部署應用與自動擴展的維運團隊，可大幅減少自建監控 stack 的維護成本，直接開箱取得 Karpenter 節點調度與 AI 推論服務的關鍵遙測資料。"
+      },
+      "provider": "aws",
+      "published": "2026-11-20T20:47:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [
+        "kubernetes"
+      ],
+      "summary": "Today, Amazon CloudWatch announces built-in monitoring for open source tools running on your Amazon EKS clusters, including Karpenter, KEDA, vLLM, KServe, SGLang, Ray and Knative Serving. You get dashboards for the tools you already use without running Prometheus or Grafana yourself. \nMonitoring starts automatically when you enable OTel Container Insights. For your AI inference workloads, you can see queued requests, time to first token, and KV cache usage for each model server. For autoscaling,",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon CloudWatch EKS Container Insights now offers built-in monitoring for open source Kubernetes tools",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudwatch-eks-kubernetes-tools/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "bb66396c1a90a505",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "Python 3.15 已在 Lambda Event Functions 全面推出 (GA)，支援託管執行環境與基礎容器映像檔；同時開放 Lambda Web Functions 公開預覽。這是 Web Functions 在既有 Node.js 之外首次支援的第二種語言，方便直接以 Python 構建 Web API 與應用程式。",
+        "recommended_action": "在測試環境中將既有的 Python Lambda 函數遷移至 Python 3.15 進行相容性與效能回歸測試，並評估 Web Functions 在 API 服務上的適用性。",
+        "summary": "AWS Lambda 支援 Python 3.15 執行環境，並首次為 Lambda Web Functions 導入 Python 預覽支援。",
+        "why_it_matters": "使用 Python 的後端團隊可利用最新語言特性優化 Serverless 服務，並能直接採用 Web Functions 架構統一處理 HTTP 請求，不再受限於 Node.js 執行環境。"
+      },
+      "provider": "aws",
+      "published": "2026-11-20T14:59:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "AWS Lambda now supports creating serverless applications using Python 3.15. Python 3.15 is generally available for Lambda Event Functions and is available in public preview for Lambda Web Functions. This is the first Python runtime for Web Functions, which until now only supported Node.js. With this launch, developers can also build web applications and APIs on Web Functions in Python. Developers can use Python 3.15 as both a managed runtime and a base container image (Event Functions only), and",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda adds support for Python 3.15",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-python-315/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "d0ada42dcb2d209f",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-21T00:27:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "The AWS Quick web app now brings the Quick desktop experience to your browser. Create, share, and use the same agents and skills as on desktop, with the same connectors. Start each day with a daily briefing and a prioritized feed of the email and messages that need your attention. Quick keeps your conversations, agents, and files synchronized across web, desktop, and mobile, so work you start on one surface carries over to the others. Your dashboards, topics, and spaces work as before. \nAddition",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Quick launches a new web experience with updated browser extension and Microsoft 365 add-ins",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-launches-new-web-experience-updated-browser-extension-microsoft-365-add-ins/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "3c7b9ae027b4eb63",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T22:54:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now provides a Primary Endpoint, a DNS name that always resolves to the current primary DB instance in a replica configuration. When you switch over to an Oracle replica, Amazon RDS points the Primary Endpoint to the new primary DB instance, so you don't need to change your application connection strings. Previously, after each switchover, you had to update connection strings or DNS records to point to the new primary DB instance, which ",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for Oracle now supports Primary Endpoint",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-primary-endpoint-v2/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "4027716f32cf927a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T22:40:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda&nbsp;now publishes Event Function state change events to Amazon EventBridge. Lambda emits an event each time an Event Function version changes state because of a customer action, such as creating, updating, publishing, or deleting a function. These events help platform and DevOps teams to trigger automation as soon as a function becomes ready to invoke, an update finishes, or an operation fails, without polling the&nbsp;GetFunction API. \nCustomers use Lambda Event Functions to build A",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda now publishes Event Function state change events to Amazon EventBridge",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-function-state-events/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "d9b0eeecb79a9664",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T22:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports Replica First Patching, which reduces downtime during minor version upgrades. Replica First Patching is available for Enterprise Edition DB instances. With Replica First Patching, you apply a minor version upgrade to a replica in the same AWS Region first while your primary DB instance continues to serve traffic, and then switch over to the replica when you're ready to complete the upgrade. If the replica is in read-only mod",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for Oracle now supports Replica First Patching for reduced downtime",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-replica-first-patching/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "7b411a1d33b07468",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T19:27:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon SageMaker JumpStart now offers a model leaderboard in Amazon SageMaker Studio. You can use it to compare foundation models side by side on throughput, latency, and cost, and then deploy or customize the model that fits your workload. \nComparing models has usually meant reading model cards one at a time and relying on benchmark scores that different sources published under different conditions. The JumpStart leaderboard puts consistent measurements in one view. AWS evaluates every model on",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon SageMaker JumpStart now offers a model leaderboard to compare models on quality, speed, and cost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/1/sagemaker-jumpstart-model-leaderboard/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "f5fd57e765b2f766",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T19:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Vectors now supports up to 40 KB of filterable metadata per vector, up from 2 KB. You can attach and filter on more attributes per vector, such as category, permissions, timestamps, and descriptive tags, so your retrieval-augmented generation (RAG), agentic, and semantic-search applications can narrow results by more of the fields that matter to them. \nS3 Vectors provides native support to store and query vectors in Amazon S3, delivering purpose-built, cost-optimized vector storage and",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Vectors raises the filterable metadata limit to 40 KB per vector",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-vectors-raises-filterable-metadata-40kb-per-vector/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "74f62e56a6d18146",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T19:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda now provides cost optimization recommendations for Event Functions in AWS Trusted Advisor.&nbsp;These recommendations identify on-demand functions&nbsp;where moving to Lambda Managed Instances (LMI) is estimated to reduce costs, and provide configuration guidance for running on LMI. With&nbsp;these recommendations, you can lower your Lambda costs by focusing your efforts on the functions with the greatest estimated savings. \nLMI&nbsp;lets you run Lambda functions on Amazon EC2 instanc",
+      "tags": [
+        "ec2",
+        "lambda"
+      ],
+      "title": "AWS Lambda now provides cost optimization recommendations for Event Functions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-cost-optimization-recommendations/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "8c1e5797531201a3",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T19:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda now supports a batch size of up to 10,000 messages for Amazon Simple Queue Service (Amazon SQS) FIFO queue event source mappings (ESMs) in provisioned mode, up from 10 messages previously. With larger batches, you can process high-volume, ordered workloads such as financial transactions, order processing, and inventory updates with fewer invocations and higher throughput. Lambda continues to preserve message ordering within each message group. \nCustomers use SQS FIFO queues with Lambd",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda now supports a batch size of up to 10,000 messages for Amazon SQS FIFO queues",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-10K-batch-size-SQSFIFO/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "ebf7eda3fadea7a6",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T16:50:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Elastic Container Service (Amazon ECS) now extends Action Logs to include tasks, container instances, clusters, and capacity providers, so you can see why your tasks failed or why your clusters didn't scale as desired. Action Logs provide detailed, timestamped records of the actions Amazon ECS performs on your behalf, and until now covered service deployments and managed daemon updates. With the expanded coverage, you can diagnose task failures and scaling issues yourself, and resolve the",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon ECS Action Logs now cover tasks, container instances, and capacity providers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecs-action-logs-expanded-troubleshooting"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "f4eadfb8ee17355f",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda MicroVMs is now available in 7 additional AWS Regions: Asia Pacific (Osaka), Asia Pacific (Seoul), Canada (Central), Europe (London), Europe (Paris), South America (São Paulo), and US West (N. California). With this launch, you can use Lambda MicroVMs in a total of 21 AWS Regions. \nLambda MicroVMs is a serverless compute primitive that provides VM-level isolation, near-instant launch and resume speeds, and state preservation for executing user or AI generated code.&nbsp; The service e",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda MicroVMs is now available in 7 additional AWS regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-microvms-7-regions"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "44c922bb64966946",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS is announcing the general availability of new low-cost burstable Amazon EC2 T9g instances, which offer the best price performance among general-purpose&nbsp;EC2 instances. These instances are powered by AWS Graviton5 processors and built on the latest sixth generation AWS Nitro cards. T9g instances deliver up to 45% better price performance compared to previous generation T4g instances, and offer four sizes: nano, micro, small, and medium. These instances are designed for workloads requiring",
+      "tags": [
+        "ec2",
+        "rds"
+      ],
+      "title": "Introducing Amazon EC2 T9g instances based on Graviton5",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-t9g-instances-ga/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "a5b57fcad0a6167b",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-20T15:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Lambda now supports creating serverless applications using Node.js 26, for both Lambda Web Functions and Lambda Event Functions. Developers can use Node.js 26 as both a managed runtime and a base container image (Event Functions only). AWS will automatically apply updates to the managed runtime and base image as they become available.  Node.js 26 is the latest long-term support release of Node.js and is expected to be supported for security and bug fixes until April 2029. With this release, ",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Lambda adds support for Node.js 26",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-nodejs-26/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "29eb33240b0fe571",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "問題出在正則表達式引擎及字串大小寫轉換邏輯，官方證實已有 PoC 可達成遠端程式碼執行（RCE）。攻擊者可透過精心構造的輸入字串觸發記憶體損毀，甚至在未通過身分驗證的情況下入侵伺服器。",
+        "recommended_action": "立即排查各環境的 Ruby 版本，並安排無中斷重新部署以升級至官方釋出的修復版本。",
+        "summary": "Ruby 官方修復包含 Ruby2Shell 在內的 7 項記憶體安全弱點，據報可直接未授權攻擊預設 Rails 應用。",
+        "why_it_matters": "本團隊核心業務由 Ruby on Rails、Puma 與 Sidekiq 驅動，此底層直譯器弱點意味著任何接收外部輸入的 API 端點都可能成為 RCE 入口點。"
+      },
+      "provider": null,
+      "published": "2026-11-19T08:42:11+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "rails",
+        "ruby"
+      ],
+      "summary": "Ruby contains seven memory-safety flaws in its regular expression engine and its string case-conversion code. For five of them, its maintainers say, proof-of-concept exploits, or PoCs, have shown that crafted input can run code on the machine.\n\n\"We are aware of PoCs that prove some of them can be used to trigger remote code execution,\" the maintainers said.\n\nThe project released fixed versions",
+      "tags": [],
+      "title": "Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth",
+      "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "fb98039a3f6f8d21",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "雖然近期陸續揭露高威脅層級漏洞與雲端服務中斷事件，但監控數據顯示尚未出現廣泛的自動化攻擊蠕蟲或大規模野外利用。資安團隊仍將防禦重點放在關鍵邊界軟體的快速修補。",
+        "recommended_action": "盤點基礎架構中所有 NGINX 節點的配置，確認其暴露於公網的模組設定。",
+        "summary": "SANS ISC 針對近期接連爆發的 NGINX2Shell 及 Java 重大弱點評估整體威脅情勢，說明未提升警限的原因。",
+        "why_it_matters": "NGINX 是團隊 Kubernetes 與邊界反向代理的核心組件，即使整體威脅警戒未升級，內部仍須掌握邊界曝險狀態以免淪為標靶。"
+      },
+      "provider": null,
+      "published": "2026-11-18T19:54:50+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "nginx"
+      ],
+      "summary": "About a month ago, we went to Infocon Yellow for the first time in a few years. We decided to address the php2shell vulnerability and alert our readers to its significant impact. Following php2shell, we had a number of vulnerabilities and events that may also have scored high enough to trigger an Infocon \"Yellow\" &#x5b;infocon&#x5d;. In the last few days, we had a major Microsoft 365 outage, a critical vulnerability in Java, and a critical vulnerability in NGINX, which was disclosed today.&#xd;",
+      "tags": [],
+      "title": "Java4Shell, NGINX2Shell and more: Why we are not at \"Yellow\", (Wed, Nov 18th)",
+      "url": "https://isc.sans.edu/diary/rss/33532"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "04e49dcbdb745733",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該弱點自 2015 年 1.9.5 版本起便潛伏於 open-source 程式碼中，只要伺服器啟用 HTTP/2 傳輸協定即可被觸發。F5 已在 1.31.9 與 1.30.7 釋出安全更新以防範此記憶體安全問題。",
+        "recommended_action": "盡速將 NGINX 容器映像檔推升至 1.31.9 或 1.30.7 以上；無法立即更新時，應暫時在設定檔中移除 `http2` 參數。",
+        "summary": "NGINX HTTP/2 存在長達 10 年的嚴重弱點 CVE-2026-123007 (nginx2root)，允許未授權遠端代碼執行。",
+        "why_it_matters": "團隊在 Docker 容器與 Kubernetes Ingress 大量使用 NGINX 並預設啟用 HTTP/2，攻擊者無需登入即可奪取反向代理層權限甚至滲透後端服務。"
+      },
+      "provider": null,
+      "published": "2026-11-18T18:31:17+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "nginx"
+      ],
+      "summary": "A flaw in NGINX's HTTP/2 support can allow an attacker to run code on servers with HTTP/2 enabled, without needing to log in.\n\nThe decade-old flaw, CVE-2026-123007, dubbed \"nginx2root,\" has been present in NGINX's open-source code since version 1.9.5, released on September 22, 2015. Fixed versions 1.31.9 and 1.30.7 came out today.\n\nF5, the company behind NGINX, says attackers can run code where",
+      "tags": [],
+      "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
+      "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "533b590042a01508",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者發布了 1.26.1 與 1.26.2 兩個受污染版本，利用常駐腳本在每次 Python 啟動時自動收集環境變數與本機憑證並回傳至外部伺服器。多家資安廠商已同步發出警告。",
+        "recommended_action": "檢查專案相依性鎖定檔確保未引用受害版本，並針對可能受影響的 CI/CD 環境進行 API 金鑰與 Secret 輪換。",
+        "summary": "微軟官方 PyPI 套件 agent-framework 遭供應鏈攻擊，被植入竊取雲端憑證的惡意程式碼。",
+        "why_it_matters": "團隊若在 Python 腳本、自動化工具或 CI/CD pipeline 中引入該套件，將直接導致部署金鑰與雲端存取權限全數外洩。"
+      },
+      "provider": null,
+      "published": "2026-11-18T06:45:26+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Threat actors have compromised Microsoft's agent-framework package to push a credential stealer, according to reports from Aikido, Chainguard, Endor Labs, OX Security, SafeDep, Socket, StepSecurity, and Google-owned Wiz.\n\nThe malicious versions, 1.26.1 and 1.26.2, were published 33 minutes apart on November 17, 2026, and are designed to run a credential stealer on every Python start. As of",
+      "tags": [],
+      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
+      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": "source_fairness",
+      "id": "6bab39afba048d48",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-17T19:34:20+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "A malicious widget can bypass the security filter that Telegram added to its Android app last week and run code outside it, according to NebuSec, a security company.\n\nWidgets are small interactive blocks that bots send inside chat messages, and their JavaScript runs on the user's phone. The researchers ran their demonstration on a Telegram test server, because only approved bots can send",
+      "tags": [],
+      "title": "Researchers Claim Two RCE Exploits That Bypass Telegram’s New Android Defenses",
+      "url": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": "source_fairness",
+      "id": "88d6d55f0b06ce11",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-17T12:25:06+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it.\n\nIn March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked like it came from GitHub's official checkout tool. They even labeled it a",
+      "tags": [],
+      "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
+      "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "0ffb535423a979a5",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此資安通報標記了 Nokogiri 隨附的第三方 C 語言模組風險。若未更新至修復版本，惡意 XML 內容可能會穿透上層 Ruby 封裝進而影響執行環境穩定性。",
+        "recommended_action": "於專案目錄執行 `bundle update nokogiri`，確認更新至包含安全修復的最新釋出版。",
+        "summary": "Nokogiri 發布安全性公告，通報其封裝的底層相依函式庫存在安全弱點。",
+        "why_it_matters": "Rails 專案普遍依賴 Nokogiri 處理 HTML 淨化與 XML 剖析，相依層弱點會波及背景任務與資料處理流程。"
+      },
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432824+00:00",
+      "severity": "high",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Vulnerable dependencies in Nokogiri",
+      "tags": [],
+      "title": "GHSA-fq42-c5rg-92c2: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-fq42-c5rg-92c2"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "f889c29129b42182",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "更新主要針對預先編譯的 gem 所自帶的 XSLT 樣式表解析引擎，防止解析惡意樣式表時產生記憶體損毀。若部署環境採用系統原生函式庫，則需依賴作業系統層級的安全補丁。",
+        "recommended_action": "將 Gemfile 中的 `nokogiri` 依賴版本推進至整合 libxslt 1.1.43 的最新版本並重新打包容器。",
+        "summary": "Nokogiri 更新內建打包的 libxslt 至 v1.1.43，修補多個已知 CVE 漏洞。",
+        "why_it_matters": "若系統內部有處理報表輸出或特定 XML/XSL 轉換，舊版容易遭受惡意文件攻擊導致行程異常終止。"
+      },
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432374+00:00",
+      "severity": "high",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Nokogiri updates packaged libxslt to v1.1.43 to resolve multiple CVEs",
+      "tags": [],
+      "title": "GHSA-mrxw-mxhj-p664: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-mrxw-mxhj-p664"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "068e176d4856a044",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "漏洞成因為 libxml2 在計算 XML 元素或結構大小時發生整數換行或溢位（Integer Overflow / Wraparound），可能引發越界記憶體存取甚至崩潰。Nokogiri 藉由升級內嵌的 libxml2 解決此威脅。",
+        "recommended_action": "更新 `nokogiri` gem 至已修正整數溢位問題的版次，若使用系統套件編譯則同步更新 Linux 基礎映像檔的 `libxml2`。",
+        "summary": "libxml2 發生整數溢位弱點，連帶影響使用該函式庫的 Nokogiri 套件。",
+        "why_it_matters": "在 Sidekiq 或 Rails 控制器中解析非信任來源的 XML/HTML 文件時，攻擊者可藉此發動阻斷服務（DoS）攻擊造成服務癱瘓。"
+      },
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432310+00:00",
+      "severity": "high",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Integer Overflow or Wraparound in libxml2 affects Nokogiri",
+      "tags": [],
+      "title": "GHSA-cgx6-hpwq-fhv5: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-cgx6-hpwq-fhv5"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "5680bd97ec0b590e",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432798+00:00",
+      "severity": "medium",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Nokogiri updates packaged libxml2 to v2.10.4 to resolve multiple CVEs",
+      "tags": [],
+      "title": "GHSA-pxvg-2qj5-37jq: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-pxvg-2qj5-37jq"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "18aa02661e5bf8a7",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432618+00:00",
+      "severity": "medium",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Nokogiri update packaged libxml2 to v2.12.5 to resolve CVE-2024-25062",
+      "tags": [],
+      "title": "GHSA-xc9x-jj77-9p9j: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-xc9x-jj77-9p9j"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "e6a39244349d3667",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432403+00:00",
+      "severity": "medium",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Update bundled libxml2 to v2.10.3 to resolve multiple CVEs",
+      "tags": [],
+      "title": "GHSA-2qc6-mcvw-92cw: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-2qc6-mcvw-92cw"
+    },
+    {
+      "board": "tech",
+      "category": "security",
+      "demoted": null,
+      "id": "29a0271d508aed8a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-17T07:11:36.432339+00:00",
+      "severity": "medium",
+      "source_type": "security",
+      "stack_match": [
+        "nokogiri"
+      ],
+      "summary": "Nokogiri updates packaged dependency on libxml2 from 2.9.10 to 2.9.12",
+      "tags": [],
+      "title": "GHSA-7rrm-v45f-jp64: nokogiri",
+      "url": "https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-7rrm-v45f-jp64"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "0b5f35342ecc69a5",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "gpt",
+        "claude",
+        "openai"
+      ],
+      "llm": {
+        "detail": "兩款模型已在 API 正式提供，識別碼分別為 gpt-6.2-astra 與 gpt-6.2-sol。Astra 主打高難度運算，定價調降至每百萬 input token $8 與 output token $40（為 6 Astra 的八折）；Sol 則針對日常任務提供更高性價比。",
+        "recommended_action": "在測試環境中將既有 API 呼叫的 model 參數替換為 gpt-6.2-sol 或 gpt-6.2-astra，比對輸出品質與花費差異。",
+        "summary": "OpenAI 推出 GPT-6.2 Astra 與 GPT-6.2 Sol，並降低旗艦推論 API 費用。",
+        "why_it_matters": "後端服務（如 Python 或 Ruby/Rails 串接 AI API）的推論成本能立即降低 20%，同時可考慮以 Sol 取代成本較高但非核心任務的推論呼叫。"
+      },
+      "provider": null,
+      "published": "2026-11-17T22:38:52+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "GPT‑6.2 Astra and GPT‑6.2 Sol\nOpenAI:\n\nWe’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work.\n\nThey're available in the API as gpt-6.2-astra and gpt-6.2-sol. I shipped LLM 0.38 with support for the new models.\n6.2 Astra is 80% of the price of 6 Astra - $8/MTok input and $40/MTok output, the same price as Claude Fable 5.2 (which was also 80% of its predecessor). 6 Astra and Fable 5 were both $10/$50. Th",
+      "tags": [],
+      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
+      "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "8b57b72566ad3c58",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "gemini"
+      ],
+      "llm": {
+        "detail": "本次修正針對先前漏掉的推論層級設定，Hydrogen 與 Neon 現已支援 xhigh。實測顯示 Hydrogen 在 xhigh 設定下的輸出 token 數會從 high 的 5,311 暴增至 31,477，推論成本相差近 8 倍。",
+        "recommended_action": "透過 pip 升級 llm-gemini 至 0.38.1，並檢查配置檔中的 reasoning level 設定，避免在常態排程中開啟 xhigh。",
+        "summary": "llm-gemini 發布 0.38.1，補齊 Gemini 4 Hydrogen 與 Neon 的 xhigh 推論強度支援。",
+        "why_it_matters": "若在自動化腳本或 Python CLI 中使用該套件串接 Gemini 4，誤設或未限制推論等級可能會導致 output token 暴增並帶來無預期的 API 帳單支出。"
+      },
+      "provider": null,
+      "published": "2026-11-20T03:01:57+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: llm-gemini 0.38.1\n        Gemini 4 Carbon only supports low, medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level.\nI missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release.\nThe xhigh setting for Hydrogen makes a significant difference. I updated my Gemini 4 comparison grid - note how Hydrogen at high used 5,311 output tokens and cost 3.99 cents, but the same model at xhigh used 31,477 ou",
+      "tags": [],
+      "title": "llm-gemini 0.38.1",
+      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "8145fefb47ff1ca9",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "預先測試結果顯示，該模型在長篇文檔分析中的資訊檢索完整性、引用來源關聯性及報告結構品質皆有明顯進步。這驗證了 frontier model 在金融等高度要求事實正確性與可驗證性的垂直領域表現。",
+        "recommended_action": "若內部系統有 RAG 或文檔自動摘要管線，可安排一組金融或長文本測試集進行 GPT-6 Astra 的成效驗證。",
+        "summary": "Hebbia 評測指出 GPT-6 Astra 在金融研究場景大幅提升資料涵蓋率與引用準確度。",
+        "why_it_matters": "對於利用 Rails 或 Next.js 搭建內部 RAG 知識庫或數據分析後台的架構而言，引用準確度的提升能顯著降低幻覺率，簡化後端資料驗證邏輯。"
+      },
+      "provider": null,
+      "published": "2026-11-20T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+      "tags": [],
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "url": "https://openai.com/business/customer-stories/hebbia"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "02f125d9c6cc4401",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "gemini"
+      ],
+      "llm": {
+        "detail": "Google 在現有 Hydrogen、Argon 與 Carbon 產品線外追加了 Neon 模型，使 Gemini 4 系列的定價階層更加複雜。該外掛更新及時整合了新模型呼叫，便於開發者測試其性能與價格平衡點。",
+        "recommended_action": "更新至 llm-gemini 0.38 後，利用作者維護的 Gemini 4 比較表重新試算專案預期使用量的 API 支出。",
+        "summary": "llm-gemini 0.38 釋出，新增 Google Gemini 4 Neon 模型支援。",
+        "why_it_matters": "使用 Python 後端串接 Google LLM 服務的團隊，需要精確掌握各模型間的計價差異與優惠期限，以避免部署到正式環境時推論成本超標。"
+      },
+      "provider": null,
+      "published": "2026-11-18T23:59:20+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: llm-gemini 0.38\n        Today Google introduced Gemini 4 Neon. I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse.\nPreviously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price, and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st December once their initial discount pricing expires.\nThe Neon announcement pretends that Argon doe",
+      "tags": [],
+      "title": "llm-gemini 0.38",
+      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "68ddb817fe4001c0",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "研究顯示該模型成功最佳化了 Jalapeño 晶片所使用的電路，並改善了 RISC-V 核心設計。這象徵 frontier model 在硬體描述語言（HDL）及硬體工程邏輯等極端嚴苛架構上的推理能力有所突破。",
+        "recommended_action": "",
+        "summary": "OpenAI 展示 GPT-6 Astra 於硬體電路最佳化與 RISC-V 核心設計的成效。",
+        "why_it_matters": "底層系統邏輯與微架構設計能力的提升，意味著大型語言模型在處理編譯器優化、低階演算法與系統級並行設計時能提供更可靠的輔助。"
+      },
+      "provider": null,
+      "published": "2026-11-18T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+      "tags": [],
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "8f6af8c44a4a1bfb",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "新模型涵蓋 ChatGPT Work、Codex 與 API，主打大幅改善的專業輸出表現、程式碼生成速度以及電腦操作（computer use）能力。兩款模型皆以降低每單位 token 成本為目標，加速企業自動化應用落地。",
+        "recommended_action": "關注 IDE 擴充套件或內部開發工具的模型版本更新，評估在團隊日常程式碼審查與重構工作流程中引入 GPT-6.2。",
+        "summary": "OpenAI 全面推出 GPT-6.2 Astra 與 Sol，強化程式編寫與電腦操作功能。",
+        "why_it_matters": "團隊在日常開發中使用 Codex 或基於 API 的輔助寫程式工具時，將可獲得更精準的程式碼生成與重構建議，直接提升 TypeScript、Go 或 Ruby 的交付效率。"
+      },
+      "provider": null,
+      "published": "2026-11-17T17:45:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+      "tags": [],
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "b0c1b6250591975f",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "為解決原生 <select> 下拉選單在不同瀏覽器（尤其是 Chrome）外觀不一致且不易美化的問題，作者透過 AI 輔助建立各瀏覽器渲染範例頁面。該專案提煉出簡潔的純 CSS 方案，無需額外 JS 即可達到美觀且相容的效果。",
+        "recommended_action": "檢視前端共用元件庫中的 Select 元件，參考該實驗的 CSS 設定精簡自訂樣式碼，減少非必要的第三方 UI 套件依賴。",
+        "summary": "開發者利用 Claude Fable 5.2 整理出原生 HTML select 跨瀏覽器 CSS 樣式指南。",
+        "why_it_matters": "在 React 或 Next.js 前端專案中，過度依賴自訂下拉選單套件常會拖慢效能並破壞無障礙（a11y）支援，改用精準調校的純 CSS 能輕量化 bundle 大小並維持原生行為。"
+      },
+      "provider": null,
+      "published": "2026-11-22T19:45:06+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Tool: Select Styling Specimens\n        I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome:\n\nSo I had Claude Fable 5.2 build me this page showing all of the ways they can be styled:\n\nBuild an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser\n\nAfter some experimentation I've decided my favorite CSS for select boxes is this:\nselect {",
+      "tags": [],
+      "title": "Select Styling Specimens",
+      "url": "https://simonwillison.net/2026/Nov/22/select-styling/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "1a10f1676d46fc01",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "文章剖析了 Perplexity 如何量化衡量語言模型在預測下一個 token 時的不確定性，並說明為何此數值能提供跨世代模型的客觀橫向對比。透過統一評量標準，工程師能擺脫主觀基準測試，建立更精準的模型能力評估體系。",
+        "recommended_action": "在內部的 LLM 評估或 CI/CD eval pipeline 中，納入 Perplexity 等標準定量指標來客觀追蹤模型表現。",
+        "summary": "技術專文深入探討 Perplexity（困惑度）作為評估 AI 模型能力的標準化指標。",
+        "why_it_matters": "團隊在規劃自有知識庫、Fine-tuning 流程或挑選基礎模型時，具備嚴謹的統計指標有助於在 Python 評測管線中建立自動化的模型質量監控機制。"
+      },
+      "provider": null,
+      "published": "2026-11-22T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+      "tags": [],
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "dc9b4a0c426ddc42",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該專案結合 AI 輔助開發，目標是兼顧本機開發與生產環境，提供高效能且統一的 Python Web 應用執行環境。Dumpleton 也正以極為詳盡的技術日誌公開其設計思路與實作進程。",
+        "recommended_action": "追蹤該專案的公開開發日誌與 GitHub repository，評估未來取代 Uvicorn 或 Gunicorn 的可行性。",
+        "summary": "mod_wsgi 作者 Graham Dumpleton 推出以 Rust 編寫的新世代 Python ASGI/WSGI 伺服器 Muru。",
+        "why_it_matters": "對於在 Kubernetes 或 Docker 內混用 Puma (Ruby) 與 Gunicorn/Uvicorn (Python) 的團隊而言，Rust 撰寫的伺服器有望大幅降低記憶體足跡並提升 ASGI 吞吐量。"
+      },
+      "provider": null,
+      "published": "2026-11-21T23:56:28+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Muru\nGraham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since.\nMuru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production.\nAs he did with wrapture, he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process.\nHere's everything he's published ",
+      "tags": [],
+      "title": "Muru",
+      "url": "https://simonwillison.net/2026/Nov/21/muru/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "f27b1f34ce20932c",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "該聲明指出相關方法能進一步推展至廣義黎曼假說，且無假設的形式化推論過程展現了 LLM 在極高難度純數學推理領域的潛在能力。",
+        "recommended_action": "暫時觀望學術界同行審查（peer review）與驗證結果，切勿過度解讀單一宣告。",
+        "summary": "數學家宣稱藉由 Claude 協作推導出黎曼假說（Riemann Hypothesis）的證明並完成形式化驗證。",
+        "why_it_matters": "顯示前尖端 LLM 正在從單純程式碼輔助推進至高階形式化驗證與嚴密邏輯推論，未來可直接強化靜態代碼分析與合約驗證工具的深度。"
+      },
+      "provider": null,
+      "published": "2026-11-20T16:30:48+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one ",
+      "tags": [],
+      "title": "Quoting Levent Alpöge",
+      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "7ad44f990f0c53ef",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該機制整合了模型層級訓練防護、系統安全護欄（Safeguards）、即時異常存取偵測與政策執法，旨在防止惡意行為者透過大量 API 調用反向竊取模型能力。",
+        "recommended_action": "檢視目前內部批次調用 API 與合成資料生成的流量特徵，確保符合官方安全規範並加入適當的 retry 與 backoff 機制。",
+        "summary": "OpenAI 揭露其防禦對抗性模型蒸餾（Adversarial Distillation）的多層次防護架構。",
+        "why_it_matters": "依賴 OpenAI API 構建專屬微調模型或產品的團隊，若被系統誤判為高頻或探測性調用，可能會面臨 API 被限流或封鎖的風險；同時也為自建模型團隊提供了防禦智財外流的架構參考。"
+      },
+      "provider": null,
+      "published": "2026-11-20T10:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+      "tags": [],
+      "title": "Combatting adversarial distillation",
+      "url": "https://openai.com/index/combatting-adversarial-distillation"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "478ea25aeed3c997",
+      "importance": "high",
+      "keyword_match": [
+        "gpt"
+      ],
+      "llm": {
+        "detail": "攻擊者利用自動化機器人大量註冊免費試用帳號，濫用產品背後的 GPT-4 等高價 API，進而轉售運算額度或執行惡意商業任務，造成極高的 API 成本負擔。",
+        "recommended_action": "盤點現有 AI 應用的試用註冊機制，導入信用評估、手機驗證碼或信用卡預先授權以阻絕自動化羊毛黨。",
+        "summary": "ChatPRD 創辦人揭露嚴重的免費試用 Token 盜用與轉售詐欺現象。",
+        "why_it_matters": "若在 Rails/Next.js 等前瞻 Web 應用中提供免費 AI 額度而缺乏嚴格的 Devise/CAPTCHA 防護，帳單極易因殭屍帳號攻擊而瞬間暴增。"
+      },
+      "provider": null,
+      "published": "2026-11-20T02:49:57+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Token fraud is here and it’s BAD (YouTube)\nClaire Vo runs ChatPRD, an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time.\nIn this YouTube video (see also the accompanying Twitter post) Claire describes the flood of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial",
+      "tags": [],
+      "title": "Token fraud is here and it’s BAD (YouTube)",
+      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "c1a2af93db54bfcf",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該評測著重於模型能否從實驗數據中歸納推理，並在多個候選化合物中精確篩選出具潛力的先導藥物，檢視 LLM 在生物化學領域的專業限制與優勢。",
+        "recommended_action": "",
+        "summary": "新基準測試 MedChemBench 評估 AI 模型在早期藥物研發中的分子結構理解與推理能力。",
+        "why_it_matters": "展現出特定領域 Benchmark 正在從單純問答轉向複雜專業決策與推理驗證，對需要結合 Python 科學計算與生物資訊數據管道的團隊具指標意義。"
+      },
+      "provider": null,
+      "published": "2026-11-20T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+      "tags": [],
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "url": "https://openai.com/index/introducing-medchembench"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "9342dbf934e428aa",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該系統結合工作流程自動化與程式碼模型，能主動分析服務執行期瓶頸，甚至自動提出最佳化修改建議以確保 ChatGPT 在大規模負載下的低延遲。",
+        "recommended_action": "評估將現有 APM 效能警報與 LLM 腳本結合，嘗試自動化生成初步的效能診斷分析報告。",
+        "summary": "OpenAI 建立由 Codex 驅動的 Performance Factory 自動偵測並修復效能瓶頸。",
+        "why_it_matters": "示範了利用 AI Agent 結合 CI/CD 自動分析 Go/Python 服務延遲與 memory profile 的可行性，能為維運大型 Kubernetes 叢集的 SRE 團隊提供自動化排障新思路。"
+      },
+      "provider": null,
+      "published": "2026-11-19T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+      "tags": [],
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "a890a236270cc5e3",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該架構針對紅隊演練與資安事件調查設計，提供完整的安全護欄設置、環境配置指引以及即時活動監控，以防資安測試操作失控或外洩敏感資訊。",
+        "recommended_action": "參考其架構中的隔離與存取控制原則，加固內部安全掃描與滲透測試 pipeline 的權限邊界。",
+        "summary": "Daybreak Red 發布受監督資安調查參考架構，涵蓋安全控制與監控配置。",
+        "why_it_matters": "提供團隊在自建 Docker/K8s 基礎架構中執行高權限自動化檢測工具時的隔離標準與審計範本。"
+      },
+      "provider": null,
+      "published": "2026-11-19T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "tags": [],
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red"
+    }
+  ],
+  "meta": {
+    "date": "2026-11-23",
+    "enriched": {
+      "ai": true,
+      "cloud": true,
+      "frontend": true,
+      "security": true
+    },
+    "rendered": {
+      "2026-11-23": "sha256:74b790f2bd950118"
+    },
+    "schema_version": 1,
+    "sources": {
+      "ghsa": {
+        "count": 168,
+        "status": "ok"
+      },
+      "hn:ai:LLM OR GPT OR Claude OR OpenAI OR Anthropic": {
+        "count": 7,
+        "status": "ok"
+      },
+      "hn:frontend:react OR frontend": {
+        "count": 20,
+        "status": "ok"
+      },
+      "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+        "count": 28,
+        "status": "ok"
+      },
+      "https://azure.microsoft.com/en-us/updates/feed/": {
+        "count": 0,
+        "status": "ok"
+      },
+      "https://blog.talosintelligence.com/rss/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://deepmind.google/blog/rss.xml": {
+        "count": 100,
+        "status": "ok"
+      },
+      "https://feeds.feedburner.com/TheHackersNews": {
+        "count": 50,
+        "status": "ok"
+      },
+      "https://huggingface.co/blog/feed.xml": {
+        "count": 915,
+        "status": "ok"
+      },
+      "https://isc.sans.edu/rssfeed_full.xml": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://krebsonsecurity.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://openai.com/blog/rss.xml": {
+        "count": 1422,
+        "status": "ok"
+      },
+      "https://simonwillison.net/atom/everything/": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://thedfirreport.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://unit42.paloaltonetworks.com/feed/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://www.reddit.com/r/netsec/.rss": {
+        "error": "Client error '404 Not Found' for url 'https://www.reddit.com/r/netsec/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "status": "failed"
+      },
+      "npm:frontend:react,axios": {
+        "count": 20,
+        "status": "ok"
+      },
+      "osv": {
+        "count": 155,
+        "status": "ok"
+      },
+      "rails/rails": {
+        "count": 10,
+        "status": "ok"
+      },
+      "reddit:frontend:reactjs": {
+        "error": "Client error '403 Blocked' for url 'https://www.reddit.com/r/reactjs/new.json?limit=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "status": "failed"
+      },
+      "rubygems:backend:rails,sidekiq": {
+        "count": 20,
+        "status": "ok"
+      }
+    }
+  }
+}
