@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kdan Tech Radar — Week 49 (2026-11-23 ~ 2026-11-30)</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <a class="brand" href="../index.html">Kdan Tech Radar</a>
+  <span class="wordmark">Intelligence Brief</span>
+  <span class="spacer"></span>
+  <a class="navlink" href="../index.html">Home</a>
+  <a class="navlink" href="2026-11-23.html">← 2026-11-23</a>
+  
+</div></div>
+
+<div class="wrap">
+  <header class="brief-head">
+    <div class="kicker">Weekly Intelligence Brief · Week 49, 2026</div>
+    <h1>情資週報</h1>
+    <div class="byline">2026-11-23 ~ 2026-11-30</div>
+    
+  </header>
+
+  <div class="tabs">
+    
+    <input type="radio" name="board" id="tab-tech" class="tab-radio" checked>
+    
+    <input type="radio" name="board" id="tab-news" class="tab-radio">
+    
+    
+    <label class="tab-label" for="tab-tech">技術資訊</label>
+    
+    <label class="tab-label" for="tab-news">新聞</label>
+    
+
+    <div class="panels">
+    
+      <section class="tab-panel tab-panel--tech">
+      
+        <div class="kpi-row">
+          <div class="kpi kpi--total"><span class="kpi-num">14</span><span class="kpi-label">TOTAL</span></div>
+          <div class="kpi kpi--critical"><span class="kpi-num">0</span><span class="kpi-label">CRITICAL</span></div>
+          <div class="kpi kpi--high"><span class="kpi-num">0</span><span class="kpi-label">HIGH</span></div>
+          <div class="kpi kpi--medium"><span class="kpi-num">0</span><span class="kpi-label">MEDIUM</span></div>
+          <div class="kpi kpi--normal"><span class="kpi-num">14</span><span class="kpi-label">NORMAL</span></div>
+        </div>
+        <div class="counts">
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>4</strong> frontend</span>
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>15</strong> cloud</span>
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>10</strong> ai</span>
+          
+        </div>
+
+        
+
+        <h2 class="section-head">By Category</h2>
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">frontend<span class="cat-count">4</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-26</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-edae846a-20261125">react 0.0.0-experimental-edae846a-20261125</a></h3>
+              <div class="summary"><p>React 發布 2026-11-25 實驗版本（experimental channel）。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>由於此版本缺乏穩定性承諾且 API 隨時可能更動，非必要情況下混用 experimental build 會對使用 React 與 Next.js 的專案造成相依衝突與破壞性變更風險。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>生產環境保持鎖定當前的穩定版本（如 React 18 或 19 GA），無需對此實驗版本採取動作。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>此版本為 React 核心團隊透過自動化工作流發布的實驗快照，通常包含未發布的底層架構改動、Concurrent 模式調整或 React Compiler 相關原型功能。官方未附帶正式 release notes，屬於開發過渡階段產物。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-25</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-92bb0678-20261124">react 0.0.0-experimental-92bb0678-20261124</a></h3>
+              <div class="summary"><p>React 發布基於 commit 92bb0678 的實驗性預覽版本。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊若正在評估實驗性功能（例如新型態的 Server Actions 或微前端載入架構），可用於本機概念驗證，但絕不可合併進 production 分支。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>維持 package-lock.json 鎖定狀態，忽略此次例行自動化發布。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該 release 主要供 Meta 內部驗證以及合作框架（如 Next.js Canary 分支）進行跨專案 CI 整合測試。內部程式碼可能包含暫存性質的 Server Components 或渲染排程調校。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-89d7b2b4-20261123">react 0.0.0-experimental-89d7b2b4-20261123</a></h3>
+              <div class="summary"><p>React 釋出 experimental-89d7b2b4 自動快照版本。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>直接在專案中使用 experimental SHA 版號會使 TypeScript 型別定義與 React 官方文件脫鉤，增加除錯成本。</p></div>
+              
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>屬於 React 主分支日常推進過程中的例行快照釋出，針對特定 commit 的內部改動進行打包。未通過廣泛社群測試與向後相容驗證。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: react</span>
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://www.npmjs.com/package/react/v/0.0.0-experimental-64e28797-20261123">react 0.0.0-experimental-64e28797-20261123</a></h3>
+              <div class="summary"><p>React 釋出 2026-11-23 當日較早之實驗構建版本（commit 64e28797）。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若 CI/CD 流程誤用 npm tag（如未鎖定確切版本號或設為 floating range），可能意外拉取到非預期的實驗版本，進而中斷前端 Docker 映像檔建置。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>檢查 package.json 與 Dockerfile，確認 react 及 react-dom 未配置 experimental 或 canary 通配符。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>此為同一開發週期內多個連續建置之一，通常用於驗證單一 PR 或修正內部 monorepo 的整合問題，稍後已被後續 commit 取代。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">cloud<span class="cat-count">15</span></summary>
+            <div class="cards">
+            
+            </div>
+            
+            <details class="also-noted">
+              <summary>Also noted (15)</summary>
+              <ul>
+                <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/">Amazon S3 Files now supports mounting from agents outside your VPC</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/">AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/">AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/">Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/">Amazon S3 Metadata removes the monthly fee for live inventory tables</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/">Amazon S3 now supports reading parts of multipart uploads in progress</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/">Amazon S3 Storage Lens now supports metrics for S3 Tables</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/">Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/">Amazon EMR introduces system tables for observability, auditing, and usage analytics</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/">AWS announces gated preview of Amazon EC2 at the edge</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/">AWS Systems Manager Cloud Extensions is now generally available</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/">AWS announces Payments Manager</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/">Announcing Amazon EC2 High Memory U8inh instances</a> <span class="when">— 2026-11-29</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/">Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost</a> <span class="when">— 2026-11-27</span></li><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/">Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25</a> <span class="when">— 2026-11-26</span></li>
+              </ul>
+            </details>
+            
+          </details>
+          
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">ai<span class="cat-count">10</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-26</span>
+              </div>
+              <h3><a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench">Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</a></h3>
+              <div class="summary"><p>llama.cpp 推出針對 AMD Ryzen CPU 與 Radeon GPU 的效能基準測試儀表板。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對於在 Kubernetes 或 Docker 容器環境中自託管開源 LLM 的團隊，AMD 硬體常具備較高的性價比；此儀表板有助於在地端推論硬體選型與 ROI 評估時獲得準確參考。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>若團隊有意在內部自建或邊緣節點執行 llama.cpp 推論服務，可參考該儀表板以評估目標 AMD 硬體配備的實際 token/s 表現。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該儀表板提供社群實測量化數據，讓開發者能直接評估在 AMD 消費級硬體（如 Ryzen APU 及 Radeon 顯示卡）上執行 ROCm 與 Vulkan 後端的推論表現與吞吐量，便於評估非 NVIDIA 硬體的部署可行性。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-26</span>
+              </div>
+              <h3><a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin">Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</a></h3>
+              <div class="summary"><p>NVIDIA 推出 Nemotron 3.5 Parse 生態系更新，聚焦開源資料集、模型微調與推論加速。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>在 Rails、Go 或 Python 後端系統中，傳統透過 Nokogiri 或基礎 OCR 解析複雜 PDF/發票往往脆弱且難維護，改用專用文件解析模型能穩定輸出結構化 JSON，大幅強化 ETL 流程。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>針對後端目前依賴傳統 OCR 或正規表達式處理複雜報表與 PDF 的服務，評估導入 Nemotron 3.5 Parse 作為微服務以改進文件結構化能力。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該技術著重於解析複雜非結構化文件與 PDF，透過釋出高質量開源訓練資料、微調工具鏈與最佳化推論引擎，大幅降低視覺與文件解析模型在生產環境的部署延遲並提升表格提取準確度。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">GPT-6 models demonstrate intrinsic protein-design capabilities</a></h3>
+              <div class="summary"><p>GPT-6 模型展現內建蛋白質設計能力，並經實驗室實證具備跨標靶結合力。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對於利用 Python 構建生物資訊或數據科學計算管線的團隊，代表未來可能直接整合通用 LLM API 來替代部分昂貴或難以維護的專用推論模型。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>關注該研究釋出的驗證腳本與技術報告，評估 Python 資料科學管線中導入 LLM 輔助分子與序列推論的潛在切入點。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該模型無需依賴傳統專用結構預測模型，僅透過邏輯推理與程式碼生成即可產出蛋白質結構與序列。實驗室測試顯示其在五個不同標靶上均表現出實際結合能力，顯示通用模型進入生物結構設計領域的潛力。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://openai.com/index/searching-for-distant-planets-with-astra">Searching for distant planets with Astra</a></h3>
+              <div class="summary"><p>業餘天文學家利用 Codex 與 Astra 於 NASA 開放資料中成功探勘潛在系外行星。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>證明了 Python 搭配 LLM 能顯著降低巨量非結構化資料前處理的門檻，但對標準 Web 與微服務架構並無直接技術影響。</p></div>
+              
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該專案展示結合程式碼生成與向量檢索工具處理 Kepler 與 TESS 望遠鏡的海量時序資料，將傳統複雜的天文物理分析流程腳本化與自動化。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: go</span>
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://openai.com/business/customer-stories/clay-plugins-openai">Clay helps sales teams win with Codex and ChatGPT</a></h3>
+              <div class="summary"><p>Clay 整合 ChatGPT 與 Codex 技術，協助業務團隊將數據轉化為自動化銷售策略。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若團隊在 Rails 或 Next.js 架構下開發 B2B SaaS 或 CRM 相關功能，可借鑑此架構，利用 Sidekiq 等非同步佇列調用模型處理複雜資料管道與自動化銷售打標。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>檢視現有後端系統的潛在客戶資料工作流，評估在 Sidekiq Worker 中引入 LLM 進行資料清理與自動化分類的可行性。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該平台透過模型進行深入的市場與潛在客戶研究，並結合高階推理能力規劃 GTM（Go-to-market）行動。此整合展示了生成式 AI 如何從單純對話擴展到企業核心銷售資料處理與決策工作流。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://openai.com/business/customer-stories/intentful-dots">How Intentful uses dots to make more time for growth</a></h3>
+              <div class="summary"><p>Intentful 運用 AI Agent「Aria」自動化網站研究、提案撰寫與日常營運訊息處理。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若團隊正在用 Next.js 或 Rails 開發內部自動化工具，此類將網頁爬蟲與主動式 LLM 工作流程結合的架構具備很高的實作參考價值。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>評估內部是否有繁瑣的外部資料收集或提案流程，可先用 LangChain 或 Vercel AI SDK 串接 API 打造 POC。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>透過結合特定業務脈絡的自主 Agent，系統能主動標記潛在問題並自動處理例行任務，大幅壓縮前期調研與跨系統溝通時間。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://openai.com/business/customer-stories/ifood">How iFood scales coding agents across 15,000 repositories</a></h3>
+              <div class="summary"><p>iFood 分享如何在 15,000 個微服務儲存庫中大規模落地自動化 Coding Agents。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對於維護眾多 Rails、Go 與 Node.js 服務的團隊而言，可大幅降低 Docker 映像檔基礎層更新與 RubyGems/npm 套件升級的人工作業成本。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>盤點目前 CI/CD 管線中更新相依套件的瓶頸，規劃小規模試行具備自動驗證測試的 Coding Agent 流程。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>探討在多語言大型代碼庫環境下，如何透過 Agent 自動化建立 PR、修復安全漏洞以及排程更新第三方相依套件的架構與治理機制。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://openai.com/index/introducing-shirudo">OpenAI and Cisco introduce Shirudo</a></h3>
+              <div class="summary"><p>OpenAI 與 Cisco 共同開源 Linux 執行階段防護系統 Shirudo，降低漏洞空窗期風險。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對以 Kubernetes 和 Docker 運行 Puma、NGINX 及 Go 服務的維運團隊而言，能有效抵禦重大 CVE 爆發至容器映像檔完成重建的零時差攻擊。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>閱讀 Shirudo 的開源架構文件，評估將其整合進基礎 Linux AMI 或 Kubernetes 節點執行階段防護的可行性。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Shirudo 專為 Linux 系統設計，能在伺服器正式套用修補程式或重啟之前的過渡期，為執行中的應用程式動態提供即時安全防護與隔離。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://openai.com/business/customer-stories/richpanel-ai-customer-support">Richpanel helps companies automate 50% of support in 30 days</a></h3>
+              <div class="summary"><p>Richpanel 導入多款次世代模型架構，協助企業在 30 天內自動化 50% 的客服請求。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>對使用 Rails 與 React 建構客戶支援或營運系統的團隊，多模型分工架構能有效解決單一模型在處理內部工具調用與即時互動時的延遲與成本瓶頸。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>在規劃內部 AI Agent 服務時，嘗試將「業務邏輯決策（Tool Calling/SOP）」與「對話渲染」拆分為不同層級的模型呼叫架構。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>系統採用階層式模型分工：由 GPT-6 Astra 與 GPT-6.1 Sol 負責 AI Agent 的操作工具配置與標準作業程序（SOP）推理，並由 GPT-6 Luna 處理前端即時對話回應。這種解耦設計有效平衡了複雜邏輯推理與對話延遲。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal">Connected intelligence for in-house legal</a></h3>
+              <div class="summary"><p>OpenAI 探討企業法務團隊如何利用 AI 串接商業脈絡並建立可複用的工作流程。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>主要屬於企業法務與內部流程數位化範疇，對底層 Web 框架與雲端基礎設施技術棧無直接技術影響。</p></div>
+              
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>內容聚焦於利用生成式 AI 加速合約審查、法規合規性查核，以及如何更有效率地協調內部需求與外部法律顧問的工作成果。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+      
+      </section>
+    
+      <section class="tab-panel tab-panel--news">
+      
+        <div class="kpi-row">
+          <div class="kpi kpi--total"><span class="kpi-num">11</span><span class="kpi-label">TOTAL</span></div>
+          <div class="kpi kpi--critical"><span class="kpi-num">0</span><span class="kpi-label">CRITICAL</span></div>
+          <div class="kpi kpi--high"><span class="kpi-num">0</span><span class="kpi-label">HIGH</span></div>
+          <div class="kpi kpi--medium"><span class="kpi-num">0</span><span class="kpi-label">MEDIUM</span></div>
+          <div class="kpi kpi--normal"><span class="kpi-num">11</span><span class="kpi-label">NORMAL</span></div>
+        </div>
+        <div class="counts">
+          
+            
+            
+          
+            
+            
+          
+            
+            
+          
+            
+            
+          
+            
+            <span class="count-chip"><strong>6</strong> security</span>
+          
+            
+            <span class="count-chip"><strong>5</strong> ai</span>
+          
+        </div>
+
+        
+
+        <h2 class="section-head">By Category</h2>
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">security<span class="cat-count">6</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: nginx</span>
+                <span class="when">2026-11-26</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html">ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories</a></h3>
+              <div class="summary"><p>本週資安威脅統整指出數千萬個 NGINX 服務面臨風險，並揭露惡意擴充套件與 AI 伺服器劫持攻擊。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊在反向代理與邊界入口大量依賴 NGINX 與 Docker/K8s 部署，邊界服務若具備未修補漏洞將直接威脅後端 Rails、Puma 與 Next.js 應用程式。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>清查邊界 NGINX 與 Ingress Controller 的公開端點，確認存取控制清單並停用未使用的模組。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>報導彙整了近期多起重大攻擊趨勢，包含公開暴露的 NGINX 執行個體因配置缺陷或未修補漏洞受到威脅，以及攻擊者利用竊取的憑證存取內部系統並鎖定 AI 運算架構。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: python</span>
+                <span class="when">2026-11-26</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html">North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware</a></h3>
+              <div class="summary"><p>北韓駭客發動 PolinRider 攻擊，污染超過 7,600 個真實 GitHub 儲存庫以植入 Python 惡意載入器。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊廣泛使用 Python 與 PyPI 生態系套件，若在 CI/CD 或本地環境引入被竄改的相依原始碼，可能導致內部憑證與原始碼外洩。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>在 CI/CD 流程中落實相依性鎖定檔（如 poetry.lock 或 Pipfile.lock）雜湊值校驗，並啟用 GitHub 帳號強制兩步驟驗證（2FA）。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>攻擊者入侵真實開發者帳號並在開放原始碼專案中植入 Python loader，用以遞送後續攻擊載體。調查顯示高達 86% 的受害儲存庫屬於合法活躍開發者，大幅增加供應鏈偵測難度。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: go</span>
+                <span class="when">2026-11-25</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html">WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live</a></h3>
+              <div class="summary"><p>WordPress 官方在惡意釋出前緊急攔截並下架六款遭植入後門的 WP Connect 外掛。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若系統架構中有搭配 WordPress 作為 headless CMS 提供 Next.js 抓取內容，CMS 主機被滲透將危及資料完整性。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>確認內部是否有系統串接 WordPress 外掛生態系，並限制 CMS 伺服器對內部網路資源的連線權限。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>開發者帳號疑似遭到駭客入侵後，WP Connect 旗下的六款外掛被加入任意程式碼執行（RCE）後門。WordPress 外掛審查團隊在惡意更新正式推送給終端用戶前及時偵測並封鎖。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: nginx</span>
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/">NGINX HTTP/2 Use-After-Free: CVE-2026-123633</a></h3>
+              <div class="summary"><p>NGINX 爆發 HTTP/2 釋放後使用（Use-After-Free）高風險漏洞 CVE-2026-123633。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>生產環境的 Kubernetes Ingress 與前端反向代理普遍開啟 HTTP/2 支援，若遭利用將造成服務全面中斷或容器邊界被突破。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>檢查所有 Docker 映像檔與 K8s 節點中的 NGINX 版本，套用官方釋出的安全性更新修補 CVE-2026-123633。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>Unit 42 技術分析揭露 NGINX 在處理 HTTP/2 串流與連線重置時存在記憶體釋放後使用缺陷。攻擊者可藉由特製的 HTTP/2 請求觸發記憶體毀損，導致服務崩潰（DoS）甚至潛在的遠端代碼執行。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: go</span>
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html">Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap</a></h3>
+              <div class="summary"><p>攻擊者利用混淆與供應鏈偽造技巧成功繞過 GitHub Actions 的 commit SHA pinning 防禦機制。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊在 GitHub Actions 部署 Rails、React 與 Next.js 應用時高度依賴 SHA pinning 作為資安基準，此防禦失效將讓 CI runner 權限與部署金鑰暴露於風險中。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>改用如 StepSecurity 等具備執行期網路隔離與輸出監控的 CI 工具，並對 GitHub Actions workflow 引用來源進行嚴格的組織允許清單控管。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>以 Trivy 遭劫持事件為例，攻擊者偽造官方 actions/checkout 介面並混淆惡意代碼，使即使鎖定 commit SHA 的專案仍可能在相依流程中載入惡意邏輯。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: javascript</span>
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html">Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions</a></h3>
+              <div class="summary"><p>熱門 npm 套件 binary-parser 存在代碼注入重大漏洞 CVE-2026-134814，CVSS 高達 9.2。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>團隊的 Node.js/TypeScript 後端或前端 React、Next.js 應用若引用該套件處理二進位資料或網路協定解析，攻擊者將能直接取得伺服器執行環境控制權。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>全面掃描 package-lock.json 並將 binary-parser 立即升級至 2.3.1（含）以上版本。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>在 binary-parser 2.3.1 之前的版本中，若解析器定義（parser definition）包含未過濾的動態輸入，攻擊者可藉此注入任意 JavaScript 程式碼並在 Node.js 或瀏覽器環境中執行。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+          
+          
+          
+          <details class="category" open>
+            <summary class="cat-head">ai<span class="cat-count">5</span></summary>
+            <div class="cards">
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-27</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">datasette-charts 0.4a0</a></h3>
+              <div class="summary"><p>datasette-charts 釋出 0.4a0 版本，大幅改進圖表插件擴充機制（plugin hook）與開發體驗。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>除了 Datasette 在 Python 數據探勘工具鏈的重要性外，此案例展示了利用高階 LLM 實作「狗食（dogfooding）」測試 API 設計的全新工程實踐，能在開發初期提早發現架構缺陷。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>若專案使用 Python 與 Datasette 進行數據視覺化展示，可透過 pip 升級 datasette-charts 至 0.4a0 版本。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>作者利用 Claude Opus 5.5 實作實驗性插件時發現既有設計的痛點，進而重構了擴充 hook 的設計以降低串接摩擦力，並同步推出獨立官方網站 charts.datasette.io。這次更新讓社群更容易為 Datasette 擴充自訂圖表型態。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-26</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/">Quoting Jack Despain Zhou</a></h3>
+              <div class="summary"><p>Jack Despain Zhou 指出 AI 廣泛普及已導致內容生產出現嚴重的「去個人化」與語調同質化現象。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>開發團隊若在 Next.js 前端或行銷通知中依賴 LLM 自動生成文案或回覆，缺乏細緻風格調教容易導致產品失去品牌辨識度，甚至引起使用者反感。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>檢視產品中由 AI 產生的面向使用者文案，建立明確的品牌 Style Guide 與 Prompt 約束，避免產出標準化的模型罐頭語句。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>作者反映從 YouTube 旁白、研討會簡報到專業人士的往來信件與投稿，無處不充斥著濃厚的 Claude/LLM 生成語調。這種缺乏獨特個性的內容氾濫，正在侵蝕不同專業機構與個人的品牌與聲譽鑑別度。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-24</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/24/astra-historical-mystery/">GPT 6.2 Astra Solves a Historical Mystery</a></h3>
+              <div class="summary"><p>GPT-6.2 Astra 於 22 分鐘內自主破解耶魯大學匿名 1808 年素描本作者身份的歷史謎團。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>突顯出次世代 Autonomous Agent 在非結構化資料整合與多跳推理（Multi-hop Reasoning）上的實力；這對在 Python/Go 架構下設計高階 RAG 系統解決企業長尾查詢極具參考價值。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>研究此案例中模型進行自主查證與回溯推論的步驟，將其檢索反思機制借鑑至內部知識庫或進階 RAG 的流程設計中。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>歷史學教授 Mark Humphries 測試顯示，模型在極少 prompt 指引下，自主檢索公開一手與二手史料，並在紙本檔案中推斷出作者身份。此案例展示了進階模型在跨來源文獻爬梳與非顯性線索推理上的突破性進展。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/23/glm-54/">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a></h3>
+              <div class="summary"><p>智譜 AI 推出 GLM-5.4，首次採用 Loop Transformer 架構強化程式邏輯推論。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>若後端團隊正在自建程式輔助工具或需要由 Python/TypeScript 驅動複雜程式碼生成邏輯，該架構能在有限運算資源下提供更佳性價比。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>將 GLM-5.4 納入內部代碼生成評測集（eval benchmark）進行測試，比較其與既有主流模型在邏輯推論上的準確度。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>模型透過在單次推論中對共享權重層進行多輪循環迭代，在不增加參數量與記憶體負擔的前提下深化計算能力，特別著重於複雜程式碼生成。</p></div>
+              </details>
+              
+            </article>
+            
+            
+            <article class="card card--normal">
+              
+              <div class="meta">
+                
+                <span class="pill pill--stack">stack: javascript</span>
+                <span class="when">2026-11-23</span>
+              </div>
+              <h3><a href="https://simonwillison.net/2026/Nov/23/ladybird/">Ladybird&#39;s first alpha release</a></h3>
+              <div class="summary"><p>全新獨立瀏覽器專案 Ladybird 發布首個 Alpha 版本，完全自主實作渲染與 JS 引擎。</p></div>
+              
+              
+              <div class="why"><span class="label">Why it matters</span><p>提醒前端工程師在開發 React 或 Next.js 應用時應嚴格遵守 W3C 規範，避免過度依賴單一引擎（Blink）未標準化的專有行為。</p></div>
+              
+              
+              <div class="action"><span class="label">Recommended action</span><p>在本地環境下載編譯 Ladybird Alpha，嘗試載入現有 Web 專案以初步驗證跨引擎相容性與語意化標籤表現。</p></div>
+              
+              
+              
+              <details class="detail">
+                <summary>展開詳細</summary>
+                <div class="detail-body"><p>該專案擺脫 Chromium 與 WebKit 既有體系，除了底層依賴 Skia 與 ffmpeg 外，從 HTML/CSS 解析、Layout 到 JavaScript 引擎皆為全新實作。</p></div>
+              </details>
+              
+            </article>
+            
+            </div>
+            
+          </details>
+          
+        
+      
+      </section>
+    
+    </div>
+  </div>
+
+  <footer>Generated by tech-radar · Week 49 · 2026-11-23 ~ 2026-11-30</footer>
+</div>
+</body></html>

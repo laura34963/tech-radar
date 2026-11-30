@@ -1,0 +1,1039 @@
+{
+  "digest_summary": null,
+  "items": [
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "dba80a2a0bfd0f0a",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此版本為 React 核心團隊透過自動化工作流發布的實驗快照，通常包含未發布的底層架構改動、Concurrent 模式調整或 React Compiler 相關原型功能。官方未附帶正式 release notes，屬於開發過渡階段產物。",
+        "recommended_action": "生產環境保持鎖定當前的穩定版本（如 React 18 或 19 GA），無需對此實驗版本採取動作。",
+        "summary": "React 發布 2026-11-25 實驗版本（experimental channel）。",
+        "why_it_matters": "由於此版本缺乏穩定性承諾且 API 隨時可能更動，非必要情況下混用 experimental build 會對使用 React 與 Next.js 的專案造成相依衝突與破壞性變更風險。"
+      },
+      "provider": null,
+      "published": "2026-11-26T16:24:52.337000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-edae846a-20261125",
+      "tags": [],
+      "title": "react 0.0.0-experimental-edae846a-20261125",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-edae846a-20261125"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "9e8aed43aa6a6432",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該 release 主要供 Meta 內部驗證以及合作框架（如 Next.js Canary 分支）進行跨專案 CI 整合測試。內部程式碼可能包含暫存性質的 Server Components 或渲染排程調校。",
+        "recommended_action": "維持 package-lock.json 鎖定狀態，忽略此次例行自動化發布。",
+        "summary": "React 發布基於 commit 92bb0678 的實驗性預覽版本。",
+        "why_it_matters": "團隊若正在評估實驗性功能（例如新型態的 Server Actions 或微前端載入架構），可用於本機概念驗證，但絕不可合併進 production 分支。"
+      },
+      "provider": null,
+      "published": "2026-11-25T16:24:50.389000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-92bb0678-20261124",
+      "tags": [],
+      "title": "react 0.0.0-experimental-92bb0678-20261124",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-92bb0678-20261124"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "0a5e674c358e92fa",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "屬於 React 主分支日常推進過程中的例行快照釋出，針對特定 commit 的內部改動進行打包。未通過廣泛社群測試與向後相容驗證。",
+        "recommended_action": "",
+        "summary": "React 釋出 experimental-89d7b2b4 自動快照版本。",
+        "why_it_matters": "直接在專案中使用 experimental SHA 版號會使 TypeScript 型別定義與 React 官方文件脫鉤，增加除錯成本。"
+      },
+      "provider": null,
+      "published": "2026-11-24T16:21:25.467000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-89d7b2b4-20261123",
+      "tags": [],
+      "title": "react 0.0.0-experimental-89d7b2b4-20261123",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-89d7b2b4-20261123"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "8d656fee7b5e2824",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此為同一開發週期內多個連續建置之一，通常用於驗證單一 PR 或修正內部 monorepo 的整合問題，稍後已被後續 commit 取代。",
+        "recommended_action": "檢查 package.json 與 Dockerfile，確認 react 及 react-dom 未配置 experimental 或 canary 通配符。",
+        "summary": "React 釋出 2026-11-23 當日較早之實驗構建版本（commit 64e28797）。",
+        "why_it_matters": "若 CI/CD 流程誤用 npm tag（如未鎖定確切版本號或設為 floating range），可能意外拉取到非預期的實驗版本，進而中斷前端 Docker 映像檔建置。"
+      },
+      "provider": null,
+      "published": "2026-11-23T16:19:28.484000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-64e28797-20261123",
+      "tags": [],
+      "title": "react 0.0.0-experimental-64e28797-20261123",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-64e28797-20261123"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "4533898e193536b3",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T20:05:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "You can now mount your Amazon S3 Files file systems from your agents that run outside your virtual private cloud (VPC), so your agents can work directly with your data in Amazon S3 as files. \nMany agents run in containers on Amazon Bedrock AgentCore Runtime or AWS Lambda MicroVMs, which have no connection to your VPC by default. Previously, to mount your file systems from these agents, you configured AgentCore Runtime and Lambda MicroVM for VPC access. Now, your agents mount your file systems wi",
+      "tags": [
+        "s3",
+        "lambda"
+      ],
+      "title": "Amazon S3 Files now supports mounting from agents outside your VPC",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "660092d7ea89494e",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T18:29:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Today, AWS announces that AWS Glue Data Catalog (GDC) can now ingest metadata for the datasets in your AWS Account, and then annotate and search for those datasets based on business context that you define. This gives agents the context that they need to efficiently find the right data to answer questions, and to produce high-quality analysis. GDC ingests metadata for unstructured and tabular data in Amazon S3, operational databases, streaming data, models and feature groups, vector indexes, and",
+      "tags": [
+        "s3"
+      ],
+      "title": "AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "1ad10082cf747b49",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T18:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless), and Amazon S3 Access Grants now support trusted identity propagation for IAM federation, in addition to AWS IAM Identity Center. AWS is also simplifying how you set up trusted identity propagation with IAM Identity Center. If your workforce signs in through an identity provider such as Okta, Microsoft Entra ID, or Ping Identity using IAM federatio",
+      "tags": [
+        "s3"
+      ],
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "ca4698ce86164cd8",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 general purpose buckets can now be configured with S3 Intelligent-Tiering as the default storage class, so objects uploaded without a specified storage class are automatically stored in S3 Intelligent-Tiering instead of S3 Standard. S3 Intelligent-Tiering automatically moves objects between access tiers as access patterns change, delivering storage cost savings with no retrieval fees and no operational overhead. To date, AWS customers have saved more than $10 billion in storage costs b",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "5c8440210e7114f8",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Metadata now offers the same live inventory table pricing for buckets of every size. Before this launch, buckets with more than 1 billion objects paid a monthly fee to keep their live inventory tables up to date, and that fee is now removed. \nA live inventory table is a continuously updated, queryable list of every object in a bucket and its metadata, stored as an Apache Iceberg table. Applications and AI agents can query it with SQL to answer questions about what a bucket holds. For e",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Metadata removes the monthly fee for live inventory tables",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-metadata-removes-monthly-fee-live-inventory-tables/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "0bae9ec89e159914",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the object upload completes. Your applications can begin downstream processing as each part lands, and run uploads and processing in parallel. This helps you accelerate processing pipelines such as media ingest, transcoding, analytics, and AI transcription. \nWith the new GetPart API, you can read a full part or a byte range within a part, both during the object upload and after it completes. A new s3:Multi",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "62c612d02ad4b286",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Storage Lens now delivers metrics for S3 Tables, so you can optimize the performance and costs of your fully managed Apache Iceberg tables without building custom analytics tools. You can view metrics at any level, from individual tables up to your entire organization. \nPreviously, to get the visibility into your table workloads, you had to build your own infrastructure and manage pipelines to scan table metadata and aggregate metrics across buckets and accounts. Now, with free metrics",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Storage Lens now supports metrics for S3 Tables",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-storage-lens-supports-s3-tables-metrics/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "a55ce83371b6d94f",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new PutRows API, your applications, devices, and services can stream rows directly into Iceberg tables without running ingestion infrastructure. For workloads that require near real-time data freshness, PutRows can lower costs by up to 80% compared to building and managing your own streaming ingestion. Previously, streaming data into Iceberg required p",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "83b1d7f4ad12814a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon EMR now offers system tables, which automatically capture usage data for your Apache Spark jobs and interactive sessions and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage data from Amazon EMR on EC2, Amazon EMR on EKS, and Amazon EMR Serverless is available within minutes and stored as service-managed, read-only Iceberg tables on Amazon S3 Tables. AWS manages the tables for you, including schema definition, partitioning, com",
+      "tags": [
+        "ec2",
+        "s3"
+      ],
+      "title": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "b2418ab02786c816",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Today, AWS announces gated preview of Amazon Elastic Compute Cloud (Amazon EC2) at the edge, which lets you run your own virtual edge network and M8iden-edge instances at locations at the edge of the AWS network, delivering routing control and packet performance for network-intensive workloads. Previously, customers running edge applications for content delivery, real-time communication, network security, and telco/5G virtual functions relied on self-managed colocation facilities, which require ",
+      "tags": [
+        "ec2"
+      ],
+      "title": "AWS announces gated preview of Amazon EC2 at the edge",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/announces-amazon-ec2-at-the-edge-preview/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "2fd9ae3680a10cb3",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS Systems Manager Cloud Extensions is now generally available, a capability of AWS Systems Manager that runs AWS-authored logic directly in your compute environments. Cloud Extensions are lightweight components that run alongside your applications on AWS Lambda functions and any OCI-compliant container workload. Your application sends its calls for an AWS service to a local extension, which answers many of them from a local cache in microseconds instead of making a network round trip. \nThe AWS",
+      "tags": [
+        "lambda"
+      ],
+      "title": "AWS Systems Manager Cloud Extensions is now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/systems-manager-cloud-extensions-ga/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "3c5e1de61fee3b5f",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "​AWS Payments Manager is a Microsoft Teams app that helps finance leaders pay AWS more efficiently, with less manual work, stronger financial governance, and a lower risk of account restrictions that can slow engineering work and customer commitments. Previously, enterprise customers had to manually reconcile their procurement portal records (such as SAP Ariba or Coupa) against AWS's accounts receivable records using spreadsheets and email threads, a process that often led to late charges and re",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS announces Payments Manager",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payments-manager/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "5d5afdcaabf0dab4",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-29T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "​​Amazon EC2 High Memory U8inh instances are now available, delivering up to 2,064 vCPUs and 48TB of memory — the most memory of any Amazon EC2 instance. Built on the HPE Compute Scale-Up Server 3250 platform and powered by Intel Xeon 6 processors (Granite Rapids) with the 6th generation AWS Nitro System, these instances are purpose-built for running the largest SAP HANA in-memory databases.​ \n​​​​Compared to U7inh-32TB instances, U8inh instances deliver 50% more networking and EBS bandwidth and",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Announcing Amazon EC2 High Memory U8inh instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "2de3a1ab950c1c97",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-27T21:03:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the ",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "5a0f8ecb2eb9682a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-11-26T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (RDS) for PostgreSQL now supports the latest minor versions 18.7, 17.12, 16.16, 15.20, and 14.25. We recommend that you upgrade to the latest minor versions to address Common Vulnerabilities and Exposures (CVEs) in prior versions of PostgreSQL, and to benefit from the bug fixes and improvements added by the PostgreSQL community. \nYou can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "0b75246ced860331",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "報導彙整了近期多起重大攻擊趨勢，包含公開暴露的 NGINX 執行個體因配置缺陷或未修補漏洞受到威脅，以及攻擊者利用竊取的憑證存取內部系統並鎖定 AI 運算架構。",
+        "recommended_action": "清查邊界 NGINX 與 Ingress Controller 的公開端點，確認存取控制清單並停用未使用的模組。",
+        "summary": "本週資安威脅統整指出數千萬個 NGINX 服務面臨風險，並揭露惡意擴充套件與 AI 伺服器劫持攻擊。",
+        "why_it_matters": "團隊在反向代理與邊界入口大量依賴 NGINX 與 Docker/K8s 部署，邊界服務若具備未修補漏洞將直接威脅後端 Rails、Puma 與 Next.js 應用程式。"
+      },
+      "provider": null,
+      "published": "2026-11-26T19:39:57+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "nginx"
+      ],
+      "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.\n\nThen there’s the question of who gets to use what. Stolen logins are opening",
+      "tags": [],
+      "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
+      "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "0574110d7d17666e",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者入侵真實開發者帳號並在開放原始碼專案中植入 Python loader，用以遞送後續攻擊載體。調查顯示高達 86% 的受害儲存庫屬於合法活躍開發者，大幅增加供應鏈偵測難度。",
+        "recommended_action": "在 CI/CD 流程中落實相依性鎖定檔（如 poetry.lock 或 Pipfile.lock）雜湊值校驗，並啟用 GitHub 帳號強制兩步驟驗證（2FA）。",
+        "summary": "北韓駭客發動 PolinRider 攻擊，污染超過 7,600 個真實 GitHub 儲存庫以植入 Python 惡意載入器。",
+        "why_it_matters": "團隊廣泛使用 Python 與 PyPI 生態系套件，若在 CI/CD 或本地環境引入被竄改的相依原始碼，可能導致內部憑證與原始碼外洩。"
+      },
+      "provider": null,
+      "published": "2026-11-26T15:13:41+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025.\n\n\"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
+      "tags": [],
+      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+      "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "da78c9293f40e55b",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "開發者帳號疑似遭到駭客入侵後，WP Connect 旗下的六款外掛被加入任意程式碼執行（RCE）後門。WordPress 外掛審查團隊在惡意更新正式推送給終端用戶前及時偵測並封鎖。",
+        "recommended_action": "確認內部是否有系統串接 WordPress 外掛生態系，並限制 CMS 伺服器對內部網路資源的連線權限。",
+        "summary": "WordPress 官方在惡意釋出前緊急攔截並下架六款遭植入後門的 WP Connect 外掛。",
+        "why_it_matters": "若系統架構中有搭配 WordPress 作為 headless CMS 提供 Next.js 抓取內容，CMS 主機被滲透將危及資料完整性。"
+      },
+      "provider": null,
+      "published": "2026-11-25T06:21:12+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account.\n\nThe WordPress plugins team has proactively detected and blocked the threat before it could be officially released. Visiting each plugin listing now",
+      "tags": [],
+      "title": "WordPress Blocks Six Backdoored WP Connect Plugins Before Malicious Releases Go Live",
+      "url": "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "5abb5270e0329168",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "Unit 42 技術分析揭露 NGINX 在處理 HTTP/2 串流與連線重置時存在記憶體釋放後使用缺陷。攻擊者可藉由特製的 HTTP/2 請求觸發記憶體毀損，導致服務崩潰（DoS）甚至潛在的遠端代碼執行。",
+        "recommended_action": "檢查所有 Docker 映像檔與 K8s 節點中的 NGINX 版本，套用官方釋出的安全性更新修補 CVE-2026-123633。",
+        "summary": "NGINX 爆發 HTTP/2 釋放後使用（Use-After-Free）高風險漏洞 CVE-2026-123633。",
+        "why_it_matters": "生產環境的 Kubernetes Ingress 與前端反向代理普遍開啟 HTTP/2 支援，若遭利用將造成服務全面中斷或容器邊界被突破。"
+      },
+      "provider": null,
+      "published": "2026-11-24T23:00:14+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "nginx"
+      ],
+      "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance.\nThe post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42.",
+      "tags": [],
+      "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
+      "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "88d6d55f0b06ce11",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "以 Trivy 遭劫持事件為例，攻擊者偽造官方 actions/checkout 介面並混淆惡意代碼，使即使鎖定 commit SHA 的專案仍可能在相依流程中載入惡意邏輯。",
+        "recommended_action": "改用如 StepSecurity 等具備執行期網路隔離與輸出監控的 CI 工具，並對 GitHub Actions workflow 引用來源進行嚴格的組織允許清單控管。",
+        "summary": "攻擊者利用混淆與供應鏈偽造技巧成功繞過 GitHub Actions 的 commit SHA pinning 防禦機制。",
+        "why_it_matters": "團隊在 GitHub Actions 部署 Rails、React 與 Next.js 應用時高度依賴 SHA pinning 作為資安基準，此防禦失效將讓 CI runner 權限與部署金鑰暴露於風險中。"
+      },
+      "provider": null,
+      "published": "2026-11-24T12:42:09+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it.\n\nIn March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked like it came from GitHub's official checkout tool. They even labeled it a",
+      "tags": [],
+      "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
+      "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "fa4289a3f22edc8c",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "在 binary-parser 2.3.1 之前的版本中，若解析器定義（parser definition）包含未過濾的動態輸入，攻擊者可藉此注入任意 JavaScript 程式碼並在 Node.js 或瀏覽器環境中執行。",
+        "recommended_action": "全面掃描 package-lock.json 並將 binary-parser 立即升級至 2.3.1（含）以上版本。",
+        "summary": "熱門 npm 套件 binary-parser 存在代碼注入重大漏洞 CVE-2026-134814，CVSS 高達 9.2。",
+        "why_it_matters": "團隊的 Node.js/TypeScript 後端或前端 React、Next.js 應用若引用該套件處理二進位資料或網路協定解析，攻擊者將能直接取得伺服器執行環境控制權。"
+      },
+      "provider": null,
+      "published": "2026-11-23T13:22:20+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "A critical security flaw has been disclosed in the popular binary-parser library that could allow an attacker who controls parser definitions to execute arbitrary code.\n\nThe vulnerability, tracked as CVE-2026-134814 (CVSS score: 9.2 / 8.1), is a case of code injection impacting binary-parser versions prior to 2.3.1.\n\n\"Binary-parser before 2.3.1 contains a code injection vulnerability that allows",
+      "tags": [],
+      "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
+      "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "a3c9028eefd69cfd",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該平台透過模型進行深入的市場與潛在客戶研究，並結合高階推理能力規劃 GTM（Go-to-market）行動。此整合展示了生成式 AI 如何從單純對話擴展到企業核心銷售資料處理與決策工作流。",
+        "recommended_action": "檢視現有後端系統的潛在客戶資料工作流，評估在 Sidekiq Worker 中引入 LLM 進行資料清理與自動化分類的可行性。",
+        "summary": "Clay 整合 ChatGPT 與 Codex 技術，協助業務團隊將數據轉化為自動化銷售策略。",
+        "why_it_matters": "若團隊在 Rails 或 Next.js 架構下開發 B2B SaaS 或 CRM 相關功能，可借鑑此架構，利用 Sidekiq 等非同步佇列調用模型處理複雜資料管道與自動化銷售打標。"
+      },
+      "provider": null,
+      "published": "2026-11-24T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "tags": [],
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "ac2f786b30f6d457",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該模型無需依賴傳統專用結構預測模型，僅透過邏輯推理與程式碼生成即可產出蛋白質結構與序列。實驗室測試顯示其在五個不同標靶上均表現出實際結合能力，顯示通用模型進入生物結構設計領域的潛力。",
+        "recommended_action": "關注該研究釋出的驗證腳本與技術報告，評估 Python 資料科學管線中導入 LLM 輔助分子與序列推論的潛在切入點。",
+        "summary": "GPT-6 模型展現內建蛋白質設計能力，並經實驗室實證具備跨標靶結合力。",
+        "why_it_matters": "對於利用 Python 構建生物資訊或數據科學計算管線的團隊，代表未來可能直接整合通用 LLM API 來替代部分昂貴或難以維護的專用推論模型。"
+      },
+      "provider": null,
+      "published": "2026-11-24T13:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "tags": [],
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "1259b534687dd8b3",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "系統採用階層式模型分工：由 GPT-6 Astra 與 GPT-6.1 Sol 負責 AI Agent 的操作工具配置與標準作業程序（SOP）推理，並由 GPT-6 Luna 處理前端即時對話回應。這種解耦設計有效平衡了複雜邏輯推理與對話延遲。",
+        "recommended_action": "在規劃內部 AI Agent 服務時，嘗試將「業務邏輯決策（Tool Calling/SOP）」與「對話渲染」拆分為不同層級的模型呼叫架構。",
+        "summary": "Richpanel 導入多款次世代模型架構，協助企業在 30 天內自動化 50% 的客服請求。",
+        "why_it_matters": "對使用 Rails 與 React 建構客戶支援或營運系統的團隊，多模型分工架構能有效解決單一模型在處理內部工具調用與即時互動時的延遲與成本瓶頸。"
+      },
+      "provider": null,
+      "published": "2026-11-23T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+      "tags": [],
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "bedee2e9acb0a56a",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "作者利用 Claude Opus 5.5 實作實驗性插件時發現既有設計的痛點，進而重構了擴充 hook 的設計以降低串接摩擦力，並同步推出獨立官方網站 charts.datasette.io。這次更新讓社群更容易為 Datasette 擴充自訂圖表型態。",
+        "recommended_action": "若專案使用 Python 與 Datasette 進行數據視覺化展示，可透過 pip 升級 datasette-charts 至 0.4a0 版本。",
+        "summary": "datasette-charts 釋出 0.4a0 版本，大幅改進圖表插件擴充機制（plugin hook）與開發體驗。",
+        "why_it_matters": "除了 Datasette 在 Python 數據探勘工具鏈的重要性外，此案例展示了利用高階 LLM 實作「狗食（dogfooding）」測試 API 設計的全新工程實踐，能在開發初期提早發現架構缺陷。"
+      },
+      "provider": null,
+      "published": "2026-11-27T23:57:17+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: datasette-charts 0.4a0\n        The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.\nI've also added a website for the plugin, at charts.datas",
+      "tags": [],
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "fcbb41954277a0a1",
+      "importance": "high",
+      "keyword_match": [
+        "claude"
+      ],
+      "llm": {
+        "detail": "作者反映從 YouTube 旁白、研討會簡報到專業人士的往來信件與投稿，無處不充斥著濃厚的 Claude/LLM 生成語調。這種缺乏獨特個性的內容氾濫，正在侵蝕不同專業機構與個人的品牌與聲譽鑑別度。",
+        "recommended_action": "檢視產品中由 AI 產生的面向使用者文案，建立明確的品牌 Style Guide 與 Prompt 約束，避免產出標準化的模型罐頭語句。",
+        "summary": "Jack Despain Zhou 指出 AI 廣泛普及已導致內容生產出現嚴重的「去個人化」與語調同質化現象。",
+        "why_it_matters": "開發團隊若在 Next.js 前端或行銷通知中依賴 LLM 自動生成文案或回覆，缺乏細緻風格調教容易導致產品失去品牌辨識度，甚至引起使用者反感。"
+      },
+      "provider": null,
+      "published": "2026-11-26T15:09:31+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude.\n&mdash; Jack Despain Zhou, Spitting in the Face of Glaude\n\n    Tag",
+      "tags": [],
+      "title": "Quoting Jack Despain Zhou",
+      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "a734da9d3a1d8760",
+      "importance": "high",
+      "keyword_match": [
+        "llama"
+      ],
+      "llm": {
+        "detail": "該儀表板提供社群實測量化數據，讓開發者能直接評估在 AMD 消費級硬體（如 Ryzen APU 及 Radeon 顯示卡）上執行 ROCm 與 Vulkan 後端的推論表現與吞吐量，便於評估非 NVIDIA 硬體的部署可行性。",
+        "recommended_action": "若團隊有意在內部自建或邊緣節點執行 llama.cpp 推論服務，可參考該儀表板以評估目標 AMD 硬體配備的實際 token/s 表現。",
+        "summary": "llama.cpp 推出針對 AMD Ryzen CPU 與 Radeon GPU 的效能基準測試儀表板。",
+        "why_it_matters": "對於在 Kubernetes 或 Docker 容器環境中自託管開源 LLM 的團隊，AMD 硬體常具備較高的性價比；此儀表板有助於在地端推論硬體選型與 ROI 評估時獲得準確參考。"
+      },
+      "provider": null,
+      "published": "2026-11-26T11:37:17+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "",
+      "tags": [],
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "3d2697b636d74b83",
+      "importance": "high",
+      "keyword_match": [
+        "fine-tuning"
+      ],
+      "llm": {
+        "detail": "該技術著重於解析複雜非結構化文件與 PDF，透過釋出高質量開源訓練資料、微調工具鏈與最佳化推論引擎，大幅降低視覺與文件解析模型在生產環境的部署延遲並提升表格提取準確度。",
+        "recommended_action": "針對後端目前依賴傳統 OCR 或正規表達式處理複雜報表與 PDF 的服務，評估導入 Nemotron 3.5 Parse 作為微服務以改進文件結構化能力。",
+        "summary": "NVIDIA 推出 Nemotron 3.5 Parse 生態系更新，聚焦開源資料集、模型微調與推論加速。",
+        "why_it_matters": "在 Rails、Go 或 Python 後端系統中，傳統透過 Nokogiri 或基礎 OCR 解析複雜 PDF/發票往往脆弱且難維護，改用專用文件解析模型能穩定輸出結構化 JSON，大幅強化 ETL 流程。"
+      },
+      "provider": null,
+      "published": "2026-11-26T05:05:36+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "",
+      "tags": [],
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "2d9b2b8de4028adf",
+      "importance": "high",
+      "keyword_match": [
+        "gpt"
+      ],
+      "llm": {
+        "detail": "歷史學教授 Mark Humphries 測試顯示，模型在極少 prompt 指引下，自主檢索公開一手與二手史料，並在紙本檔案中推斷出作者身份。此案例展示了進階模型在跨來源文獻爬梳與非顯性線索推理上的突破性進展。",
+        "recommended_action": "研究此案例中模型進行自主查證與回溯推論的步驟，將其檢索反思機制借鑑至內部知識庫或進階 RAG 的流程設計中。",
+        "summary": "GPT-6.2 Astra 於 22 分鐘內自主破解耶魯大學匿名 1808 年素描本作者身份的歷史謎團。",
+        "why_it_matters": "突顯出次世代 Autonomous Agent 在非結構化資料整合與多跳推理（Multi-hop Reasoning）上的實力；這對在 Python/Go 架構下設計高階 RAG 系統解決企業長尾查詢極具參考價值。"
+      },
+      "provider": null,
+      "published": "2026-11-24T16:53:59+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "GPT 6.2 Astra Solves a Historical Mystery\nHere's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries:\n\nWith only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library. It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted t",
+      "tags": [],
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "7758c04a629331bf",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "該專案展示結合程式碼生成與向量檢索工具處理 Kepler 與 TESS 望遠鏡的海量時序資料，將傳統複雜的天文物理分析流程腳本化與自動化。",
+        "recommended_action": "",
+        "summary": "業餘天文學家利用 Codex 與 Astra 於 NASA 開放資料中成功探勘潛在系外行星。",
+        "why_it_matters": "證明了 Python 搭配 LLM 能顯著降低巨量非結構化資料前處理的門檻，但對標準 Web 與微服務架構並無直接技術影響。"
+      },
+      "provider": null,
+      "published": "2026-11-24T11:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+      "tags": [],
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "7e14b56be6744308",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "透過結合特定業務脈絡的自主 Agent，系統能主動標記潛在問題並自動處理例行任務，大幅壓縮前期調研與跨系統溝通時間。",
+        "recommended_action": "評估內部是否有繁瑣的外部資料收集或提案流程，可先用 LangChain 或 Vercel AI SDK 串接 API 打造 POC。",
+        "summary": "Intentful 運用 AI Agent「Aria」自動化網站研究、提案撰寫與日常營運訊息處理。",
+        "why_it_matters": "若團隊正在用 Next.js 或 Rails 開發內部自動化工具，此類將網頁爬蟲與主動式 LLM 工作流程結合的架構具備很高的實作參考價值。"
+      },
+      "provider": null,
+      "published": "2026-11-24T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "tags": [],
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "89a905d5eae9fa3e",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "探討在多語言大型代碼庫環境下，如何透過 Agent 自動化建立 PR、修復安全漏洞以及排程更新第三方相依套件的架構與治理機制。",
+        "recommended_action": "盤點目前 CI/CD 管線中更新相依套件的瓶頸，規劃小規模試行具備自動驗證測試的 Coding Agent 流程。",
+        "summary": "iFood 分享如何在 15,000 個微服務儲存庫中大規模落地自動化 Coding Agents。",
+        "why_it_matters": "對於維護眾多 Rails、Go 與 Node.js 服務的團隊而言，可大幅降低 Docker 映像檔基礎層更新與 RubyGems/npm 套件升級的人工作業成本。"
+      },
+      "provider": null,
+      "published": "2026-11-24T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "",
+      "tags": [],
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "2f3ef0ead000ffc6",
+      "importance": "high",
+      "keyword_match": [
+        "transformer"
+      ],
+      "llm": {
+        "detail": "模型透過在單次推論中對共享權重層進行多輪循環迭代，在不增加參數量與記憶體負擔的前提下深化計算能力，特別著重於複雜程式碼生成。",
+        "recommended_action": "將 GLM-5.4 納入內部代碼生成評測集（eval benchmark）進行測試，比較其與既有主流模型在邏輯推論上的準確度。",
+        "summary": "智譜 AI 推出 GLM-5.4，首次採用 Loop Transformer 架構強化程式邏輯推論。",
+        "why_it_matters": "若後端團隊正在自建程式輔助工具或需要由 Python/TypeScript 驅動複雜程式碼生成邏輯，該架構能在有限運算資源下提供更佳性價比。"
+      },
+      "provider": null,
+      "published": "2026-11-23T23:40:49+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer\nGLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this:\n\nIn a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count.\n\nThis is the",
+      "tags": [],
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "url": "https://simonwillison.net/2026/Nov/23/glm-54/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "e59fe8be067f4ab6",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該專案擺脫 Chromium 與 WebKit 既有體系，除了底層依賴 Skia 與 ffmpeg 外，從 HTML/CSS 解析、Layout 到 JavaScript 引擎皆為全新實作。",
+        "recommended_action": "在本地環境下載編譯 Ladybird Alpha，嘗試載入現有 Web 專案以初步驗證跨引擎相容性與語意化標籤表現。",
+        "summary": "全新獨立瀏覽器專案 Ladybird 發布首個 Alpha 版本，完全自主實作渲染與 JS 引擎。",
+        "why_it_matters": "提醒前端工程師在開發 React 或 Next.js 應用時應嚴格遵守 W3C 規範，避免過度依賴單一引擎（Blink）未標準化的專有行為。"
+      },
+      "provider": null,
+      "published": "2026-11-23T21:46:35+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird's even more ambitious predecessor project SerenityOS.\nThis morning ",
+      "tags": [],
+      "title": "Ladybird's first alpha release",
+      "url": "https://simonwillison.net/2026/Nov/23/ladybird/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "b0689cf87ab570a4",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "Shirudo 專為 Linux 系統設計，能在伺服器正式套用修補程式或重啟之前的過渡期，為執行中的應用程式動態提供即時安全防護與隔離。",
+        "recommended_action": "閱讀 Shirudo 的開源架構文件，評估將其整合進基礎 Linux AMI 或 Kubernetes 節點執行階段防護的可行性。",
+        "summary": "OpenAI 與 Cisco 共同開源 Linux 執行階段防護系統 Shirudo，降低漏洞空窗期風險。",
+        "why_it_matters": "對以 Kubernetes 和 Docker 運行 Puma、NGINX 及 Go 服務的維運團隊而言，能有效抵禦重大 CVE 爆發至容器映像檔完成重建的零時差攻擊。"
+      },
+      "provider": null,
+      "published": "2026-11-23T21:20:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+      "tags": [],
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "10878202550bbbf9",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "內容聚焦於利用生成式 AI 加速合約審查、法規合規性查核，以及如何更有效率地協調內部需求與外部法律顧問的工作成果。",
+        "recommended_action": "",
+        "summary": "OpenAI 探討企業法務團隊如何利用 AI 串接商業脈絡並建立可複用的工作流程。",
+        "why_it_matters": "主要屬於企業法務與內部流程數位化範疇，對底層 Web 框架與雲端基礎設施技術棧無直接技術影響。"
+      },
+      "provider": null,
+      "published": "2026-11-23T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+      "tags": [],
+      "title": "Connected intelligence for in-house legal",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+    }
+  ],
+  "meta": {
+    "date": "2026-11-30",
+    "enriched": {
+      "ai": true,
+      "frontend": true,
+      "security": true
+    },
+    "rendered": {
+      "2026-11-30": "sha256:868d4fa63d4b2c8e"
+    },
+    "schema_version": 1,
+    "sources": {
+      "ghsa": {
+        "count": 168,
+        "status": "ok"
+      },
+      "hn:ai:LLM OR GPT OR Claude OR OpenAI OR Anthropic": {
+        "count": 7,
+        "status": "ok"
+      },
+      "hn:frontend:react OR frontend": {
+        "count": 20,
+        "status": "ok"
+      },
+      "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+        "count": 43,
+        "status": "ok"
+      },
+      "https://azure.microsoft.com/en-us/updates/feed/": {
+        "count": 0,
+        "status": "ok"
+      },
+      "https://blog.talosintelligence.com/rss/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://deepmind.google/blog/rss.xml": {
+        "count": 100,
+        "status": "ok"
+      },
+      "https://feeds.feedburner.com/TheHackersNews": {
+        "count": 50,
+        "status": "ok"
+      },
+      "https://huggingface.co/blog/feed.xml": {
+        "count": 919,
+        "status": "ok"
+      },
+      "https://isc.sans.edu/rssfeed_full.xml": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://krebsonsecurity.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://openai.com/blog/rss.xml": {
+        "count": 1430,
+        "status": "ok"
+      },
+      "https://simonwillison.net/atom/everything/": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://thedfirreport.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://unit42.paloaltonetworks.com/feed/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://www.reddit.com/r/netsec/.rss": {
+        "error": "Client error '404 Not Found' for url 'https://www.reddit.com/r/netsec/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "status": "failed"
+      },
+      "npm:frontend:react,axios": {
+        "count": 20,
+        "status": "ok"
+      },
+      "osv": {
+        "count": 155,
+        "status": "ok"
+      },
+      "rails/rails": {
+        "count": 10,
+        "status": "ok"
+      },
+      "reddit:frontend:reactjs": {
+        "error": "Client error '403 Blocked' for url 'https://www.reddit.com/r/reactjs/new.json?limit=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "status": "failed"
+      },
+      "rubygems:backend:rails,sidekiq": {
+        "count": 20,
+        "status": "ok"
+      }
+    }
+  }
+}
