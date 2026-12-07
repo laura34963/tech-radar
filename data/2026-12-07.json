@@ -1,0 +1,1016 @@
+{
+  "digest_summary": null,
+  "items": [
+    {
+      "board": "tech",
+      "category": "backend",
+      "demoted": null,
+      "id": "b3473648ef71a8aa",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-12-01T18:25:22.474000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "sidekiq"
+      ],
+      "summary": "New RubyGems release: sidekiq 8.1.8",
+      "tags": [],
+      "title": "sidekiq 8.1.8",
+      "url": "https://rubygems.org/gems/sidekiq/versions/8.1.8"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "ee8c07dfefe1f707",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此版本源自 React 核心主分支的 commit 建置，主要供 Next.js canary 或 React 核心團隊進行內部整合驗證，未提供正式發布的相容性承諾。",
+        "recommended_action": "生產環境維持鎖定穩定版（如 React 18/19），無需採取升級動作。",
+        "summary": "React 發布 experimental 頻道的自動化快照版本。",
+        "why_it_matters": "團隊現有的 React 與 Next.js 正式專案不應依賴 experimental 標籤，以免引入未經驗證的 breaking changes。"
+      },
+      "provider": null,
+      "published": "2026-12-04T16:25:29.919000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-1b7f0e29-20261204",
+      "tags": [],
+      "title": "react 0.0.0-experimental-1b7f0e29-20261204",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-1b7f0e29-20261204"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "4cfa5341150a2b0d",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "屬於 CI/CD 管道對底層 runtime 與編譯產物微調的連續性構建，通常用於驗證漸進式功能。",
+        "recommended_action": "確保 package.json 中的 React 依賴版本設定嚴格固定，避免意外拉取 experimental tag。",
+        "summary": "React 核心倉庫釋出另一個 experimental 週期快照建置。",
+        "why_it_matters": "頻繁的 snapshot 發行容易造成 package-lock 或 yarn.lock 的依賴雜訊，若非開發 React 核心套件者應予隔離。"
+      },
+      "provider": null,
+      "published": "2026-12-03T16:26:52.484000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-f0e50bd4-20261204",
+      "tags": [],
+      "title": "react 0.0.0-experimental-f0e50bd4-20261204",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-f0e50bd4-20261204"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "f500fed91574a95a",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "axios 在進入 1.x 時代後仍偶爾針對歷史分支發佈補丁，主要涵蓋安全性修補或重大環境回溯相容性修正。0.x 分支缺少現代 ESM 封裝與新型態的 adapter 抽象層。",
+        "recommended_action": "檢視專案依賴樹是否仍殘留 0.x 版本的 axios，優先規劃遷移至 1.x 最新版本。",
+        "summary": "axios 釋出 0.36.0，針對舊版 0.x 架構進行修訂。",
+        "why_it_matters": "若系統中尚有未能升級 1.x 的舊前端模組或微服務，可檢視此版是否修補了已知安全性弱點（CVE）。"
+      },
+      "provider": null,
+      "published": "2026-12-02T19:09:30.564000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "axios"
+      ],
+      "summary": "New npm release: axios 0.36.0",
+      "tags": [],
+      "title": "axios 0.36.0",
+      "url": "https://www.npmjs.com/package/axios/v/0.36.0"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "104715654f82009d",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "包含近期對 HTTP adapter 行為修訂、TypeScript 定義檔最佳化以及連線取消/逾時處理機制的改善。持續強化在 Node.js 與瀏覽器跨環境請求的同構相容性。",
+        "recommended_action": "於前端專案升級至 1.22.0，並針對全域 API 錯誤處理與自訂 interceptor 進行回歸測試。",
+        "summary": "axios 發布 1.22.0 次要版本更新。",
+        "why_it_matters": "作為 React 與 Next.js 前端呼叫後端 Rails API 的核心 HTTP client，升級可提升型別推斷準確度並減少攔截器（interceptors）潛在的邊界異常。"
+      },
+      "provider": null,
+      "published": "2026-12-02T19:09:08.591000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "axios"
+      ],
+      "summary": "New npm release: axios 1.22.0",
+      "tags": [],
+      "title": "axios 1.22.0",
+      "url": "https://www.npmjs.com/package/axios/v/1.22.0"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": "source_fairness",
+      "id": "e20fbbb4c188880f",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-12-02T16:31:14.372000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-7d301100-20261202",
+      "tags": [],
+      "title": "react 0.0.0-experimental-7d301100-20261202",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-7d301100-20261202"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": "source_fairness",
+      "id": "05cc122776d51616",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-12-01T16:27:47.196000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-f732f2ad-20261201",
+      "tags": [],
+      "title": "react 0.0.0-experimental-f732f2ad-20261201",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-f732f2ad-20261201"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": "source_fairness",
+      "id": "2901b8ade8a2c04f",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-11-30T16:21:12.595000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-a1612768-20261130",
+      "tags": [],
+      "title": "react 0.0.0-experimental-a1612768-20261130",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-a1612768-20261130"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "597945b36e3e6fea",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-02T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS CodeDeploy now supports macOS in CodeDeploy agent version 2.1.2 and later, extending deployment capabilities beyond Linux and Windows. CodeDeploy is a fully managed deployment service that automates software deployments to a variety of compute services: Amazon EC2, on-premises servers, Amazon ECS, and AWS Lambda. Teams building for Apple platforms can now bring their Mac infrastructure into the same automated deployment workflows as the rest of their fleet.\nWith macOS support, you can use Co",
+      "tags": [
+        "ec2",
+        "lambda"
+      ],
+      "title": "AWS CodeDeploy agent now supports macOS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "5e44fe5479fcaf22",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-02T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain. \nWith this integration, you and your AI agents can analyze operational data within",
+      "tags": [
+        "s3"
+      ],
+      "title": "Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "9df5c8878f82baad",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T16:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work, supporting vulnerability discovery, secure code review, malware analy",
+      "tags": [
+        "rds"
+      ],
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "f0abefb31c97996a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T14:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data Catalog, including Redshift Managed Storage registered through Amazon Redshift federated permissions, Amazon S3 Tables, and Amazon S3 data in open formats such as Apache Iceberg, Parquet, CSV, and JSO",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "08beaa67e2ca1e4c",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:08:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose-built for workloads that demand high per-core performance, including EDA, relational databases, real-time analytics, and simulation modeling. \nX9gdz instances offer a 1:16 vCPU to memory ratio with u",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "12b228c214f06188",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including AWS Glue Data Catalog, Amazon S3, Amazon Redshift, Amazon Aurora, Amazon RDS, Amazon DynamoDB, SharePoint, Google Drive, Confluence, Salesforce and more. It builds a context graph that maps your busine",
+      "tags": [
+        "s3",
+        "rds"
+      ],
+      "title": "AWS Context is now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "4453119ca23ebf96",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​ \n​​​​​​​​​​Amazon EC2 M6 Mac instances are powered by the Apple M6 chip with a 12-core CPU, 12-core GPU, and 32GB of unified memory, offering up to 34% better application build performance compared to Amazon EC2 M4 Mac i",
+      "tags": [
+        "ec2"
+      ],
+      "title": "​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "bc07ee5f3d5e11c7",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. \nEach P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "57541140a7faa171",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances.\nI9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over pri",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Introducing storage-optimized Amazon EC2 I9g and I9ge instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "53a7115b294f5e8b",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards, the next generation of AWS networking technology. They offer up to 600 Gbps of network bandwidth, the highest among network-optimized EC2 ",
+      "tags": [
+        "ec2",
+        "rds"
+      ],
+      "title": "Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "be7c100daf819857",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-01T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and electronic design automation (EDA) workloads.\nX9g and X9gd instances",
+      "tags": [
+        "ec2"
+      ],
+      "title": "Introducing memory-optimized Amazon EC2 X9g and X9gd instances",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "6dcd4befc65ad7fc",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "ARTEX 因涉及國家級駭客入侵活動被作者移出 GitHub，然而 Validin 爬蟲監測顯示，攻擊者已將其分支並廣泛部署於超過 7,500 個公開主機上。該框架利用大型語言模型自主執行漏洞探測，其快速擴散代表自動化 AI 攻擊門檻已大幅降低。",
+        "recommended_action": "全面盤點暴露於公網的服務端點，於 WAF 強化針對異常頻率與自動化滲透探測特徵的阻擋規則。",
+        "summary": "開源 LLM 滲透測試工具 ARTEX 雖下架閉源，但公網上仍激增數千個未授權暴露的控制台節點。",
+        "why_it_matters": "團隊若有對外公開的 Nginx、Rails 或 React/Next.js 前端 API，將面臨大量具備推理能力、非傳統特徵比對的自動化掃描與漏洞探測威脅。"
+      },
+      "provider": null,
+      "published": "2026-12-04T11:01:47+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "tags": [],
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "b49b0e0e128c415a",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者開始運用 AI 快速分類與驗證巨量竊取憑證，同時 GPU 相關的底層 root 提權漏洞亦被揭露，威脅涵蓋從雲端容器至內部基礎設施。此外，駭客亦將安全檢查機制轉為釣魚誘餌，顯示社工與技術手法正同步混合升級。",
+        "recommended_action": "檢查叢集中 GPU 驅動程式與容器執行環境的權限配置，並在登入介面強制實施多因素驗證（MFA）與 IP 連線限速。",
+        "summary": "資安週報指出 AI 輔助攻擊已波及逾百家企業，並揭露 GPU 提權漏洞與憑證自動化整理威脅。",
+        "why_it_matters": "若在 Kubernetes 或 Docker 叢集中運行具備 GPU 支援的 Python/AI 運算任務，底層提權漏洞可能導致容器逃逸；同時大量 AI 憑證撞庫攻擊會直接衝擊使用 Devise 的身分驗證端點。"
+      },
+      "provider": null,
+      "published": "2026-12-03T17:45:35+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "go"
+      ],
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+      "tags": [],
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "1d02f67ec82dda9c",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者自 2026 年 9 月起發起四波攻擊，惡意酬載在靜態狀態下處於加密形式，僅在受害者開發環境包含特定 Python 相依套件時才會動態解密執行。此方法能完全規避一般套件安全掃描器與自動化沙箱分析。",
+        "recommended_action": "嚴格鎖定 Python 專案的 `requirements.txt` 或 `Pipfile.lock` 中的 package hash，並限制 CI/CD 環境僅能從經過簽章的內部 PyPI 鏡像伺服器下載相依套件。",
+        "summary": "PyPI 出現 8 款惡意套件，透過「DevGating」技術利用被害者環境的相依套件清單作為解鎖木馬的密鑰。",
+        "why_it_matters": "團隊若在 Python 專案或 CI/CD pipeline 中引入被污染的相依項目，常規相依性掃描工具將無法察覺 payload，導致敏感憑證與原始碼在 build 階段遭外洩。"
+      },
+      "provider": null,
+      "published": "2026-12-03T17:24:41+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+      "tags": [],
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "e01caaaa14d4e138",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該 RAT 以 Python 編寫並利用 Telegram 作為 C2 指令通道，具備勒索軟體部署、DDoS、憑證竊取等功能，更導入 AI 自主決策以動態規劃橫向移動路徑。其同時包含針對 SCADA 工業控制系統的專用操作模組，顯示攻擊深度正向關鍵基礎設施延伸。",
+        "recommended_action": "在網路邊界嚴格監控或阻擋伺服器與開發機器未授權連線至 Telegram API 網域，並針對端點上的 Python 異常處理程序與反向連線建立告警。",
+        "summary": "新型 Python 遠端存取木馬 Neural Override 結合 AI 自主規劃攻擊路徑並鎖定企業憑證與工控系統。",
+        "why_it_matters": "由於採用 Python 構建，惡意腳本易於混入常規開發環境或伺服器排程中，攻擊者可藉此在內網以自動化方式竊取開發憑證或破壞內部系統。"
+      },
+      "provider": null,
+      "published": "2026-12-02T15:00:42+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.\nThe post Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems appeared first on Unit 42.",
+      "tags": [],
+      "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": "source_fairness",
+      "id": "a1aca16857ec81b8",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": null,
+      "provider": null,
+      "published": "2026-12-01T15:40:23+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "docker"
+      ],
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+      "tags": [],
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "28dabc43588392fb",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "openai"
+      ],
+      "llm": {
+        "detail": "以往需要另外安裝並呼叫獨立的 LLM 命令列工具，新版本讓使用者直接透過 Datasette 管理 API 金鑰與相關設定（例如執行 datasette llm keys set openai）。這改善了過去透過 Homebrew 或 uv 安裝工具時指令環境不一致的問題。",
+        "recommended_action": "更新 PyPI 上的 datasette-llm 套件至 0.2a0，並將既有 shell 腳本中的 llm 金鑰設定指令改為 datasette llm 子命令。",
+        "summary": "datasette-llm 0.2a0 釋出，直接在 Datasette 中整合 datasette llm 子命令。",
+        "why_it_matters": "若團隊在 Python 生態系中使用 Datasette 建置內部資料查詢介面或 AI 輔助工具，此更新大幅簡化了容器與本機環境的金鑰部署及相依套件管理。"
+      },
+      "provider": null,
+      "published": "2026-12-05T23:12:52+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: datasette-llm 0.2a0\n        Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the p",
+      "tags": [],
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "eabf53011189aa8c",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "兩家公司在測試未公開模型時，各自發現了保護現有網際網路的部分加密演算法存在固有數學弱點。雖然該漏洞不會影響 NIST 後量子密碼學（PQC）標準且目前未對大眾構成即刻威脅，但凸顯現有加密機制正面臨 AI 輔助密碼分析的挑戰。",
+        "recommended_action": "盤點生產環境 Nginx 與 K8s 叢集採用的 TLS 加密套裝（Cipher Suites），並關注作業系統層級對後量子混合演算法的支援時程。",
+        "summary": "OpenAI 與 Anthropic 研究團隊發現現行密碼學底層數學弱點，呼籲加速採用 NIST 後量子加密標準。",
+        "why_it_matters": "現代 Web 服務仰賴 TLS/HTTPS（如 Nginx、K8s Ingress）及 Ruby/Go/Python 底層的 SSL 函式庫，若傳統非對稱加密（如 RSA 或 ECC）安全性提前衰減，傳輸層與資料靜止加密機制將面臨提早汰換的壓力。"
+      },
+      "provider": null,
+      "published": "2026-12-05T18:13:53+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ",
+      "tags": [],
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "4f74d0be62886077",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "該聯合聲明強調新發現的密碼學數學弱點只影響傳統演算法，而 NIST 所制定的後量子密碼學標準架構完全不受影響。雙方敦促政府與業界儘速完成新一代加密標準的過渡升級。",
+        "recommended_action": "建立系統密碼學資產清單，標註目前各微服務間用於資料簽章與加密金鑰的演算法規格。",
+        "summary": "OpenAI 與 Anthropic 發表聯合聲明，報告現行網路加密演算法弱點並倡議加速導入 PQC。",
+        "why_it_matters": "長期依賴 Devise、JWT 簽章或 API 金鑰交換的系統，未來需逐步遷移至具備抗量子能力的密碼學演算法，否則長期儲存的加密封包將面臨「先攔截、後解密」的風險。"
+      },
+      "provider": null,
+      "published": "2026-12-05T09:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "tags": [],
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "3b30c8abc8c2eb38",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "claude"
+      ],
+      "llm": {
+        "detail": "本期內容深入探討 Coding Agent 的外部隔離沙盒（external sandboxing）設計、LLM 對軟體工程工作流程的重塑，以及 Claude 輔助數學研究的最新案例。文章也總結了近期大型語言模型發展的關鍵拐點。",
+        "recommended_action": "檢視內部用於執行 AI 產生程式碼的 Docker 容器環境，確保已啟用唯讀檔案系統與嚴格的權限限縮設定。",
+        "summary": "Simon Willison 發布 11 月贊助者限定電子報，涵蓋編程 Agent 外部沙盒化與 Claude 前沿應用探討。",
+        "why_it_matters": "團隊若計畫在 CI/CD 或開發流程中引入自動撰寫程式碼的 Agent，必須具備安全的 Docker/K8s 容器沙盒架構，以防止不可信生成的指令逃逸或污染生產環境程式碼庫。"
+      },
+      "provider": null,
+      "published": "2026-12-04T18:48:52+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExternal sandboxing for coding agents\nClaude helped solve the Riemann hypothesis\nModel releases in November\n\nMy October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of",
+      "tags": [],
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "992686e9c7cda3b9",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "他指出高層已接受相關安全簡報且事態嚴重，目前的加密威脅甚至應更精確稱為「後 AI（post-AI）」標準轉換。儘管細節尚未全面公開，但推動加密基礎設施轉型已具備高度急迫性。",
+        "recommended_action": "確認 Cloudflare 託管網域已啟用後量子密碼學（PQC）混合密鑰交換支援，並測試其對後端 Rails/Go 服務的相容性。",
+        "summary": "Cloudflare 執行長 Matthew Prince 呼籲業界重視科技巨頭聯合簡報，加速加密系統向後量子標準過渡。",
+        "why_it_matters": "作為許多 Rails / Next.js 應用前端的 CDN 與安全閘道，Cloudflare 的架構轉向預示著邊緣節點到原始伺服器（Nginx / Docker）之間的連線協議將加速淘汰傳統加密配置。"
+      },
+      "provider": null,
+      "published": "2026-12-03T05:06:41+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n&mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography\n\n    Tags: apple, anthropic, encryption, openai, oracle,",
+      "tags": [],
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "5bd1befd09e03063",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "包含 Amazon、Google、Microsoft、Apple、Meta 等公司共同背書，承諾在公私領域加速部署後量子加密（PQC）。此舉預示著主流作業系統、雲端服務基礎設施與開發者 runtime 即將啟動廣泛的底層密碼學升級。",
+        "recommended_action": "關注雲端服務商公布的 PQC 遷移時程，並在下半年度基礎設施規劃中預留相關 TLS 憑證與組態更新的維護窗口。",
+        "summary": "九大科技巨頭聯名支持美國政府政策，加速全面採用 NIST 後量子密碼學標準。",
+        "why_it_matters": "各家雲端服務平台（AWS、GCP、Azure）預計將逐步在 Load Balancer、K8s 託管服務與基礎映像檔中強制要求或預設開啟 PQC，直接牽動日常維運的基礎設施設定。"
+      },
+      "provider": null,
+      "published": "2026-12-02T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "tags": [],
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "b0b0d8a03e09294c",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "透過 GPT-6.2 Sol 與 GPT-6 Luna，Momentic 的 Agent 能自主執行工作流程測試、探索潛在 Bug 並自動診斷失敗原因。該機制能大幅降低以往產品 UI 與業務邏輯更動時，手動重構測試腳本的人力成本。",
+        "recommended_action": "在非關鍵的前端核心使用者路徑上評估引進自適應 AI 測試工具，比較其與既有端對端測試維護成本的差異。",
+        "summary": "Momentic 利用新型 GPT 模型打造能隨產品變更自動調適的軟體測試 Agent。",
+        "why_it_matters": "使用 React 與 Next.js 打造的前端應用常因介面快速迭代而導致 Cypress 或 Playwright 腳本頻繁脆斷，自適應測試技術能有效減輕維護前端 E2E 測試的工程負擔。"
+      },
+      "provider": null,
+      "published": "2026-12-02T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "tags": [],
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "3e0f5d5d0d5d64ac",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "ty 1.0 正式被推薦用於生產環境，OpenAI 內部已將其作為預設型別檢查器覆蓋數百萬行 Python 程式碼，遷移後帶來中位數 24 倍的速度提升及 73% 的記憶體降幅。工具亦原生支援 Django（需安裝 django-types）。",
+        "recommended_action": "在本地 Python 專案或 CI 測試流程中以 ty 取代既有型別檢查工具，評估檢查速度與記憶體消耗的改善幅度。",
+        "summary": "Astral 釋出極速 Python 型別檢查工具 ty 1.0 正式版，並已獲 OpenAI 生產環境採用。",
+        "why_it_matters": "對於維護 Python 資料處理模組或微服務的團隊，替換既有的 mypy 或 pyright 能顯著縮短 CI/CD 流程中的型別檢查時間，加快 Docker 建置流程。"
+      },
+      "provider": null,
+      "published": "2026-12-01T21:53:09+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "ty 1.0\nAstral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".\n\nty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage.\n\nIt has built-in support for Django provided the django-types package is also installed.\n\n    Via Hacker News\n\n\n    Tags: django, python, openai, astral, t",
+      "tags": [],
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "58cacbea92d686c3",
+      "importance": "high",
+      "keyword_match": [
+        "claude",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "由於 Claude Code 僅以百分比回報配額，且 Anthropic 訂閱額度於每週固定時間重設，開發者打造了將一週時間換算為百分比進度的工具。這讓使用者能一目了然自身 API 用量是否超前或落後時間進度，避免在重設日前耗盡配額。",
+        "recommended_action": "若團隊有使用 Claude Code 或固定重設週期的 AI 工具，可參考此概念在內部 Slack 或監控儀表板建立類似的配額消耗率警示。",
+        "summary": "開發者開源極簡工具 Week Progress，協助比對當週時間流逝率與 Anthropic API 額度消耗進度。",
+        "why_it_matters": "團隊在重度使用 Claude Code 或 Anthropic LLM 輔助開發時，缺乏時間錨點容易導致配額提前耗盡而中斷開發工作流程。"
+      },
+      "provider": null,
+      "published": "2026-11-30T19:57:27+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Tool: Week Progress\n        Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.\n\n    \n    \n        Tags: anthropic, tools",
+      "tags": [],
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "c342853d324ffd16",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "agentic"
+      ],
+      "llm": {
+        "detail": "該平台整合 OpenAI 最新模型能力，讓品牌能依據訪客的即時探索行為動態塑形數位內容與互動路徑。這代表企業客戶服務與網站體驗正從靜態介面走向自主代理人（agentic）驅動的個人化互動架構。",
+        "recommended_action": "評估現有前端產品的客服或導引流程，思考未來是否有引入 Agentic 架構來取代固定問答規則的場景。",
+        "summary": "Netomi 推出 Agentic Digital Experience Studio，利用 OpenAI 技術為企業打造動態代理人網頁體驗。",
+        "why_it_matters": "這展示了 Next.js 或 React 前端結合 AI Agent 動態生成使用者體驗的實際商業案例，對現代 Web 應用架構設計具參考價值。"
+      },
+      "provider": null,
+      "published": "2026-11-30T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "tags": [],
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "3159b97282b2cc36",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "datasette-apps 讓開發者可以在 Datasette 內部直接部署純前端應用，透過受控的沙盒權限對掛載的資料庫執行查詢。使用者無需另外架設後端 API 伺服器，就能快速構建儀表板或互動式視覺化界面。",
+        "recommended_action": "在需要快速搭建唯讀資料庫內部儀表板或資料展示 PoC 時，評估引入 Datasette 搭配 datasette-apps 的方案。",
+        "summary": "Datasette 發布 datasette-apps 外掛，允許在沙盒環境內以 HTML 與 JavaScript 直接開發資料應用。",
+        "why_it_matters": "對於使用 Python 與前端技術棧的團隊，這種架構大幅降低內部資料工具與 Prototype 的開發維護成本，免去繁瑣的 Rails/Next.js 全端串接流程。"
+      },
+      "provider": null,
+      "published": "2026-12-06T21:40:29+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\nRead more about the plugin in the datasette-apps README.\n \n\n\n    Tags: datasette, datasette-apps",
+      "tags": [],
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "c973dd454d97bfb1",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "訪談探討了為何直到 Python 3.15 規劃出爐時，許多專案才能真正放心地將最低支援版本提升至 Python 3.11 的現實考量。節目亦深入討論了 Datasette Lite、Datasette Agent 及 Pyodide 在現代 Web 環境中的定位與應用潛力。",
+        "recommended_action": "檢視內部 Python 專案與 Dockerfile 的 runtime 版本，確保已淘汰低於 Python 3.11 的舊環境以享受顯著的效能改進。",
+        "summary": "Simon Willison 於 Talk Python 訪談探討 Python 版本升級節奏與生態系演進。",
+        "why_it_matters": "團隊維護 Python 服務與 Docker 映像檔時，經常面臨 LTS 支援、第三方套件相容性與升級時程的拉鋸，理解社群支援週期有助於規劃技術負債攤還時程。"
+      },
+      "provider": null,
+      "published": "2026-12-04T23:54:46+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Talk Python: Hello Python 3.15, now we can use 3.11\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.\n\n\n    Tags: python, datasette, datasette-",
+      "tags": [],
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "bd25c335c971292a",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "Datasette Lite 利用 Pyodide 將整個 Datasette 及其 SQLite 依賴編譯為 WebAssembly，讓使用者無需伺服器即可直接在瀏覽器載入並查詢資料集。這種純客戶端架構消除了後端維運負擔，同時提供安全且高效能的離線或無伺服器資料探勘環境。",
+        "recommended_action": "在研發需高度互動且低延遲的資料視覺化前端功能時，評估利用 Pyodide 在瀏覽器本機執行輕量分析運算的可行性。",
+        "summary": "Datasette Lite 透過 WebAssembly 與 Pyodide 將伺服器端 Python 資料分析完全移至瀏覽器端執行。",
+        "why_it_matters": "展示了 React 或 Next.js 應用結合 WebAssembly/Pyodide 的潛力，前端可直接執行 Python 資料分析邏輯，減少對後端 API 與運算伺服器的依賴與流量成本。"
+      },
+      "provider": null,
+      "published": "2026-12-04T23:34:10+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\nDatasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful.\nAlso features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.\nSee the Datasette Lite documentation for full coverage of the different options supported by the tool.\n \n\n\n    Tag",
+      "tags": [],
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "7dd96501f27b5a89",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "符合資格的加州公務單位可免除每月每使用者的平台基本費，並享有 API 與使用量 50% 的折扣。此舉旨在加速公部門在符合隱私與法規規範的前提下導入生成式 AI 工具。",
+        "recommended_action": "若有美西或加州公部門相關專案，可協助客戶確認是否符合此項企業授權優惠資格以節省預算。",
+        "summary": "OpenAI 針對加州政府與地方公務機構推出 ChatGPT Enterprise 優惠方案。",
+        "why_it_matters": "若團隊有承接政府公部門標案或為公法人開發系統，這項定價策略將直接影響客戶端採用 AI 解決方案的基礎成本與架構選擇。"
+      },
+      "provider": null,
+      "published": "2026-12-04T16:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [],
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "d5586bff1aad9fb6",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "Sierra 透過 Codex 加速程式碼生成與系統架構開發，迅速搭建出供員工尋找內部資料、會議準備及輔助軟體交付的企業內部 AI 平台。這展示了程式碼自動化生成模型在大型工程專案初期快速驗證與建置架構時的顯著效益。",
+        "recommended_action": "評估在團隊內部建立規範化的 AI 輔助開發工作流，利用 Coding Agent 處理樣板程式碼與基礎設施配置生成。",
+        "summary": "Sierra 運用 OpenAI Codex 技術在 2 天內完成相當於 3 個月工作量之內部 AI 平台建置。",
+        "why_it_matters": "AI 輔助工程工具已從單純的語法補全進階到端到端架構加速，對於使用 TypeScript、Go 與 Python 構建微服務的團隊而言，可大幅縮短新服務的開發週期。"
+      },
+      "provider": null,
+      "published": "2026-12-04T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "tags": [],
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    }
+  ],
+  "meta": {
+    "date": "2026-12-07",
+    "enriched": {
+      "ai": true,
+      "frontend": true,
+      "security": true
+    },
+    "rendered": {
+      "2026-12-07": "sha256:3b240166af5e8b4f"
+    },
+    "schema_version": 1,
+    "sources": {
+      "ghsa": {
+        "count": 168,
+        "status": "ok"
+      },
+      "hn:ai:LLM OR GPT OR Claude OR OpenAI OR Anthropic": {
+        "count": 7,
+        "status": "ok"
+      },
+      "hn:frontend:react OR frontend": {
+        "count": 20,
+        "status": "ok"
+      },
+      "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+        "count": 26,
+        "status": "ok"
+      },
+      "https://azure.microsoft.com/en-us/updates/feed/": {
+        "count": 0,
+        "status": "ok"
+      },
+      "https://blog.talosintelligence.com/rss/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://deepmind.google/blog/rss.xml": {
+        "count": 100,
+        "status": "ok"
+      },
+      "https://feeds.feedburner.com/TheHackersNews": {
+        "count": 50,
+        "status": "ok"
+      },
+      "https://huggingface.co/blog/feed.xml": {
+        "count": 928,
+        "status": "ok"
+      },
+      "https://isc.sans.edu/rssfeed_full.xml": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://krebsonsecurity.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://openai.com/blog/rss.xml": {
+        "count": 1447,
+        "status": "ok"
+      },
+      "https://simonwillison.net/atom/everything/": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://thedfirreport.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://unit42.paloaltonetworks.com/feed/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://www.reddit.com/r/netsec/.rss": {
+        "error": "Client error '404 Not Found' for url 'https://www.reddit.com/r/netsec/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "status": "failed"
+      },
+      "npm:frontend:react,axios": {
+        "count": 20,
+        "status": "ok"
+      },
+      "osv": {
+        "count": 155,
+        "status": "ok"
+      },
+      "rails/rails": {
+        "count": 10,
+        "status": "ok"
+      },
+      "reddit:frontend:reactjs": {
+        "error": "Client error '403 Blocked' for url 'https://www.reddit.com/r/reactjs/new.json?limit=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "status": "failed"
+      },
+      "rubygems:backend:rails,sidekiq": {
+        "count": 20,
+        "status": "ok"
+      }
+    }
+  }
+}
