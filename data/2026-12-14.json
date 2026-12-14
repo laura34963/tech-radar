@@ -1,0 +1,924 @@
+{
+  "digest_summary": null,
+  "items": [
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "6688ab5f3249e283",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "該版本同步了 React 主幹（main branch）上的最新 commit，主要供核心團隊與生態系夥伴測試未定案的底層架構改動。此類構建版本不遵循語意化版本（SemVer）規範，API 隨時可能發生破壞性變更。",
+        "recommended_action": "生產環境維持既有穩定版本，僅在需要探索底層新特性或協助社群除錯時於隔離測試環境安裝。",
+        "summary": "React 發布 experimental 實驗版本 0.0.0-experimental-b5cdbc46-20261210。",
+        "why_it_matters": "團隊現有的 React 與 Next.js 生產環境若誤用此版本，容易導致未預期的運行時錯誤或相依套件型別定義衝突。"
+      },
+      "provider": null,
+      "published": "2026-12-10T16:24:45.900000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-b5cdbc46-20261210",
+      "tags": [],
+      "title": "react 0.0.0-experimental-b5cdbc46-20261210",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-b5cdbc46-20261210"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "7622eef62ec0f829",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "此建置為自動發布流程所產生的快照，通常用於 Next.js canary 等框架先行驗證新功能整合。內容未包含正式 changelog，且未經過社群廣泛的穩定度驗證。",
+        "recommended_action": "日常開發忽略此發布，無須採取更新動作。",
+        "summary": "React 發布 experimental 實驗分支版本 0.0.0-experimental-ec57b8ff-20261207。",
+        "why_it_matters": "業務應用若升級至該版本，可能引發未知的 hydration 異常或組件生命週期行為偏差。"
+      },
+      "provider": null,
+      "published": "2026-12-08T16:22:46.955000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-ec57b8ff-20261207",
+      "tags": [],
+      "title": "react 0.0.0-experimental-ec57b8ff-20261207",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-ec57b8ff-20261207"
+    },
+    {
+      "board": "tech",
+      "category": "frontend",
+      "demoted": null,
+      "id": "725feef5c2c96a4d",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "本版本記錄了特定 commit 快照，主要用於 React 內部 CI/CD 流程與自動化測試套件驗證。該版本生命週期極短，官方隨時可能發布後續修訂將其取代。",
+        "recommended_action": "檢查 package.json 確保 react 與 react-dom 鎖定於正式穩定版標籤，避免誤引入 experimental 標籤。",
+        "summary": "React 釋出 experimental channel 構建版本 0.0.0-experimental-ce9bb343-20261207。",
+        "why_it_matters": "團隊基於 React 與 TypeScript 的程式碼庫需要穩定型別與確定性行為，引入此類先行建置將大幅增加建置失敗風險。"
+      },
+      "provider": null,
+      "published": "2026-12-07T16:20:33.259000+00:00",
+      "severity": null,
+      "source_type": "registry",
+      "stack_match": [
+        "react"
+      ],
+      "summary": "New npm release: react 0.0.0-experimental-ce9bb343-20261207",
+      "tags": [],
+      "title": "react 0.0.0-experimental-ce9bb343-20261207",
+      "url": "https://www.npmjs.com/package/react/v/0.0.0-experimental-ce9bb343-20261207"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "cf730dafe7026759",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-11T15:58:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. \nAdditional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a f",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "6825c73809e2c8ba",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-11T14:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. \nWhen you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector inde",
+      "tags": [
+        "s3",
+        "rds"
+      ],
+      "title": "Amazon S3 Vectors now supports server access logging",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "2c5084e50b31ef0b",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-10T21:22:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon OpenSearch Service managed domains now support intelligent ingestion for structured data in Amazon S3. Intelligent ingestion is a native capability that makes data searchable in your domain without building or running an ingestion pipeline. In the AWS Management Console, choose your domain, point to your S3 bucket, and start ingestion in one click, or start it with a single API call. \nIntelligent ingestion reads records from JSON, NDJSON, and JSON array objects in S3, and applies the tran",
+      "tags": [
+        "s3",
+        "rds"
+      ],
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "93797832b5aba6d2",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-10T19:57:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "You can now use AWS Quick in the South America (São Paulo) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. \nAsk questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this qu",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "94a755ad0a7f900a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-10T19:52:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "You can now use AWS Quick in the Asia Pacific (Mumbai) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. \nAsk questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarte",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "dc959f89292ec69e",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-10T19:46:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "You can now use AWS Quick in the Europe (Paris) Region. In this Region, business teams now get chat, research, agents, and spaces, alongside the dashboards already available there. \nAsk questions across your business data and connected apps, then turn the answers into documents, presentations, and spreadsheets. You can also run research with cited sources, build custom agents, and share knowledge, agents, and dashboards with your team. For example, you can ask Quick to compare this quarter's spe",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Quick is now available in the Europe (Paris) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "25a8e6883bd4efd0",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-10T19:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-compatible databases. This advanced database driver reduces RDS Blue/Green switchover, Aurora Global database switchover and database failover times, improving application availability. Additionally, it supports multiple authentication mechanisms for your database, including AWS Secrets Manager authentication, and token-based authentication with AWS",
+      "tags": [
+        "rds"
+      ],
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "6aebba0d2a0f5edb",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-09T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports major version upgrades for Bring Your Own Media (BYOM) instances. You can also now restore snapshots from License Included instances to Developer Edition, and from Developer Edition instances to BYOM. With BYOM, you can bring your own SQL Server licenses through License Mobility benefits and still get the fully managed experience of Amazon RDS. \nYou can now upgrade your existing BYOM DB instances to a newer SQL Server ma",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "d89cb4566924b76b",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-08T23:30:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the Oracle October 2026 Release Update (RU) for Oracle Database versions 19c, 21c, and 26ai, and the corresponding Supplemental Patch Bundle (SPB) for Oracle Database versions 19c and 26ai. We recommend upgrading to the October 2026 RU as it includes 14 new security patches for Oracle database products. The SPB includes additional database patches recommended by Oracle for specific use cases, such as Oracle Spatial, Oracle D",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for Oracle now supports October 2026 Release Update and Supplemental Patch Bundle",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-oct-2026-ru-spb/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "dbb92a39e1bbd424",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-08T23:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Tables now support up to 100,000 tables per table bucket, an increase from 10,000. Combined with the quota of 100 table buckets per AWS Region, you can now create up to 10 million tables per Region in an AWS account. The higher quota applies by default to all accounts at no additional cost. \nThe higher quota helps you scale data lakes that use many tables, such as platforms that create a table for each tenant, application, or data source, or workloads that create tables dynamically. Yo",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Tables now support up to 100,000 tables per table bucket",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-100k-per-bucket/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "c3656105f7d709c4",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-08T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes. \nAmazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. \nYou can upgrade your database u",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "0b2960e6837b0bad",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-08T17:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups. The pg_textsearch extension brings BM25 full-text ranking to Aurora PostgreSQL, so you can combine BM25 keyword relevance with pgvector semantic similarity in SQL to build hybrid search for applications suc",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "5681e2eedda3a34f",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-08T08:00:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute. With Amazon S3 Tables replication metrics, you can now track replication latency, table updates pending replication, and whether table updates replicated successfully. \nYou can view replication metrics for a single table, or aggregated across a namespace or table bucket. You can also set CloudWatch alarms to notify you when a metr",
+      "tags": [
+        "s3"
+      ],
+      "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "8f507938fc074c2a",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-07T22:21:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "Amazon Managed Streaming for Apache Kafka (Amazon MSK) now supports the DeleteRecords API on Express brokers. DeleteRecords API allows applications to delete records before a specified offset in a topic partition. This allows customers to reduce storage costs by removing data that has been consumed by downstream applications. \nMSK Express Brokers are designed to deliver up to 3x more throughput per broker, scale up to 20x faster, and reduce recovery time by 90% compared to Standard Brokers runni",
+      "tags": [
+        "rds"
+      ],
+      "title": "Amazon MSK Express brokers now support Apache Kafka DeleteRecords API",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/"
+    },
+    {
+      "board": "tech",
+      "category": "cloud",
+      "demoted": null,
+      "id": "8a517db1c632f65f",
+      "importance": "medium",
+      "keyword_match": [],
+      "llm": null,
+      "provider": "aws",
+      "published": "2026-12-07T17:34:00+00:00",
+      "severity": null,
+      "source_type": "cloud",
+      "stack_match": [],
+      "summary": "AWS HealthOmics now supports specifying run parameters by reference using a JSON file stored in Amazon S3, enabling you to start runs with up to 60,000 Amazon S3 URIs and 100 MiB in total. This lets you process large cohorts and population-scale studies in a single run, without splitting inputs across multiple runs or restructuring your workflow. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs at scale with fully m",
+      "tags": [
+        "s3"
+      ],
+      "title": "AWS HealthOmics now supports up to 60K run parameters",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "7947fd21641ad574",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "Trail of Bits 與 OpenAI 揭露，當應用程式序列化或解析受攻擊者控制的資料時，攻擊者可藉此竄改解析結果甚至執行任意程式碼。該套件在 PyPI 每月下載量破兩億次，目前官方尚未釋出任何修復更新。",
+        "recommended_action": "全面盤點各專案依賴項，在官方釋出修補版本前，暫時切換回標準庫 json 或替代解析套件。",
+        "summary": "熱門 Python 高效能解析套件 orjson 驚爆尚未修補的遠端程式碼執行重大漏洞。",
+        "why_it_matters": "團隊若在 Python 後端或微服務中以 orjson 處理外部未經信任的 API JSON payload，伺服器可能直接面臨遠端程式碼執行風險。"
+      },
+      "provider": null,
+      "published": "2026-12-10T17:43:18+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the",
+      "tags": [],
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+    },
+    {
+      "board": "news",
+      "category": "security",
+      "demoted": null,
+      "id": "73e283f9ebc99267",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "攻擊者並未修改 WordPress.org 官方儲存庫上的外掛程式碼，而是入侵外部通知來源。當受害網站的管理員進入儀表板並載入受污染的通知內容時，即會觸發跨站腳本攻擊（XSS）以植入未授權的高權限帳號。",
+        "recommended_action": "檢查所有 WordPress 執行個體是否啟用 ExtendThemes 旗下外掛，並立即清查資料庫使用者列表以剔除異常管理員帳號。",
+        "summary": "駭客污染 ExtendThemes 外掛的遠端通知摘要，藉由惡意 JavaScript 建立 WordPress 隱藏管理員帳號。",
+        "why_it_matters": "若團隊維運的形象網站、企業部落格或輔助內容系統採用 WordPress 並搭配相關外掛，可能導致後台控制權遭竊並成為跳板。"
+      },
+      "provider": null,
+      "published": "2026-12-09T11:07:42+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.\n\n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+      "tags": [],
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "ba4a52074ba01104",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "claude",
+        "gemini",
+        "openai"
+      ],
+      "llm": {
+        "detail": "在 Terminal-Bench 4.1 測試中，GPT-6.3 Astra 表現超越 Gemini 4 Neon 與 Claude Fable 5.2，單一任務成本僅為後者的十分之一。相較前代 GPT-6.2 Astra，其在得分提升的同時僅多消耗約 4k 個 output tokens。",
+        "recommended_action": "在現有的 LLM 整合測試環境中，以 GPT-6.3 Astra 替換現行旗艦模型，評估自動化任務的成本效益比。",
+        "summary": "OpenAI 推出旗艦模型 GPT-6.3 Astra，在終端基準測試表現出色且推論成本大幅降低。",
+        "why_it_matters": "若後端系統（如 Rails、Next.js 或 Python 服務）整合 LLM 執行自動化指令或 Agent 任務，可顯著壓低 API 帳單並提高任務成功率。"
+      },
+      "provider": null,
+      "published": "2026-12-11T22:30:41+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "GPT-6.3 Astra\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\nOpenAI's self-reported benchmarks are strong:\n\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\n\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:\n\nGPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude",
+      "tags": [],
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "8e1f3261dca77971",
+      "importance": "high",
+      "keyword_match": [
+        "openai",
+        "llama",
+        "hugging face"
+      ],
+      "llm": {
+        "detail": "該外掛利用 llama-server 提供相容 OpenAI 的 API 與 HTTP 控制端點，讓 Datasette 管理介面可直接切換與載入 Hugging Face 上的 GGUF 模型。此舉將結構化資料探索與自託管 LLM 整合於同一工作流。",
+        "recommended_action": "評估在內部 Datasette 實例中安裝 datasette-llama-server，測試搭配輕量 GGUF 模型的本機查詢體驗。",
+        "summary": "Datasette 發布 datasette-llama-server 0.1a0 外掛，整合 llama.cpp 本地模型管理。",
+        "why_it_matters": "對於採用 Docker 或 Kubernetes 託管 Python 內部資料分析工具的團隊，可藉此在私有網路內快速啟用低成本且具隱私防護的本機模型推論服務。"
+      },
+      "provider": null,
+      "published": "2026-12-09T22:49:53+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "javascript"
+      ],
+      "summary": "Release: datasette-llama-server 0.1a0\n        The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.\nThe server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin.\nInstall datasette-llama-server and Datasette gains a new page for managing a llama-server",
+      "tags": [],
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "e778e8e8502a35e8",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "GPT-6.3 Astra 正式釋出後，社群測試發現其在處理連續影格生成、空間幾何理解與 3D 建模指令上具有突破性進展。其生成品質能大幅減少過往生成式視訊容易產生的邏輯扭曲與不連續問題。",
+        "recommended_action": "多媒體相關團隊可設計 POC 測試，驗證 GPT-6.3 Astra 產出 3D 網格或動畫格式資產以供前端整合的可行性。",
+        "summary": "實測顯示 GPT-6.3 Astra 在 2D/3D 動畫與模型生成領域表現亮眼。",
+        "why_it_matters": "前端產品（React/Next.js）若需提供富媒體內容生成或動態 3D 資產渲染，可評估將其作為後端多媒體生成的基礎引擎。"
+      },
+      "provider": null,
+      "published": "2026-12-13T22:16:51+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\nI'll share some of my own experiments and dig into how it achieved these results.\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\nI ran it using the ChatGPT iO",
+      "tags": [],
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "c530ccf1893932c2",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "官方宣布 GPT-6.3 Astra 成為 OpenAI 當前最強大的旗艦版本，專注於解決複雜推論、專業工作流程與高難度工程任務。",
+        "recommended_action": "參閱官方釋出文件，檢查 SDK 支援清單與模型名稱定義以備日後無縫切換。",
+        "summary": "OpenAI 正式發表最新旗艦模型 GPT-6.3 Astra，定位為高難度工作專用模型。",
+        "why_it_matters": "作為基底模型的升級，既有使用 OpenAI API 的 Rails 或 Python/Go 後端系統應關注其 API 變更與推論延遲特性。"
+      },
+      "provider": null,
+      "published": "2026-12-11T19:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "tags": [],
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "e81222d1930030d5",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "Mozilla 工程團隊導入資安特化模型 GPT-6 Cyber 進行大規模原始碼審查，並由內部瀏覽器工程師介入複審與修復，大幅縮短了大型開源專案中潛在漏洞的暴露時間。",
+        "recommended_action": "在 DevSecOps 流程中評估導入資安特化 LLM 工具，針對核心 API 與身分驗證（如 Devise 模組）進行深度程式碼掃描。",
+        "summary": "Mozilla 利用 GPT-6 Cyber 在三週內於 Firefox 專案中偵測出 146 個軟體漏洞。",
+        "why_it_matters": "大型軟體專案若包含大量 C/C++ 或底層 Rust/Go 程式碼，引進專門的程式碼審計 AI 能顯著強化 CI/CD 流程中的靜態安全分析能力。"
+      },
+      "provider": null,
+      "published": "2026-12-11T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "tags": [],
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "4009cd96dd729370",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "該基準測試涵蓋 100 項低溫冷凍電子顯微鏡（cryo-EM）結構分析任務。實驗顯示 GPT-6.2 Astra 在較簡單的分子幾何結構重建上，已能達到與領域專家相當的水準。",
+        "recommended_action": "",
+        "summary": "OpenAI 與 Ligo Biosciences 合作開發 CryoAnalysisBench，驗證 AI 重建分子結構能力。",
+        "why_it_matters": "展示了巨量參數模型已能跨足複雜的 3D 幾何與生化科學領域，對生技或材料運算架構中的 AI 管線設計具啟發性。"
+      },
+      "provider": null,
+      "published": "2026-12-10T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "tags": [],
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "64ff7288212de32d",
+      "importance": "high",
+      "keyword_match": [
+        "claude",
+        "anthropic"
+      ],
+      "llm": {
+        "detail": "新規範禁止使用者利用 Claude 研發或改良破解廣泛使用之密碼演算法的方法，亦不得用於解算密碼學底層依賴的關鍵數學難題，旨在防範演算法風險與網路攻擊擴散。",
+        "recommended_action": "檢視內部運用 Claude 的資安研究工作流程，確保所有 prompt 與分析場景符合更新後的 Anthropic Usage Policy。",
+        "summary": "Anthropic 更新使用規範，明文禁止將 Claude 用於破解主流密碼學。",
+        "why_it_matters": "以 Claude API 打造資安防禦或滲透測試工具的團隊，須注意使用合規限制，避免自動化測試腳本觸發違規停權。"
+      },
+      "provider": null,
+      "published": "2026-12-08T19:17:25+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\n&mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis\n\n    Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography",
+      "tags": [],
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "6e720a665ec56d08",
+      "importance": "high",
+      "keyword_match": [
+        "gpt",
+        "openai"
+      ],
+      "llm": {
+        "detail": "Perplexity 使用者透過 GPT-6 Astra 與 GPT-6 Sol 處理複雜搜尋任務，而其工程團隊則運用 Codex 與 Daybreak 作為軟體建構與安全加固工具，展現高吞吐 AI 系統的落地整合範例。",
+        "recommended_action": "",
+        "summary": "Perplexity 揭露其結合 GPT-6 系列、Codex 與 Daybreak 的搜尋與研發架構。",
+        "why_it_matters": "示範了現代全端搜尋系統如何混合多種模型架構，並在底層結合容器化（Docker/K8s）與現代前端框架支撐高並發互動。"
+      },
+      "provider": null,
+      "published": "2026-12-08T08:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "tags": [],
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "3c8e42a7c31f40c7",
+      "importance": "high",
+      "keyword_match": [
+        "llm",
+        "openai"
+      ],
+      "llm": {
+        "detail": "LLM 0.32 為 CLI 帶來重大更新，能以 stderr 灰色文字呈現推理模型（如 o1 等）的思考過程，並完整記錄至資料庫以供後續查詢。此外，工具亦原生整合支援自訂 OpenAI 相容端點，讓本機端或第三方推論服務接入更為一致。",
+        "recommended_action": "升級內部使用的 llm CLI 套件至 0.32 以上版本，並在開發 AI pipeline 時開啟推理 token 記錄以便除錯。",
+        "summary": "LLM CLI 工具更新支援推理 tokens 輸出與 OpenAI 相容端點，並深化與 Datasette 整合",
+        "why_it_matters": "對於使用 Python 建構內部 AI 工具鏈或自動化腳本的團隊，這項功能簡化了除錯模型思維鏈（CoT）流程，並統一不同 LLM 供應商的呼叫介面。"
+      },
+      "provider": null,
+      "published": "2026-12-07T23:57:32+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\nI demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.\nThe first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available v",
+      "tags": [],
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "8968235e411dff2d",
+      "importance": "high",
+      "keyword_match": [
+        "claude",
+        "hugging face"
+      ],
+      "llm": {
+        "detail": "Transcribe 2 提供完整版（4.32GB）與 Nano 版（933MB）兩款模型，具備優異的 OpenASR 排行榜表現。社群進一步透過 Claude 協助開發出支援 live transcription 的 Web 介面，展現本機輕量推論與即時串流處理能力。",
+        "recommended_action": "針對有 STT 需求的專案，下載 Transcribe 2 Nano 模型測試本機推論延遲與中英文辨識精準度。",
+        "summary": "Cohere 開源 Apache 2.0 授權的 Transcribe 2 語音辨識模型系列並推出即時轉譯範例",
+        "why_it_matters": "Nano 模型低於 1GB，極度適合以 Docker 容器封裝至 Kubernetes 叢集或搭配 Python/Go 後端進行輕量部署，大幅降低即時語音服務的推論成本與版權授權風險。"
+      },
+      "provider": null,
+      "published": "2026-12-07T21:46:56+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.\nThe new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.\n\nI read about the new models on my phone thi",
+      "tags": [],
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "4c67cf659ca71700",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "新外掛允許使用者利用 Bluesky 帳號或 AT Protocol 識別碼（如自訂網域 handle）進行驗證。整個登入體驗類似 OAuth/OpenID Connect 流程，讓分散式社交身分能直接作為 Web 應用的存取憑證。",
+        "recommended_action": "若內部有公開或半公開的 Datasette 站台需求，可評估安裝此外掛試驗去中心化身分驗證流程。",
+        "summary": "datasette-auth-atproto 0.1 發布，支援以 Bluesky / AT Protocol 身份登入 Datasette",
+        "why_it_matters": "展示了 AT Protocol 跨足應用程式認證（AuthN）的可行性，團隊在評估新興去中心化身分系統或規劃使用者登入整合時可作為架構參考。"
+      },
+      "provider": null,
+      "published": "2026-12-12T23:35:39+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Release: datasette-auth-atproto 0.1\n        A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.\nMy favorite thing about sign in with Bluesky/AT Protocol though is ",
+      "tags": [],
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "921bd3f501f17f11",
+      "importance": "high",
+      "keyword_match": [
+        "gpt"
+      ],
+      "llm": {
+        "detail": "外掛讓使用者能直接對 SQLite 資料庫發送 GraphQL 請求，最新版更整合 AI 助理（如 GPT 系列模型），能依據 Schema 自動生成與最佳化複雜的 GraphQL 查詢語句。",
+        "recommended_action": "在本地端以測試資料庫安裝 datasette-graphql 與 agent 套件，驗證 AI 輔助生成複雜巢狀查詢的準確率。",
+        "summary": "datasette-graphql 整合 Datasette Agent，支援以 AI 輔助組裝 GraphQL 查詢",
+        "why_it_matters": "前端使用 React/Next.js 的團隊能透過 GraphQL 直覺存取 SQLite 檢視資料，結合 Agent 自動產生查詢可大幅降低工程師手寫複雜 query 的負擔。"
+      },
+      "provider": null,
+      "published": "2026-12-11T23:52:35+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\nThe latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.\nThis video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative",
+      "tags": [],
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    },
+    {
+      "board": "news",
+      "category": "ai",
+      "demoted": null,
+      "id": "fb3cbca66bd377f5",
+      "importance": "high",
+      "keyword_match": [],
+      "llm": {
+        "detail": "Trail of Bits 揭露 orjson 存在重大記憶體安全弱點，因維護者未釋出修補版本，若解析不受信任來源的 JSON 將面臨安全風險。資安團隊建議立即全面移除該套件，或改採分支版本 meteorjson 作為替代方案。",
+        "recommended_action": "立即稽核 Python 專案的 requirements.txt 或 Poetry 依賴，移除 orjson 或無縫遷移至 meteorjson。",
+        "summary": "高效能 Python/C JSON 解析庫 orjson 爆出嚴重未修補弱點，資安專家建議更換",
+        "why_it_matters": "Python 服務（如 FastAPI、資料處理 pipeline 等）常為了追求解析效能而引入 orjson，此弱點直接威脅 API 網關與後端服務的穩定性與安全性。"
+      },
+      "provider": null,
+      "published": "2026-12-11T08:30:19+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [
+        "python"
+      ],
+      "summary": "Unpatched critical vulnerabilities in orjson\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. \nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\nYou should also check that none of the software or libraries you use depend on orjson. According to",
+      "tags": [],
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "5232e4b68b587092",
+      "importance": "high",
+      "keyword_match": [
+        "hugging face"
+      ],
+      "llm": {
+        "detail": "提供大規模資料遷移架構，允許直接以串流方式將儲存於 AWS S3 的海量模型權重與資料集轉移至 Hugging Face 儲存桶，避免中繼節點硬碟容量瓶頸與過長傳輸延遲。",
+        "recommended_action": "在規劃大規模資料集備份或跨雲端模型遷移時，評估利用該串流機制取代傳統 S3 CLI 搬遷作法。",
+        "summary": "Hugging Face 支援從 Amazon S3 串流複製 PB 級資料至 Hugging Face Buckets",
+        "why_it_matters": "使用 Python 進行巨量資料處理或模型微調的架構團隊，可大幅加速自建雲端儲存與開源模型生態圈之間的資料同步效率。"
+      },
+      "provider": null,
+      "published": "2026-12-11T00:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "",
+      "tags": [],
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream"
+    },
+    {
+      "board": "tech",
+      "category": "ai",
+      "demoted": null,
+      "id": "41662e5aecd5b067",
+      "importance": "high",
+      "keyword_match": [
+        "openai"
+      ],
+      "llm": {
+        "detail": "這筆資金旨在解決舊金山當地住房供應不足與建案停滯問題，透過提供低成本貸款給 Housing Accelerator Fund，加速平價及一般住宅破土動工。",
+        "recommended_action": "",
+        "summary": "OpenAI 承諾向舊金山住房加速基金提供高達 1 億美元貸款，協助停滯建案動工",
+        "why_it_matters": "此舉反映頂尖 AI 科技巨頭正將資本與影響力投向在地基礎設施與勞動力生活成本議題，屬於企業社會責任範疇。"
+      },
+      "provider": null,
+      "published": "2026-12-10T15:00:00+00:00",
+      "severity": null,
+      "source_type": "rss",
+      "stack_match": [],
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "tags": [],
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    }
+  ],
+  "meta": {
+    "date": "2026-12-14",
+    "enriched": {
+      "ai": true,
+      "frontend": true,
+      "security": true
+    },
+    "rendered": {
+      "2026-12-14": "sha256:2b3d9d9e13dcf94e"
+    },
+    "schema_version": 1,
+    "sources": {
+      "ghsa": {
+        "count": 168,
+        "status": "ok"
+      },
+      "hn:ai:LLM OR GPT OR Claude OR OpenAI OR Anthropic": {
+        "count": 7,
+        "status": "ok"
+      },
+      "hn:frontend:react OR frontend": {
+        "count": 20,
+        "status": "ok"
+      },
+      "https://aws.amazon.com/about-aws/whats-new/recent/feed/": {
+        "count": 25,
+        "status": "ok"
+      },
+      "https://azure.microsoft.com/en-us/updates/feed/": {
+        "count": 0,
+        "status": "ok"
+      },
+      "https://blog.talosintelligence.com/rss/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://deepmind.google/blog/rss.xml": {
+        "count": 100,
+        "status": "ok"
+      },
+      "https://feeds.feedburner.com/TheHackersNews": {
+        "count": 50,
+        "status": "ok"
+      },
+      "https://huggingface.co/blog/feed.xml": {
+        "count": 937,
+        "status": "ok"
+      },
+      "https://isc.sans.edu/rssfeed_full.xml": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://krebsonsecurity.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://openai.com/blog/rss.xml": {
+        "count": 1459,
+        "status": "ok"
+      },
+      "https://simonwillison.net/atom/everything/": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://thedfirreport.com/feed/": {
+        "count": 10,
+        "status": "ok"
+      },
+      "https://unit42.paloaltonetworks.com/feed/": {
+        "count": 15,
+        "status": "ok"
+      },
+      "https://www.cisa.gov/cybersecurity-advisories/all.xml": {
+        "count": 30,
+        "status": "ok"
+      },
+      "https://www.reddit.com/r/netsec/.rss": {
+        "error": "Client error '404 Not Found' for url 'https://www.reddit.com/r/netsec/.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+        "status": "failed"
+      },
+      "npm:frontend:react,axios": {
+        "count": 20,
+        "status": "ok"
+      },
+      "osv": {
+        "count": 155,
+        "status": "ok"
+      },
+      "rails/rails": {
+        "count": 10,
+        "status": "ok"
+      },
+      "reddit:frontend:reactjs": {
+        "error": "Client error '403 Blocked' for url 'https://www.reddit.com/r/reactjs/new.json?limit=50'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "status": "failed"
+      },
+      "rubygems:backend:rails,sidekiq": {
+        "count": 20,
+        "status": "ok"
+      }
+    }
+  }
+}
